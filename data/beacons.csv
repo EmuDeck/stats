@@ -7443,9 +7443,9 @@ date,name,total
 2026-11-28,citron-linux-arm,2
 2026-11-28,citron-mac,0
 2026-11-28,citron-windows,3
-2026-11-28,cloudsync-linux,1658
+2026-11-28,cloudsync-linux,1659
 2026-11-28,cloudsync-linux-arm,87
-2026-11-28,cloudsync-windows,881
+2026-11-28,cloudsync-windows,882
 2026-11-28,dolphin-linux,1535
 2026-11-28,dolphin-linux-arm,709
 2026-11-28,dolphin-mac,0
@@ -7454,9 +7454,9 @@ date,name,total
 2026-11-28,duckstation-linux-arm,874
 2026-11-28,duckstation-mac,0
 2026-11-28,duckstation-windows,215
-2026-11-28,early-cloudsync-linux,1614
+2026-11-28,early-cloudsync-linux,1615
 2026-11-28,early-cloudsync-linux-arm,74
-2026-11-28,early-cloudsync-windows,842
+2026-11-28,early-cloudsync-windows,843
 2026-11-28,early-linux,847
 2026-11-28,early-linux-arm,226
 2026-11-28,early-windows,382
@@ -7467,7 +7467,7 @@ date,name,total
 2026-11-28,esde-linux,3751
 2026-11-28,esde-linux-arm,803
 2026-11-28,esde-mac,0
-2026-11-28,esde-windows,1052
+2026-11-28,esde-windows,1053
 2026-11-28,flycast-linux,272
 2026-11-28,flycast-linux-arm,75
 2026-11-28,flycast-mac,0
@@ -7496,7 +7496,7 @@ date,name,total
 2026-11-28,pegasus-linux-arm,3
 2026-11-28,pegasus-mac,0
 2026-11-28,pegasus-windows,32
-2026-11-28,ppsspp-linux,1409
+2026-11-28,ppsspp-linux,1410
 2026-11-28,ppsspp-linux-arm,640
 2026-11-28,ppsspp-mac,0
 2026-11-28,ppsspp-windows,480
@@ -7507,7 +7507,7 @@ date,name,total
 2026-11-28,ra-linux,1548
 2026-11-28,ra-linux-arm,663
 2026-11-28,ra-mac,0
-2026-11-28,ra-windows,258
+2026-11-28,ra-windows,259
 2026-11-28,rmg-linux,270
 2026-11-28,rmg-linux-arm,111
 2026-11-28,rmg-mac,0
@@ -7516,7 +7516,7 @@ date,name,total
 2026-11-28,rpcs3-linux-arm,896
 2026-11-28,rpcs3-mac,0
 2026-11-28,rpcs3-windows,214
-2026-11-28,ryujinx-linux,3908
+2026-11-28,ryujinx-linux,3909
 2026-11-28,ryujinx-linux-arm,949
 2026-11-28,ryujinx-mac,0
 2026-11-28,ryujinx-windows,544
