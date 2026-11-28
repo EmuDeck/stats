@@ -1,6 +1,6 @@
 # Estadísticas de EmuDeck
 
-Actualizado: 2026-11-28 13:34 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
+Actualizado: 2026-11-28 14:08 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
 
 ## Arranques de la app (comprobaciones de actualización)
 
@@ -123,7 +123,7 @@ xychart-beta
 |---|---|---|---|---|---|---|
 | esde | 3751 | 803 | 1052 | 770 | 3384 | 5606 |
 | azahar | 3956 | 951 | 572 | 776 | 3222 | 5479 |
-| ryujinx | 3907 | 949 | 544 | 764 | 3201 | 5400 |
+| ryujinx | 3908 | 949 | 544 | 764 | 3201 | 5401 |
 | duckstation | 4266 | 874 | 215 | 752 | 3093 | 5355 |
 | rpcs3 | 4103 | 896 | 214 | 750 | 3061 | 5213 |
 | srm | 3754 | 741 | 687 | 709 | 3106 | 5182 |
@@ -135,7 +135,7 @@ xychart-beta
 | cloudsync | 1658 | 87 | 881 | 297 | 1419 | 2626 |
 | ppsspp | 1409 | 640 | 480 | 385 | 1552 | 2529 |
 | dolphin | 1535 | 709 | 227 | 354 | 1511 | 2471 |
-| ra | 1547 | 663 | 258 | 359 | 1507 | 2468 |
+| ra | 1548 | 663 | 258 | 359 | 1507 | 2469 |
 | xemu | 1299 | 553 | 168 | 299 | 1213 | 2020 |
 | melonds | 1268 | 563 | 155 | 291 | 1200 | 1986 |
 | mgba | 1656 | 196 | 111 | 272 | 1126 | 1963 |
