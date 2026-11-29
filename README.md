@@ -1,6 +1,6 @@
 # Estadísticas de EmuDeck
 
-Actualizado: 2026-11-29 23:08 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
+Actualizado: 2026-11-29 23:35 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
 
 ## Arranques de la app (comprobaciones de actualización)
 
@@ -103,7 +103,7 @@ Instalaciones de EmuDeck con el backend en una rama early, y cuántas de ellas i
 | | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|
 | Instalaciones early | 145 | 683 | 1490 |
-| Con CloudSync | 330 | 1394 | 2611 |
+| Con CloudSync | 330 | 1394 | 2612 |
 | % con CloudSync | | | 175% |
 
 Línea de arriba: instalaciones early. Línea de abajo: de ellas, con CloudSync.
@@ -126,25 +126,25 @@ xychart-beta
 | ryujinx | 4026 | 995 | 556 | 757 | 3233 | 5577 |
 | duckstation | 4393 | 924 | 220 | 742 | 3125 | 5537 |
 | rpcs3 | 4227 | 941 | 219 | 742 | 3095 | 5387 |
-| srm | 3870 | 780 | 702 | 697 | 3129 | 5352 |
+| srm | 3872 | 780 | 703 | 697 | 3129 | 5355 |
 | pcsx2 | 4619 | 44 | 620 | 644 | 2797 | 5283 |
-| cemu | 3981 | 887 | 204 | 670 | 2844 | 5072 |
-| xenia | 3715 | 757 | 508 | 654 | 2796 | 4980 |
-| vita3k | 3627 | 811 | 149 | 633 | 2585 | 4587 |
+| cemu | 3982 | 887 | 204 | 670 | 2844 | 5073 |
+| xenia | 3718 | 757 | 508 | 654 | 2796 | 4983 |
+| vita3k | 3629 | 811 | 149 | 633 | 2585 | 4589 |
 | shadps4 | 3485 | 269 | 438 | 503 | 2166 | 4192 |
-| cloudsync | 1710 | 94 | 908 | 340 | 1455 | 2712 |
+| cloudsync | 1710 | 94 | 909 | 340 | 1455 | 2713 |
 | ppsspp | 1451 | 678 | 494 | 385 | 1570 | 2623 |
 | ra | 1591 | 703 | 267 | 354 | 1531 | 2561 |
 | dolphin | 1579 | 749 | 232 | 344 | 1522 | 2560 |
 | xemu | 1335 | 585 | 174 | 292 | 1222 | 2094 |
 | melonds | 1296 | 597 | 163 | 286 | 1217 | 2056 |
-| mgba | 1707 | 197 | 111 | 269 | 1133 | 2015 |
+| mgba | 1708 | 197 | 111 | 269 | 1133 | 2016 |
 | primehack | 1222 | 611 | 182 | 277 | 1227 | 2015 |
 | supermodel | 1127 | 551 | 55 | 234 | 1034 | 1733 |
 | scummvm | 1087 | 521 | 114 | 248 | 1030 | 1722 |
 | model2 | 1108 | 576 | 15 | 238 | 1015 | 1699 |
 | armsx2 | 361 | 1026 | 0 | 237 | 985 | 1387 |
-| bigpemu | 1083 | 59 | 51 | 148 | 652 | 1193 |
+| bigpemu | 1084 | 59 | 51 | 148 | 652 | 1194 |
 | flycast | 279 | 75 | 44 | 39 | 219 | 398 |
 | rmg | 277 | 114 | 0 | 53 | 225 | 391 |
 | mame | 155 | 30 | 69 | 26 | 156 | 254 |
