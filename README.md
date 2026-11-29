@@ -1,6 +1,6 @@
 # Estadísticas de EmuDeck
 
-Actualizado: 2026-11-29 20:09 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
+Actualizado: 2026-11-29 20:35 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
 
 ## Arranques de la app (comprobaciones de actualización)
 
@@ -54,7 +54,7 @@ Cada `setup` descarga `system-<sistema>.txt` y cada instalación de un emulador 
 | Sistema | Ayer | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|---|
 | linux | 35 | 196 | 915 | 1709 |
-| linux-arm | 21 | 175 | 684 | 846 |
+| linux-arm | 21 | 175 | 684 | 848 |
 | windows | 9 | 66 | 304 | 532 |
 
 ```mermaid
@@ -121,16 +121,16 @@ xychart-beta
 
 | Emulador | Linux (total) | Linux ARM (total) | Windows (total) | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|---|---|---|
-| esde | 3860 | 839 | 1081 | 752 | 3408 | 5780 |
-| azahar | 4072 | 997 | 589 | 771 | 3252 | 5658 |
+| esde | 3861 | 839 | 1081 | 752 | 3408 | 5781 |
+| azahar | 4073 | 1000 | 589 | 771 | 3252 | 5662 |
 | ryujinx | 4016 | 993 | 555 | 757 | 3233 | 5564 |
 | duckstation | 4382 | 921 | 219 | 742 | 3125 | 5522 |
 | rpcs3 | 4216 | 938 | 218 | 742 | 3095 | 5372 |
-| srm | 3859 | 774 | 700 | 697 | 3129 | 5333 |
+| srm | 3861 | 776 | 700 | 697 | 3129 | 5337 |
 | pcsx2 | 4607 | 44 | 618 | 644 | 2797 | 5269 |
-| cemu | 3971 | 885 | 203 | 670 | 2844 | 5059 |
+| cemu | 3972 | 885 | 203 | 670 | 2844 | 5060 |
 | xenia | 3708 | 756 | 506 | 654 | 2796 | 4970 |
-| vita3k | 3618 | 808 | 148 | 633 | 2585 | 4574 |
+| vita3k | 3619 | 808 | 148 | 633 | 2585 | 4575 |
 | shadps4 | 3478 | 269 | 437 | 503 | 2166 | 4184 |
 | cloudsync | 1704 | 94 | 906 | 340 | 1455 | 2704 |
 | ppsspp | 1448 | 676 | 492 | 385 | 1570 | 2616 |
