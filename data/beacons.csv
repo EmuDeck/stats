@@ -7707,15 +7707,15 @@ date,name,total
 2026-11-30,armsx2-linux-arm,1035
 2026-11-30,armsx2-mac,0
 2026-11-30,armsx2-windows,0
-2026-11-30,azahar-linux,4116
+2026-11-30,azahar-linux,4119
 2026-11-30,azahar-linux-arm,1014
 2026-11-30,azahar-mac,0
 2026-11-30,azahar-windows,597
-2026-11-30,bigpemu-linux,1091
+2026-11-30,bigpemu-linux,1092
 2026-11-30,bigpemu-linux-arm,61
 2026-11-30,bigpemu-mac,0
 2026-11-30,bigpemu-windows,52
-2026-11-30,cemu-linux,4011
+2026-11-30,cemu-linux,4014
 2026-11-30,cemu-linux-arm,893
 2026-11-30,cemu-mac,0
 2026-11-30,cemu-windows,208
@@ -7730,7 +7730,7 @@ date,name,total
 2026-11-30,dolphin-linux-arm,755
 2026-11-30,dolphin-mac,0
 2026-11-30,dolphin-windows,237
-2026-11-30,duckstation-linux,4426
+2026-11-30,duckstation-linux,4429
 2026-11-30,duckstation-linux-arm,933
 2026-11-30,duckstation-mac,0
 2026-11-30,duckstation-windows,224
@@ -7744,7 +7744,7 @@ date,name,total
 2026-11-30,eden-linux-arm,11
 2026-11-30,eden-mac,0
 2026-11-30,eden-windows,26
-2026-11-30,esde-linux,3897
+2026-11-30,esde-linux,3900
 2026-11-30,esde-linux-arm,849
 2026-11-30,esde-mac,0
 2026-11-30,esde-windows,1089
@@ -7760,7 +7760,7 @@ date,name,total
 2026-11-30,melonds-linux-arm,600
 2026-11-30,melonds-mac,0
 2026-11-30,melonds-windows,167
-2026-11-30,mgba-linux,1717
+2026-11-30,mgba-linux,1718
 2026-11-30,mgba-linux-arm,201
 2026-11-30,mgba-mac,0
 2026-11-30,mgba-windows,112
@@ -7768,7 +7768,7 @@ date,name,total
 2026-11-30,model2-linux-arm,579
 2026-11-30,model2-mac,0
 2026-11-30,model2-windows,15
-2026-11-30,pcsx2-linux,4654
+2026-11-30,pcsx2-linux,4657
 2026-11-30,pcsx2-linux-arm,44
 2026-11-30,pcsx2-mac,0
 2026-11-30,pcsx2-windows,627
@@ -7792,7 +7792,7 @@ date,name,total
 2026-11-30,rmg-linux-arm,116
 2026-11-30,rmg-mac,0
 2026-11-30,rmg-windows,0
-2026-11-30,rpcs3-linux,4260
+2026-11-30,rpcs3-linux,4261
 2026-11-30,rpcs3-linux-arm,950
 2026-11-30,rpcs3-mac,0
 2026-11-30,rpcs3-windows,223
@@ -7808,7 +7808,7 @@ date,name,total
 2026-11-30,shadps4-linux-arm,270
 2026-11-30,shadps4-mac,0
 2026-11-30,shadps4-windows,445
-2026-11-30,srm-linux,3904
+2026-11-30,srm-linux,3907
 2026-11-30,srm-linux-arm,785
 2026-11-30,srm-mac,0
 2026-11-30,srm-windows,711
@@ -7831,7 +7831,7 @@ date,name,total
 2026-11-30,xemu-linux-arm,588
 2026-11-30,xemu-mac,0
 2026-11-30,xemu-windows,178
-2026-11-30,xenia-linux,3746
+2026-11-30,xenia-linux,3749
 2026-11-30,xenia-linux-arm,761
 2026-11-30,xenia-mac,0
 2026-11-30,xenia-windows,516
