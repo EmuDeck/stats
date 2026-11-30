@@ -1,6 +1,6 @@
 # Estadísticas de EmuDeck
 
-Actualizado: 2026-11-30 03:13 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
+Actualizado: 2026-11-30 03:39 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
 
 ## Arranques de la app (comprobaciones de actualización)
 
@@ -53,8 +53,8 @@ Cada `setup` descarga `system-<sistema>.txt` y cada instalación de un emulador 
 
 | Sistema | Ayer | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|---|
-| linux | 39 | 203 | 937 | 1721 |
-| linux-arm | 40 | 187 | 721 | 855 |
+| linux | 39 | 203 | 937 | 1724 |
+| linux-arm | 40 | 187 | 721 | 856 |
 | windows | 16 | 69 | 304 | 538 |
 
 ```mermaid
@@ -102,8 +102,8 @@ Instalaciones de EmuDeck con el backend en una rama early, y cuántas de ellas i
 
 | | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|
-| Instalaciones early | 144 | 692 | 1500 |
-| Con CloudSync | 310 | 1431 | 2617 |
+| Instalaciones early | 144 | 692 | 1501 |
+| Con CloudSync | 310 | 1431 | 2618 |
 | % con CloudSync | | | 174% |
 
 Línea de arriba: instalaciones early. Línea de abajo: de ellas, con CloudSync.
@@ -121,33 +121,33 @@ xychart-beta
 
 | Emulador | Linux (total) | Linux ARM (total) | Windows (total) | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|---|---|---|
-| esde | 3881 | 846 | 1085 | 757 | 3449 | 5812 |
-| azahar | 4099 | 1007 | 594 | 794 | 3329 | 5700 |
-| ryujinx | 4040 | 999 | 560 | 770 | 3293 | 5599 |
-| duckstation | 4409 | 928 | 223 | 755 | 3195 | 5560 |
-| rpcs3 | 4244 | 945 | 222 | 739 | 3162 | 5411 |
-| srm | 3886 | 781 | 703 | 706 | 3196 | 5370 |
-| pcsx2 | 4636 | 44 | 623 | 656 | 2839 | 5303 |
-| cemu | 3995 | 891 | 207 | 686 | 2906 | 5093 |
-| xenia | 3732 | 761 | 512 | 662 | 2852 | 5005 |
-| vita3k | 3641 | 815 | 152 | 637 | 2643 | 4608 |
-| shadps4 | 3499 | 270 | 441 | 503 | 2189 | 4210 |
-| cloudsync | 1712 | 95 | 911 | 318 | 1484 | 2718 |
-| ppsspp | 1457 | 681 | 497 | 393 | 1614 | 2635 |
-| dolphin | 1588 | 752 | 236 | 355 | 1567 | 2576 |
-| ra | 1599 | 706 | 270 | 365 | 1576 | 2575 |
-| xemu | 1343 | 588 | 177 | 296 | 1264 | 2108 |
-| melonds | 1304 | 600 | 166 | 289 | 1250 | 2070 |
-| primehack | 1226 | 614 | 184 | 293 | 1276 | 2024 |
-| mgba | 1712 | 199 | 111 | 262 | 1130 | 2022 |
-| supermodel | 1134 | 554 | 55 | 239 | 1064 | 1743 |
-| scummvm | 1093 | 524 | 117 | 248 | 1063 | 1734 |
-| model2 | 1114 | 579 | 15 | 243 | 1048 | 1708 |
+| esde | 3886 | 846 | 1085 | 757 | 3449 | 5817 |
+| azahar | 4103 | 1007 | 594 | 794 | 3329 | 5704 |
+| ryujinx | 4045 | 999 | 560 | 770 | 3293 | 5604 |
+| duckstation | 4412 | 928 | 223 | 755 | 3195 | 5563 |
+| rpcs3 | 4248 | 945 | 222 | 739 | 3162 | 5415 |
+| srm | 3889 | 781 | 704 | 706 | 3196 | 5374 |
+| pcsx2 | 4640 | 44 | 623 | 656 | 2839 | 5307 |
+| cemu | 3998 | 891 | 207 | 686 | 2906 | 5096 |
+| xenia | 3734 | 761 | 512 | 662 | 2852 | 5007 |
+| vita3k | 3644 | 815 | 152 | 637 | 2643 | 4611 |
+| shadps4 | 3502 | 270 | 441 | 503 | 2189 | 4213 |
+| cloudsync | 1713 | 95 | 911 | 318 | 1484 | 2719 |
+| ppsspp | 1458 | 681 | 497 | 393 | 1614 | 2636 |
+| dolphin | 1589 | 752 | 236 | 355 | 1567 | 2577 |
+| ra | 1600 | 706 | 270 | 365 | 1576 | 2576 |
+| xemu | 1344 | 588 | 177 | 296 | 1264 | 2109 |
+| melonds | 1305 | 600 | 166 | 289 | 1250 | 2071 |
+| primehack | 1228 | 614 | 184 | 293 | 1276 | 2026 |
+| mgba | 1714 | 199 | 111 | 262 | 1130 | 2024 |
+| supermodel | 1135 | 554 | 55 | 239 | 1064 | 1744 |
+| scummvm | 1094 | 524 | 117 | 248 | 1063 | 1735 |
+| model2 | 1115 | 579 | 15 | 243 | 1048 | 1709 |
 | armsx2 | 361 | 1030 | 0 | 246 | 1025 | 1391 |
-| bigpemu | 1087 | 61 | 51 | 138 | 640 | 1199 |
-| flycast | 279 | 77 | 44 | 38 | 218 | 400 |
-| rmg | 277 | 116 | 0 | 54 | 226 | 393 |
-| mame | 155 | 31 | 69 | 29 | 157 | 255 |
+| bigpemu | 1088 | 61 | 51 | 138 | 640 | 1200 |
+| flycast | 280 | 77 | 44 | 38 | 218 | 401 |
+| rmg | 278 | 116 | 0 | 54 | 226 | 394 |
+| mame | 156 | 31 | 69 | 29 | 157 | 256 |
 | eden | 183 | 11 | 26 | 25 | 126 | 220 |
 | pegasus | 62 | 3 | 33 | 11 | 62 | 98 |
 | ares | 25 | 3 | 0 | 5 | 18 | 28 |
