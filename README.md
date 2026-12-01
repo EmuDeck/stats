@@ -1,6 +1,6 @@
 # Estadísticas de EmuDeck
 
-Actualizado: 2026-12-01 14:12 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
+Actualizado: 2026-12-01 14:39 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
 
 ## Arranques de la app (comprobaciones de actualización)
 
@@ -126,7 +126,7 @@ xychart-beta
 | ryujinx | 4122 | 1022 | 570 | 724 | 3276 | 5714 |
 | duckstation | 4491 | 950 | 225 | 715 | 3174 | 5666 |
 | rpcs3 | 4322 | 965 | 224 | 703 | 3127 | 5511 |
-| srm | 3958 | 794 | 713 | 677 | 3174 | 5465 |
+| srm | 3958 | 795 | 713 | 677 | 3174 | 5466 |
 | pcsx2 | 4724 | 44 | 629 | 623 | 2796 | 5397 |
 | cemu | 4074 | 907 | 211 | 648 | 2885 | 5192 |
 | xenia | 3798 | 773 | 518 | 628 | 2819 | 5089 |
@@ -146,7 +146,7 @@ xychart-beta
 | armsx2 | 370 | 1051 | 0 | 226 | 1021 | 1421 |
 | bigpemu | 1105 | 64 | 52 | 128 | 637 | 1221 |
 | flycast | 282 | 80 | 46 | 34 | 217 | 408 |
-| rmg | 279 | 119 | 0 | 47 | 229 | 398 |
+| rmg | 279 | 120 | 0 | 47 | 229 | 399 |
 | mame | 157 | 33 | 70 | 26 | 160 | 260 |
 | eden | 203 | 11 | 26 | 28 | 123 | 240 |
 | pegasus | 65 | 3 | 34 | 14 | 62 | 102 |
