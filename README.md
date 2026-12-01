@@ -1,6 +1,6 @@
 # Estadísticas de EmuDeck
 
-Actualizado: 2026-12-01 11:12 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
+Actualizado: 2026-12-01 11:38 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
 
 ## Arranques de la app (comprobaciones de actualización)
 
@@ -123,14 +123,14 @@ xychart-beta
 |---|---|---|---|---|---|---|
 | esde | 3953 | 864 | 1094 | 718 | 3367 | 5911 |
 | azahar | 4180 | 1029 | 601 | 765 | 3301 | 5810 |
-| ryujinx | 4119 | 1020 | 570 | 724 | 3276 | 5709 |
+| ryujinx | 4120 | 1020 | 570 | 724 | 3276 | 5710 |
 | duckstation | 4489 | 948 | 225 | 715 | 3174 | 5662 |
 | rpcs3 | 4320 | 963 | 224 | 703 | 3127 | 5507 |
 | srm | 3956 | 793 | 713 | 677 | 3174 | 5462 |
 | pcsx2 | 4722 | 44 | 629 | 623 | 2796 | 5395 |
 | cemu | 4073 | 905 | 211 | 648 | 2885 | 5189 |
 | xenia | 3796 | 771 | 518 | 628 | 2819 | 5085 |
-| vita3k | 3707 | 827 | 155 | 596 | 2615 | 4689 |
+| vita3k | 3707 | 827 | 156 | 596 | 2615 | 4690 |
 | shadps4 | 3557 | 272 | 447 | 473 | 2146 | 4276 |
 | cloudsync | 1741 | 95 | 931 | 314 | 1458 | 2767 |
 | ppsspp | 1477 | 696 | 503 | 353 | 1605 | 2676 |
