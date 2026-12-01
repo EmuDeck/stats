@@ -1,6 +1,6 @@
 # Estadísticas de EmuDeck
 
-Actualizado: 2026-12-01 09:41 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
+Actualizado: 2026-12-01 10:13 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
 
 ## Arranques de la app (comprobaciones de actualización)
 
@@ -121,7 +121,7 @@ xychart-beta
 
 | Emulador | Linux (total) | Linux ARM (total) | Windows (total) | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|---|---|---|
-| esde | 3950 | 862 | 1094 | 718 | 3367 | 5906 |
+| esde | 3951 | 862 | 1094 | 718 | 3367 | 5907 |
 | azahar | 4175 | 1027 | 601 | 765 | 3301 | 5803 |
 | ryujinx | 4115 | 1018 | 570 | 724 | 3276 | 5703 |
 | duckstation | 4484 | 946 | 225 | 715 | 3174 | 5655 |
@@ -129,9 +129,9 @@ xychart-beta
 | srm | 3949 | 793 | 713 | 677 | 3174 | 5455 |
 | pcsx2 | 4716 | 44 | 629 | 623 | 2796 | 5389 |
 | cemu | 4068 | 903 | 211 | 648 | 2885 | 5182 |
-| xenia | 3790 | 769 | 518 | 628 | 2819 | 5077 |
-| vita3k | 3701 | 825 | 155 | 596 | 2615 | 4681 |
-| shadps4 | 3552 | 271 | 447 | 473 | 2146 | 4270 |
+| xenia | 3792 | 769 | 518 | 628 | 2819 | 5079 |
+| vita3k | 3703 | 825 | 155 | 596 | 2615 | 4683 |
+| shadps4 | 3553 | 271 | 447 | 473 | 2146 | 4271 |
 | cloudsync | 1741 | 95 | 931 | 314 | 1458 | 2767 |
 | ppsspp | 1474 | 694 | 503 | 353 | 1605 | 2671 |
 | ra | 1627 | 719 | 276 | 338 | 1577 | 2622 |
@@ -139,12 +139,12 @@ xychart-beta
 | xemu | 1358 | 595 | 178 | 273 | 1257 | 2131 |
 | melonds | 1317 | 607 | 169 | 262 | 1242 | 2093 |
 | primehack | 1248 | 627 | 186 | 275 | 1274 | 2061 |
-| mgba | 1741 | 202 | 113 | 242 | 1115 | 2056 |
+| mgba | 1743 | 202 | 113 | 242 | 1115 | 2058 |
 | supermodel | 1146 | 560 | 57 | 214 | 1060 | 1763 |
 | scummvm | 1105 | 531 | 119 | 221 | 1059 | 1755 |
 | model2 | 1126 | 585 | 15 | 213 | 1042 | 1726 |
-| armsx2 | 368 | 1047 | 0 | 226 | 1021 | 1415 |
-| bigpemu | 1101 | 62 | 52 | 128 | 637 | 1215 |
+| armsx2 | 369 | 1047 | 0 | 226 | 1021 | 1416 |
+| bigpemu | 1102 | 62 | 52 | 128 | 637 | 1216 |
 | flycast | 281 | 78 | 46 | 34 | 217 | 405 |
 | rmg | 279 | 117 | 0 | 47 | 229 | 396 |
 | mame | 157 | 31 | 70 | 26 | 160 | 258 |

@@ -7843,7 +7843,7 @@ date,name,total
 2026-12-01,ares-linux-arm,3
 2026-12-01,ares-mac,0
 2026-12-01,ares-windows,0
-2026-12-01,armsx2-linux,368
+2026-12-01,armsx2-linux,369
 2026-12-01,armsx2-linux-arm,1047
 2026-12-01,armsx2-mac,0
 2026-12-01,armsx2-windows,0
@@ -7851,7 +7851,7 @@ date,name,total
 2026-12-01,azahar-linux-arm,1027
 2026-12-01,azahar-mac,0
 2026-12-01,azahar-windows,601
-2026-12-01,bigpemu-linux,1101
+2026-12-01,bigpemu-linux,1102
 2026-12-01,bigpemu-linux-arm,62
 2026-12-01,bigpemu-mac,0
 2026-12-01,bigpemu-windows,52
@@ -7884,7 +7884,7 @@ date,name,total
 2026-12-01,eden-linux-arm,11
 2026-12-01,eden-mac,0
 2026-12-01,eden-windows,26
-2026-12-01,esde-linux,3950
+2026-12-01,esde-linux,3951
 2026-12-01,esde-linux-arm,862
 2026-12-01,esde-mac,0
 2026-12-01,esde-windows,1094
@@ -7900,7 +7900,7 @@ date,name,total
 2026-12-01,melonds-linux-arm,607
 2026-12-01,melonds-mac,0
 2026-12-01,melonds-windows,169
-2026-12-01,mgba-linux,1741
+2026-12-01,mgba-linux,1743
 2026-12-01,mgba-linux-arm,202
 2026-12-01,mgba-mac,0
 2026-12-01,mgba-windows,113
@@ -7944,7 +7944,7 @@ date,name,total
 2026-12-01,scummvm-linux-arm,531
 2026-12-01,scummvm-mac,0
 2026-12-01,scummvm-windows,119
-2026-12-01,shadps4-linux,3552
+2026-12-01,shadps4-linux,3553
 2026-12-01,shadps4-linux-arm,271
 2026-12-01,shadps4-mac,0
 2026-12-01,shadps4-windows,447
@@ -7963,7 +7963,7 @@ date,name,total
 2026-12-01,system-mac,0
 2026-12-01,system-steamos,0
 2026-12-01,system-windows,545
-2026-12-01,vita3k-linux,3701
+2026-12-01,vita3k-linux,3703
 2026-12-01,vita3k-linux-arm,825
 2026-12-01,vita3k-mac,0
 2026-12-01,vita3k-windows,155
@@ -7971,7 +7971,7 @@ date,name,total
 2026-12-01,xemu-linux-arm,595
 2026-12-01,xemu-mac,0
 2026-12-01,xemu-windows,178
-2026-12-01,xenia-linux,3790
+2026-12-01,xenia-linux,3792
 2026-12-01,xenia-linux-arm,769
 2026-12-01,xenia-mac,0
 2026-12-01,xenia-windows,518
