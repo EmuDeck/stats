@@ -7863,9 +7863,9 @@ date,name,total
 2026-12-01,citron-linux-arm,2
 2026-12-01,citron-mac,0
 2026-12-01,citron-windows,3
-2026-12-01,cloudsync-linux,1745
+2026-12-01,cloudsync-linux,1746
 2026-12-01,cloudsync-linux-arm,95
-2026-12-01,cloudsync-windows,932
+2026-12-01,cloudsync-windows,933
 2026-12-01,dolphin-linux,1617
 2026-12-01,dolphin-linux-arm,770
 2026-12-01,dolphin-mac,0
@@ -7874,9 +7874,9 @@ date,name,total
 2026-12-01,duckstation-linux-arm,952
 2026-12-01,duckstation-mac,0
 2026-12-01,duckstation-windows,225
-2026-12-01,early-cloudsync-linux,1701
+2026-12-01,early-cloudsync-linux,1702
 2026-12-01,early-cloudsync-linux-arm,82
-2026-12-01,early-cloudsync-windows,888
+2026-12-01,early-cloudsync-windows,889
 2026-12-01,early-linux,877
 2026-12-01,early-linux-arm,239
 2026-12-01,early-windows,404
@@ -7948,7 +7948,7 @@ date,name,total
 2026-12-01,shadps4-linux-arm,272
 2026-12-01,shadps4-mac,0
 2026-12-01,shadps4-windows,448
-2026-12-01,srm-linux,3969
+2026-12-01,srm-linux,3970
 2026-12-01,srm-linux-arm,797
 2026-12-01,srm-mac,0
 2026-12-01,srm-windows,719
