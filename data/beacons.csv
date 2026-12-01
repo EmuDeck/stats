@@ -7887,7 +7887,7 @@ date,name,total
 2026-12-01,esde-linux,3945
 2026-12-01,esde-linux-arm,858
 2026-12-01,esde-mac,0
-2026-12-01,esde-windows,1091
+2026-12-01,esde-windows,1092
 2026-12-01,flycast-linux,281
 2026-12-01,flycast-linux-arm,78
 2026-12-01,flycast-mac,0
@@ -7908,7 +7908,7 @@ date,name,total
 2026-12-01,model2-linux-arm,583
 2026-12-01,model2-mac,0
 2026-12-01,model2-windows,15
-2026-12-01,pcsx2-linux,4704
+2026-12-01,pcsx2-linux,4706
 2026-12-01,pcsx2-linux-arm,44
 2026-12-01,pcsx2-mac,0
 2026-12-01,pcsx2-windows,629
@@ -7939,7 +7939,7 @@ date,name,total
 2026-12-01,ryujinx-linux,4108
 2026-12-01,ryujinx-linux-arm,1013
 2026-12-01,ryujinx-mac,0
-2026-12-01,ryujinx-windows,567
+2026-12-01,ryujinx-windows,568
 2026-12-01,scummvm-linux,1105
 2026-12-01,scummvm-linux-arm,529
 2026-12-01,scummvm-mac,0
@@ -7948,7 +7948,7 @@ date,name,total
 2026-12-01,shadps4-linux-arm,271
 2026-12-01,shadps4-mac,0
 2026-12-01,shadps4-windows,447
-2026-12-01,srm-linux,3943
+2026-12-01,srm-linux,3944
 2026-12-01,srm-linux-arm,790
 2026-12-01,srm-mac,0
 2026-12-01,srm-windows,712
