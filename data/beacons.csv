@@ -7888,7 +7888,7 @@ date,name,total
 2026-12-01,esde-linux-arm,864
 2026-12-01,esde-mac,0
 2026-12-01,esde-windows,1094
-2026-12-01,flycast-linux,281
+2026-12-01,flycast-linux,282
 2026-12-01,flycast-linux-arm,80
 2026-12-01,flycast-mac,0
 2026-12-01,flycast-windows,46
@@ -7905,7 +7905,7 @@ date,name,total
 2026-12-01,mgba-mac,0
 2026-12-01,mgba-windows,113
 2026-12-01,model2-linux,1129
-2026-12-01,model2-linux-arm,588
+2026-12-01,model2-linux-arm,589
 2026-12-01,model2-mac,0
 2026-12-01,model2-windows,15
 2026-12-01,pcsx2-linux,4723
