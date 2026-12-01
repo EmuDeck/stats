@@ -7887,11 +7887,11 @@ date,name,total
 2026-12-01,esde-linux,3946
 2026-12-01,esde-linux-arm,859
 2026-12-01,esde-mac,0
-2026-12-01,esde-windows,1092
+2026-12-01,esde-windows,1093
 2026-12-01,flycast-linux,281
 2026-12-01,flycast-linux-arm,78
 2026-12-01,flycast-mac,0
-2026-12-01,flycast-windows,45
+2026-12-01,flycast-windows,46
 2026-12-01,mame-linux,157
 2026-12-01,mame-linux-arm,31
 2026-12-01,mame-mac,0
@@ -7927,8 +7927,8 @@ date,name,total
 2026-12-01,ra-linux,1627
 2026-12-01,ra-linux-arm,716
 2026-12-01,ra-mac,0
-2026-12-01,ra-windows,274
-2026-12-01,rmg-linux,278
+2026-12-01,ra-windows,275
+2026-12-01,rmg-linux,279
 2026-12-01,rmg-linux-arm,117
 2026-12-01,rmg-mac,0
 2026-12-01,rmg-windows,0
