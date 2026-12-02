@@ -1,6 +1,6 @@
 # Estadísticas de EmuDeck
 
-Actualizado: 2026-12-02 19:10 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
+Actualizado: 2026-12-02 19:39 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
 
 ## Arranques de la app (comprobaciones de actualización)
 
@@ -104,7 +104,7 @@ Instalaciones de EmuDeck con el backend en una rama early, y cuántas de ellas i
 | | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|
 | Instalaciones early | 132 | 677 | 1535 |
-| Con CloudSync | 292 | 1393 | 2725 |
+| Con CloudSync | 292 | 1393 | 2726 |
 | % con CloudSync | | | 178% |
 
 Línea de arriba: instalaciones early. Línea de abajo: de ellas, con CloudSync.
@@ -133,7 +133,7 @@ xychart-beta
 | xenia | 3862 | 788 | 527 | 610 | 2804 | 5177 |
 | vita3k | 3772 | 849 | 161 | 594 | 2623 | 4782 |
 | shadps4 | 3621 | 272 | 456 | 468 | 2134 | 4349 |
-| cloudsync | 1782 | 96 | 949 | 297 | 1442 | 2827 |
+| cloudsync | 1783 | 96 | 949 | 297 | 1442 | 2828 |
 | ppsspp | 1507 | 711 | 511 | 352 | 1612 | 2729 |
 | ra | 1664 | 735 | 283 | 346 | 1593 | 2682 |
 | dolphin | 1644 | 782 | 250 | 334 | 1570 | 2676 |
@@ -151,6 +151,6 @@ xychart-beta
 | mame | 163 | 33 | 71 | 32 | 159 | 267 |
 | eden | 205 | 11 | 26 | 42 | 138 | 242 |
 | pegasus | 67 | 4 | 35 | 17 | 64 | 106 |
-| ares | 25 | 3 | 0 | 3 | 16 | 28 |
+| ares | 26 | 3 | 0 | 3 | 16 | 29 |
 | yuzu | 19 | 0 | 9 | 2 | 16 | 28 |
 | citron | 6 | 2 | 3 | 0 | 6 | 11 |
