@@ -1,6 +1,6 @@
 # Estadísticas de EmuDeck
 
-Actualizado: 2026-12-02 16:13 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
+Actualizado: 2026-12-02 16:42 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
 
 ## Arranques de la app (comprobaciones de actualización)
 
@@ -104,7 +104,7 @@ Instalaciones de EmuDeck con el backend en una rama early, y cuántas de ellas i
 | | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|
 | Instalaciones early | 132 | 677 | 1534 |
-| Con CloudSync | 292 | 1393 | 2714 |
+| Con CloudSync | 292 | 1393 | 2716 |
 | % con CloudSync | | | 177% |
 
 Línea de arriba: instalaciones early. Línea de abajo: de ellas, con CloudSync.
@@ -123,20 +123,20 @@ xychart-beta
 | Emulador | Linux (total) | Linux ARM (total) | Windows (total) | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|---|---|---|
 | esde | 4024 | 884 | 1109 | 706 | 3374 | 6017 |
-| azahar | 4260 | 1055 | 611 | 766 | 3324 | 5926 |
+| azahar | 4260 | 1056 | 611 | 766 | 3324 | 5927 |
 | ryujinx | 4191 | 1039 | 577 | 721 | 3292 | 5807 |
 | duckstation | 4568 | 966 | 229 | 710 | 3176 | 5763 |
 | rpcs3 | 4393 | 983 | 228 | 701 | 3132 | 5604 |
-| srm | 4035 | 811 | 732 | 677 | 3201 | 5578 |
+| srm | 4035 | 811 | 733 | 677 | 3201 | 5579 |
 | pcsx2 | 4803 | 44 | 637 | 617 | 2792 | 5484 |
 | cemu | 4146 | 921 | 215 | 642 | 2890 | 5282 |
-| xenia | 3860 | 784 | 526 | 610 | 2804 | 5170 |
+| xenia | 3860 | 784 | 527 | 610 | 2804 | 5171 |
 | vita3k | 3770 | 845 | 161 | 594 | 2623 | 4776 |
 | shadps4 | 3619 | 272 | 456 | 468 | 2134 | 4347 |
-| cloudsync | 1775 | 96 | 945 | 297 | 1442 | 2816 |
+| cloudsync | 1777 | 96 | 945 | 297 | 1442 | 2818 |
 | ppsspp | 1505 | 707 | 511 | 352 | 1612 | 2723 |
 | ra | 1662 | 731 | 282 | 346 | 1593 | 2675 |
-| dolphin | 1642 | 778 | 247 | 334 | 1570 | 2667 |
+| dolphin | 1642 | 778 | 248 | 334 | 1570 | 2668 |
 | xemu | 1384 | 608 | 182 | 270 | 1261 | 2174 |
 | melonds | 1344 | 620 | 173 | 272 | 1253 | 2137 |
 | primehack | 1277 | 635 | 190 | 284 | 1289 | 2102 |
