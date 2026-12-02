@@ -1,6 +1,6 @@
 # Estadísticas de EmuDeck
 
-Actualizado: 2026-12-02 05:12 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
+Actualizado: 2026-12-02 05:41 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
 
 ## Arranques de la app (comprobaciones de actualización)
 
@@ -55,7 +55,7 @@ Cada `setup` descarga `system-<sistema>.txt` y cada instalación de un emulador 
 |---|---|---|---|---|
 | linux | 28 | 200 | 929 | 1773 |
 | linux-arm | 22 | 172 | 750 | 891 |
-| windows | 6 | 62 | 294 | 555 |
+| windows | 6 | 62 | 294 | 556 |
 
 ```mermaid
 xychart-beta
@@ -104,7 +104,7 @@ Instalaciones de EmuDeck con el backend en una rama early, y cuántas de ellas i
 | | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|
 | Instalaciones early | 132 | 677 | 1527 |
-| Con CloudSync | 292 | 1393 | 2693 |
+| Con CloudSync | 292 | 1393 | 2695 |
 | % con CloudSync | | | 176% |
 
 Línea de arriba: instalaciones early. Línea de abajo: de ellas, con CloudSync.
@@ -122,19 +122,19 @@ xychart-beta
 
 | Emulador | Linux (total) | Linux ARM (total) | Windows (total) | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|---|---|---|
-| esde | 4006 | 879 | 1108 | 706 | 3374 | 5993 |
-| azahar | 4239 | 1049 | 610 | 766 | 3324 | 5898 |
+| esde | 4006 | 879 | 1109 | 706 | 3374 | 5994 |
+| azahar | 4239 | 1049 | 611 | 766 | 3324 | 5899 |
 | ryujinx | 4171 | 1034 | 577 | 721 | 3292 | 5782 |
 | duckstation | 4545 | 964 | 229 | 710 | 3176 | 5738 |
 | rpcs3 | 4375 | 977 | 228 | 701 | 3132 | 5580 |
 | srm | 4011 | 809 | 727 | 677 | 3201 | 5547 |
-| pcsx2 | 4780 | 44 | 636 | 617 | 2792 | 5460 |
+| pcsx2 | 4780 | 44 | 637 | 617 | 2792 | 5461 |
 | cemu | 4124 | 916 | 215 | 642 | 2890 | 5255 |
-| xenia | 3844 | 781 | 525 | 610 | 2804 | 5150 |
+| xenia | 3844 | 781 | 526 | 610 | 2804 | 5151 |
 | vita3k | 3753 | 841 | 161 | 594 | 2623 | 4755 |
-| shadps4 | 3601 | 272 | 455 | 468 | 2134 | 4328 |
-| cloudsync | 1760 | 96 | 939 | 297 | 1442 | 2795 |
-| ppsspp | 1499 | 706 | 510 | 352 | 1612 | 2715 |
+| shadps4 | 3601 | 272 | 456 | 468 | 2134 | 4329 |
+| cloudsync | 1761 | 96 | 940 | 297 | 1442 | 2797 |
+| ppsspp | 1499 | 706 | 511 | 352 | 1612 | 2716 |
 | ra | 1656 | 729 | 282 | 346 | 1593 | 2667 |
 | dolphin | 1633 | 776 | 247 | 334 | 1570 | 2656 |
 | xemu | 1378 | 606 | 182 | 270 | 1261 | 2166 |
