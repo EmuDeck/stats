@@ -1,6 +1,6 @@
 # Estadísticas de EmuDeck
 
-Actualizado: 2026-12-02 00:30 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
+Actualizado: 2026-12-02 01:22 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
 
 ## Arranques de la app (comprobaciones de actualización)
 
@@ -122,7 +122,7 @@ xychart-beta
 
 | Emulador | Linux (total) | Linux ARM (total) | Windows (total) | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|---|---|---|
-| esde | 3991 | 875 | 1103 | 706 | 3374 | 5969 |
+| esde | 3991 | 876 | 1103 | 706 | 3374 | 5970 |
 | azahar | 4223 | 1044 | 606 | 766 | 3324 | 5873 |
 | ryujinx | 4157 | 1032 | 573 | 721 | 3292 | 5762 |
 | duckstation | 4529 | 958 | 226 | 710 | 3176 | 5713 |
@@ -130,7 +130,7 @@ xychart-beta
 | srm | 4001 | 805 | 723 | 677 | 3201 | 5529 |
 | pcsx2 | 4763 | 44 | 632 | 617 | 2792 | 5439 |
 | cemu | 4109 | 915 | 212 | 642 | 2890 | 5236 |
-| xenia | 3829 | 780 | 521 | 610 | 2804 | 5130 |
+| xenia | 3830 | 780 | 521 | 610 | 2804 | 5131 |
 | vita3k | 3740 | 838 | 157 | 594 | 2623 | 4735 |
 | shadps4 | 3591 | 272 | 450 | 468 | 2134 | 4313 |
 | cloudsync | 1752 | 95 | 935 | 297 | 1442 | 2782 |
