@@ -1,6 +1,6 @@
 # Estadísticas de EmuDeck
 
-Actualizado: 2026-12-02 23:12 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
+Actualizado: 2026-12-02 23:38 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
 
 ## Arranques de la app (comprobaciones de actualización)
 
@@ -55,7 +55,7 @@ Cada `setup` descarga `system-<sistema>.txt` y cada instalación de un emulador 
 |---|---|---|---|---|
 | linux | 28 | 200 | 929 | 1788 |
 | linux-arm | 22 | 172 | 750 | 906 |
-| windows | 6 | 62 | 294 | 560 |
+| windows | 6 | 62 | 294 | 561 |
 
 ```mermaid
 xychart-beta
@@ -103,7 +103,7 @@ Instalaciones de EmuDeck con el backend en una rama early, y cuántas de ellas i
 
 | | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|
-| Instalaciones early | 132 | 677 | 1541 |
+| Instalaciones early | 132 | 677 | 1542 |
 | Con CloudSync | 292 | 1393 | 2735 |
 | % con CloudSync | | | 177% |
 
@@ -122,19 +122,19 @@ xychart-beta
 
 | Emulador | Linux (total) | Linux ARM (total) | Windows (total) | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|---|---|---|
-| esde | 4043 | 892 | 1112 | 706 | 3374 | 6047 |
-| azahar | 4276 | 1065 | 613 | 766 | 3324 | 5954 |
-| ryujinx | 4207 | 1048 | 582 | 721 | 3292 | 5837 |
-| duckstation | 4586 | 974 | 230 | 710 | 3176 | 5790 |
-| rpcs3 | 4411 | 991 | 229 | 701 | 3132 | 5631 |
-| srm | 4051 | 817 | 735 | 677 | 3201 | 5603 |
-| pcsx2 | 4822 | 44 | 639 | 617 | 2792 | 5505 |
-| cemu | 4162 | 928 | 217 | 642 | 2890 | 5307 |
-| xenia | 3877 | 791 | 527 | 610 | 2804 | 5195 |
-| vita3k | 3785 | 852 | 161 | 594 | 2623 | 4798 |
-| shadps4 | 3631 | 273 | 456 | 468 | 2134 | 4360 |
+| esde | 4046 | 892 | 1112 | 706 | 3374 | 6050 |
+| azahar | 4277 | 1065 | 614 | 766 | 3324 | 5956 |
+| ryujinx | 4208 | 1048 | 582 | 721 | 3292 | 5838 |
+| duckstation | 4587 | 974 | 230 | 710 | 3176 | 5791 |
+| rpcs3 | 4412 | 991 | 229 | 701 | 3132 | 5632 |
+| srm | 4055 | 818 | 736 | 677 | 3201 | 5609 |
+| pcsx2 | 4823 | 44 | 640 | 617 | 2792 | 5507 |
+| cemu | 4163 | 928 | 217 | 642 | 2890 | 5308 |
+| xenia | 3878 | 791 | 528 | 610 | 2804 | 5197 |
+| vita3k | 3786 | 852 | 161 | 594 | 2623 | 4799 |
+| shadps4 | 3632 | 273 | 457 | 468 | 2134 | 4362 |
 | cloudsync | 1793 | 97 | 949 | 297 | 1442 | 2839 |
-| ppsspp | 1512 | 715 | 512 | 352 | 1612 | 2739 |
+| ppsspp | 1512 | 715 | 513 | 352 | 1612 | 2740 |
 | ra | 1668 | 739 | 284 | 346 | 1593 | 2691 |
 | dolphin | 1650 | 786 | 252 | 334 | 1570 | 2688 |
 | xemu | 1390 | 615 | 182 | 270 | 1261 | 2187 |
