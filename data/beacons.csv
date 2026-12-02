@@ -8003,7 +8003,7 @@ date,name,total
 2026-12-02,citron-linux-arm,2
 2026-12-02,citron-mac,0
 2026-12-02,citron-windows,3
-2026-12-02,cloudsync-linux,1766
+2026-12-02,cloudsync-linux,1767
 2026-12-02,cloudsync-linux-arm,96
 2026-12-02,cloudsync-windows,944
 2026-12-02,dolphin-linux,1639
@@ -8014,7 +8014,7 @@ date,name,total
 2026-12-02,duckstation-linux-arm,966
 2026-12-02,duckstation-mac,0
 2026-12-02,duckstation-windows,229
-2026-12-02,early-cloudsync-linux,1722
+2026-12-02,early-cloudsync-linux,1723
 2026-12-02,early-cloudsync-linux-arm,83
 2026-12-02,early-cloudsync-windows,899
 2026-12-02,early-linux,889
@@ -8024,7 +8024,7 @@ date,name,total
 2026-12-02,eden-linux-arm,11
 2026-12-02,eden-mac,0
 2026-12-02,eden-windows,26
-2026-12-02,esde-linux,4013
+2026-12-02,esde-linux,4014
 2026-12-02,esde-linux-arm,881
 2026-12-02,esde-mac,0
 2026-12-02,esde-windows,1109
@@ -8072,11 +8072,11 @@ date,name,total
 2026-12-02,rmg-linux-arm,121
 2026-12-02,rmg-mac,0
 2026-12-02,rmg-windows,0
-2026-12-02,rpcs3-linux,4384
+2026-12-02,rpcs3-linux,4385
 2026-12-02,rpcs3-linux-arm,979
 2026-12-02,rpcs3-mac,0
 2026-12-02,rpcs3-windows,228
-2026-12-02,ryujinx-linux,4182
+2026-12-02,ryujinx-linux,4183
 2026-12-02,ryujinx-linux-arm,1036
 2026-12-02,ryujinx-mac,0
 2026-12-02,ryujinx-windows,577
@@ -8084,11 +8084,11 @@ date,name,total
 2026-12-02,scummvm-linux-arm,539
 2026-12-02,scummvm-mac,0
 2026-12-02,scummvm-windows,123
-2026-12-02,shadps4-linux,3611
+2026-12-02,shadps4-linux,3612
 2026-12-02,shadps4-linux-arm,272
 2026-12-02,shadps4-mac,0
 2026-12-02,shadps4-windows,456
-2026-12-02,srm-linux,4025
+2026-12-02,srm-linux,4026
 2026-12-02,srm-linux-arm,810
 2026-12-02,srm-mac,0
 2026-12-02,srm-windows,728
@@ -8103,7 +8103,7 @@ date,name,total
 2026-12-02,system-mac,0
 2026-12-02,system-steamos,0
 2026-12-02,system-windows,556
-2026-12-02,vita3k-linux,3763
+2026-12-02,vita3k-linux,3764
 2026-12-02,vita3k-linux-arm,843
 2026-12-02,vita3k-mac,0
 2026-12-02,vita3k-windows,161
