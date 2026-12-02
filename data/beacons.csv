@@ -7995,7 +7995,7 @@ date,name,total
 2026-12-02,bigpemu-linux-arm,65
 2026-12-02,bigpemu-mac,0
 2026-12-02,bigpemu-windows,55
-2026-12-02,cemu-linux,4140
+2026-12-02,cemu-linux,4141
 2026-12-02,cemu-linux-arm,918
 2026-12-02,cemu-mac,0
 2026-12-02,cemu-windows,215
@@ -8028,7 +8028,7 @@ date,name,total
 2026-12-02,esde-linux-arm,881
 2026-12-02,esde-mac,0
 2026-12-02,esde-windows,1109
-2026-12-02,flycast-linux,283
+2026-12-02,flycast-linux,284
 2026-12-02,flycast-linux-arm,81
 2026-12-02,flycast-mac,0
 2026-12-02,flycast-windows,46
