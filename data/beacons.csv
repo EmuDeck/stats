@@ -7987,15 +7987,15 @@ date,name,total
 2026-12-02,armsx2-linux-arm,1065
 2026-12-02,armsx2-mac,0
 2026-12-02,armsx2-windows,0
-2026-12-02,azahar-linux,4243
+2026-12-02,azahar-linux,4244
 2026-12-02,azahar-linux-arm,1050
 2026-12-02,azahar-mac,0
 2026-12-02,azahar-windows,611
-2026-12-02,bigpemu-linux,1116
+2026-12-02,bigpemu-linux,1117
 2026-12-02,bigpemu-linux-arm,65
 2026-12-02,bigpemu-mac,0
 2026-12-02,bigpemu-windows,55
-2026-12-02,cemu-linux,4127
+2026-12-02,cemu-linux,4128
 2026-12-02,cemu-linux-arm,917
 2026-12-02,cemu-mac,0
 2026-12-02,cemu-windows,215
@@ -8024,7 +8024,7 @@ date,name,total
 2026-12-02,eden-linux-arm,11
 2026-12-02,eden-mac,0
 2026-12-02,eden-windows,26
-2026-12-02,esde-linux,4008
+2026-12-02,esde-linux,4009
 2026-12-02,esde-linux-arm,880
 2026-12-02,esde-mac,0
 2026-12-02,esde-windows,1109
@@ -8040,7 +8040,7 @@ date,name,total
 2026-12-02,melonds-linux-arm,620
 2026-12-02,melonds-mac,0
 2026-12-02,melonds-windows,173
-2026-12-02,mgba-linux,1770
+2026-12-02,mgba-linux,1771
 2026-12-02,mgba-linux-arm,204
 2026-12-02,mgba-mac,0
 2026-12-02,mgba-windows,114
@@ -8048,7 +8048,7 @@ date,name,total
 2026-12-02,model2-linux-arm,594
 2026-12-02,model2-mac,0
 2026-12-02,model2-windows,15
-2026-12-02,pcsx2-linux,4784
+2026-12-02,pcsx2-linux,4785
 2026-12-02,pcsx2-linux-arm,44
 2026-12-02,pcsx2-mac,0
 2026-12-02,pcsx2-windows,637
@@ -8091,7 +8091,7 @@ date,name,total
 2026-12-02,srm-linux,4018
 2026-12-02,srm-linux-arm,810
 2026-12-02,srm-mac,0
-2026-12-02,srm-windows,727
+2026-12-02,srm-windows,728
 2026-12-02,supermodel-linux,1165
 2026-12-02,supermodel-linux-arm,567
 2026-12-02,supermodel-mac,0
