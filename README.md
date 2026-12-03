@@ -1,6 +1,6 @@
 # Estadísticas de EmuDeck
 
-Actualizado: 2026-12-03 14:42 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
+Actualizado: 2026-12-03 15:12 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
 
 ## Arranques de la app (comprobaciones de actualización)
 
@@ -129,14 +129,14 @@ xychart-beta
 | rpcs3 | 4443 | 999 | 229 | 671 | 3138 | 5671 |
 | srm | 4082 | 826 | 747 | 665 | 3211 | 5655 |
 | pcsx2 | 4858 | 44 | 640 | 599 | 2775 | 5542 |
-| cemu | 4192 | 936 | 217 | 629 | 2904 | 5345 |
+| cemu | 4193 | 936 | 217 | 629 | 2904 | 5346 |
 | xenia | 3901 | 796 | 528 | 590 | 2817 | 5225 |
 | vita3k | 3812 | 859 | 161 | 578 | 2638 | 4832 |
 | shadps4 | 3651 | 274 | 457 | 461 | 2123 | 4382 |
 | cloudsync | 1797 | 98 | 953 | 309 | 1448 | 2848 |
 | ppsspp | 1518 | 723 | 513 | 340 | 1622 | 2754 |
-| ra | 1674 | 747 | 284 | 336 | 1600 | 2705 |
-| dolphin | 1657 | 793 | 252 | 329 | 1590 | 2702 |
+| ra | 1674 | 747 | 285 | 336 | 1600 | 2706 |
+| dolphin | 1658 | 793 | 252 | 329 | 1590 | 2703 |
 | xemu | 1395 | 620 | 182 | 263 | 1272 | 2197 |
 | melonds | 1355 | 634 | 174 | 265 | 1268 | 2163 |
 | primehack | 1289 | 646 | 190 | 278 | 1294 | 2125 |
