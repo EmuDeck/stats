@@ -1,6 +1,6 @@
 # Estadísticas de EmuDeck
 
-Actualizado: 2026-12-03 04:13 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
+Actualizado: 2026-12-03 04:43 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
 
 ## Arranques de la app (comprobaciones de actualización)
 
@@ -104,7 +104,7 @@ Instalaciones de EmuDeck con el backend en una rama early, y cuántas de ellas i
 | | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|
 | Instalaciones early | 129 | 666 | 1542 |
-| Con CloudSync | 300 | 1395 | 2741 |
+| Con CloudSync | 300 | 1395 | 2742 |
 | % con CloudSync | | | 178% |
 
 Línea de arriba: instalaciones early. Línea de abajo: de ellas, con CloudSync.
@@ -122,18 +122,18 @@ xychart-beta
 
 | Emulador | Linux (total) | Linux ARM (total) | Windows (total) | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|---|---|---|
-| esde | 4059 | 893 | 1115 | 685 | 3362 | 6067 |
-| azahar | 4289 | 1069 | 614 | 747 | 3334 | 5972 |
+| esde | 4060 | 893 | 1115 | 685 | 3362 | 6068 |
+| azahar | 4290 | 1070 | 614 | 747 | 3334 | 5974 |
 | ryujinx | 4220 | 1050 | 582 | 688 | 3308 | 5852 |
-| duckstation | 4600 | 979 | 230 | 689 | 3186 | 5809 |
-| rpcs3 | 4422 | 993 | 229 | 671 | 3138 | 5644 |
-| srm | 4064 | 823 | 738 | 665 | 3211 | 5625 |
-| pcsx2 | 4834 | 44 | 640 | 599 | 2775 | 5518 |
-| cemu | 4173 | 933 | 217 | 629 | 2904 | 5323 |
+| duckstation | 4601 | 979 | 230 | 689 | 3186 | 5810 |
+| rpcs3 | 4423 | 993 | 229 | 671 | 3138 | 5645 |
+| srm | 4065 | 823 | 738 | 665 | 3211 | 5626 |
+| pcsx2 | 4835 | 44 | 640 | 599 | 2775 | 5519 |
+| cemu | 4174 | 933 | 217 | 629 | 2904 | 5324 |
 | xenia | 3886 | 793 | 528 | 590 | 2817 | 5207 |
 | vita3k | 3797 | 856 | 161 | 578 | 2638 | 4814 |
-| shadps4 | 3641 | 274 | 457 | 461 | 2123 | 4372 |
-| cloudsync | 1797 | 97 | 951 | 309 | 1448 | 2845 |
+| shadps4 | 3642 | 274 | 457 | 461 | 2123 | 4373 |
+| cloudsync | 1797 | 98 | 951 | 309 | 1448 | 2846 |
 | ppsspp | 1513 | 719 | 513 | 340 | 1622 | 2745 |
 | ra | 1669 | 743 | 284 | 336 | 1600 | 2696 |
 | dolphin | 1652 | 790 | 252 | 329 | 1590 | 2694 |
