@@ -1,6 +1,6 @@
 # Estadísticas de EmuDeck
 
-Actualizado: 2026-12-03 12:48 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
+Actualizado: 2026-12-03 13:12 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
 
 ## Arranques de la app (comprobaciones de actualización)
 
@@ -104,8 +104,8 @@ Instalaciones de EmuDeck con el backend en una rama early, y cuántas de ellas i
 | | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|
 | Instalaciones early | 129 | 666 | 1545 |
-| Con CloudSync | 300 | 1395 | 2742 |
-| % con CloudSync | | | 177% |
+| Con CloudSync | 300 | 1395 | 2743 |
+| % con CloudSync | | | 178% |
 
 Línea de arriba: instalaciones early. Línea de abajo: de ellas, con CloudSync.
 
@@ -122,18 +122,18 @@ xychart-beta
 
 | Emulador | Linux (total) | Linux ARM (total) | Windows (total) | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|---|---|---|
-| esde | 4071 | 898 | 1117 | 685 | 3362 | 6086 |
-| azahar | 4306 | 1074 | 614 | 747 | 3334 | 5994 |
+| esde | 4072 | 898 | 1117 | 685 | 3362 | 6087 |
+| azahar | 4307 | 1074 | 614 | 747 | 3334 | 5995 |
 | ryujinx | 4233 | 1053 | 582 | 688 | 3308 | 5868 |
-| duckstation | 4616 | 983 | 230 | 689 | 3186 | 5829 |
-| rpcs3 | 4439 | 999 | 229 | 671 | 3138 | 5667 |
-| srm | 4077 | 826 | 747 | 665 | 3211 | 5650 |
-| pcsx2 | 4853 | 44 | 640 | 599 | 2775 | 5537 |
+| duckstation | 4617 | 983 | 231 | 689 | 3186 | 5831 |
+| rpcs3 | 4440 | 999 | 229 | 671 | 3138 | 5668 |
+| srm | 4078 | 826 | 747 | 665 | 3211 | 5651 |
+| pcsx2 | 4854 | 44 | 640 | 599 | 2775 | 5538 |
 | cemu | 4190 | 936 | 217 | 629 | 2904 | 5343 |
 | xenia | 3899 | 796 | 528 | 590 | 2817 | 5223 |
 | vita3k | 3809 | 859 | 161 | 578 | 2638 | 4829 |
 | shadps4 | 3649 | 274 | 457 | 461 | 2123 | 4380 |
-| cloudsync | 1797 | 98 | 952 | 309 | 1448 | 2847 |
+| cloudsync | 1797 | 98 | 953 | 309 | 1448 | 2848 |
 | ppsspp | 1518 | 723 | 513 | 340 | 1622 | 2754 |
 | ra | 1674 | 747 | 284 | 336 | 1600 | 2705 |
 | dolphin | 1657 | 793 | 252 | 329 | 1590 | 2702 |
