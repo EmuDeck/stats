@@ -8164,8 +8164,8 @@ date,name,total
 2026-12-03,eden-linux-arm,11
 2026-12-03,eden-mac,0
 2026-12-03,eden-windows,26
-2026-12-03,esde-linux,4064
-2026-12-03,esde-linux-arm,897
+2026-12-03,esde-linux,4065
+2026-12-03,esde-linux-arm,898
 2026-12-03,esde-mac,0
 2026-12-03,esde-windows,1117
 2026-12-03,flycast-linux,286
@@ -8229,7 +8229,7 @@ date,name,total
 2026-12-03,shadps4-mac,0
 2026-12-03,shadps4-windows,457
 2026-12-03,srm-linux,4072
-2026-12-03,srm-linux-arm,825
+2026-12-03,srm-linux-arm,826
 2026-12-03,srm-mac,0
 2026-12-03,srm-windows,747
 2026-12-03,supermodel-linux,1178
