@@ -8127,7 +8127,7 @@ date,name,total
 2026-12-03,armsx2-linux-arm,1086
 2026-12-03,armsx2-mac,0
 2026-12-03,armsx2-windows,0
-2026-12-03,azahar-linux,4298
+2026-12-03,azahar-linux,4299
 2026-12-03,azahar-linux-arm,1074
 2026-12-03,azahar-mac,0
 2026-12-03,azahar-windows,614
@@ -8164,7 +8164,7 @@ date,name,total
 2026-12-03,eden-linux-arm,11
 2026-12-03,eden-mac,0
 2026-12-03,eden-windows,26
-2026-12-03,esde-linux,4066
+2026-12-03,esde-linux,4067
 2026-12-03,esde-linux-arm,898
 2026-12-03,esde-mac,0
 2026-12-03,esde-windows,1117
@@ -8188,7 +8188,7 @@ date,name,total
 2026-12-03,model2-linux-arm,605
 2026-12-03,model2-mac,0
 2026-12-03,model2-windows,15
-2026-12-03,pcsx2-linux,4845
+2026-12-03,pcsx2-linux,4846
 2026-12-03,pcsx2-linux-arm,44
 2026-12-03,pcsx2-mac,0
 2026-12-03,pcsx2-windows,640
@@ -8200,7 +8200,7 @@ date,name,total
 2026-12-03,ppsspp-linux-arm,723
 2026-12-03,ppsspp-mac,0
 2026-12-03,ppsspp-windows,513
-2026-12-03,primehack-linux,1286
+2026-12-03,primehack-linux,1287
 2026-12-03,primehack-linux-arm,646
 2026-12-03,primehack-mac,0
 2026-12-03,primehack-windows,190
@@ -8212,7 +8212,7 @@ date,name,total
 2026-12-03,rmg-linux-arm,125
 2026-12-03,rmg-mac,0
 2026-12-03,rmg-windows,0
-2026-12-03,rpcs3-linux,4431
+2026-12-03,rpcs3-linux,4432
 2026-12-03,rpcs3-linux-arm,996
 2026-12-03,rpcs3-mac,0
 2026-12-03,rpcs3-windows,229
@@ -8238,7 +8238,7 @@ date,name,total
 2026-12-03,supermodel-windows,58
 2026-12-03,system-bazzite,0
 2026-12-03,system-chimeraos,0
-2026-12-03,system-linux,1793
+2026-12-03,system-linux,1794
 2026-12-03,system-linux-arm,914
 2026-12-03,system-mac,0
 2026-12-03,system-steamos,0
