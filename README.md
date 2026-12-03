@@ -1,6 +1,6 @@
 # Estadísticas de EmuDeck
 
-Actualizado: 2026-12-03 14:13 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
+Actualizado: 2026-12-03 14:42 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
 
 ## Arranques de la app (comprobaciones de actualización)
 
@@ -54,7 +54,7 @@ Cada `setup` descarga `system-<sistema>.txt` y cada instalación de un emulador 
 | Sistema | Ayer | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|---|
 | linux | 22 | 195 | 931 | 1796 |
-| linux-arm | 19 | 163 | 768 | 915 |
+| linux-arm | 19 | 163 | 768 | 917 |
 | windows | 12 | 68 | 290 | 561 |
 
 ```mermaid
@@ -103,9 +103,9 @@ Instalaciones de EmuDeck con el backend en una rama early, y cuántas de ellas i
 
 | | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|
-| Instalaciones early | 129 | 666 | 1545 |
+| Instalaciones early | 129 | 666 | 1547 |
 | Con CloudSync | 300 | 1395 | 2743 |
-| % con CloudSync | | | 178% |
+| % con CloudSync | | | 177% |
 
 Línea de arriba: instalaciones early. Línea de abajo: de ellas, con CloudSync.
 
@@ -122,13 +122,13 @@ xychart-beta
 
 | Emulador | Linux (total) | Linux ARM (total) | Windows (total) | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|---|---|---|
-| esde | 4075 | 898 | 1117 | 685 | 3362 | 6090 |
+| esde | 4076 | 898 | 1118 | 685 | 3362 | 6092 |
 | azahar | 4310 | 1074 | 614 | 747 | 3334 | 5998 |
-| ryujinx | 4236 | 1053 | 582 | 688 | 3308 | 5871 |
-| duckstation | 4620 | 983 | 231 | 689 | 3186 | 5834 |
+| ryujinx | 4236 | 1053 | 583 | 688 | 3308 | 5872 |
+| duckstation | 4621 | 983 | 231 | 689 | 3186 | 5835 |
 | rpcs3 | 4443 | 999 | 229 | 671 | 3138 | 5671 |
-| srm | 4081 | 826 | 747 | 665 | 3211 | 5654 |
-| pcsx2 | 4857 | 44 | 640 | 599 | 2775 | 5541 |
+| srm | 4082 | 826 | 747 | 665 | 3211 | 5655 |
+| pcsx2 | 4858 | 44 | 640 | 599 | 2775 | 5542 |
 | cemu | 4192 | 936 | 217 | 629 | 2904 | 5345 |
 | xenia | 3901 | 796 | 528 | 590 | 2817 | 5225 |
 | vita3k | 3812 | 859 | 161 | 578 | 2638 | 4832 |
@@ -140,7 +140,7 @@ xychart-beta
 | xemu | 1395 | 620 | 182 | 263 | 1272 | 2197 |
 | melonds | 1355 | 634 | 174 | 265 | 1268 | 2163 |
 | primehack | 1289 | 646 | 190 | 278 | 1294 | 2125 |
-| mgba | 1791 | 205 | 114 | 214 | 1108 | 2110 |
+| mgba | 1792 | 205 | 114 | 214 | 1108 | 2111 |
 | supermodel | 1178 | 579 | 58 | 211 | 1071 | 1815 |
 | scummvm | 1137 | 549 | 123 | 221 | 1075 | 1809 |
 | model2 | 1158 | 606 | 15 | 209 | 1056 | 1779 |

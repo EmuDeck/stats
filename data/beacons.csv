@@ -8150,7 +8150,7 @@ date,name,total
 2026-12-03,dolphin-linux-arm,793
 2026-12-03,dolphin-mac,0
 2026-12-03,dolphin-windows,252
-2026-12-03,duckstation-linux,4620
+2026-12-03,duckstation-linux,4621
 2026-12-03,duckstation-linux-arm,983
 2026-12-03,duckstation-mac,0
 2026-12-03,duckstation-windows,231
@@ -8158,16 +8158,16 @@ date,name,total
 2026-12-03,early-cloudsync-linux-arm,85
 2026-12-03,early-cloudsync-windows,907
 2026-12-03,early-linux,895
-2026-12-03,early-linux-arm,241
+2026-12-03,early-linux-arm,243
 2026-12-03,early-windows,409
 2026-12-03,eden-linux,205
 2026-12-03,eden-linux-arm,11
 2026-12-03,eden-mac,0
 2026-12-03,eden-windows,26
-2026-12-03,esde-linux,4075
+2026-12-03,esde-linux,4076
 2026-12-03,esde-linux-arm,898
 2026-12-03,esde-mac,0
-2026-12-03,esde-windows,1117
+2026-12-03,esde-windows,1118
 2026-12-03,flycast-linux,286
 2026-12-03,flycast-linux-arm,82
 2026-12-03,flycast-mac,0
@@ -8180,7 +8180,7 @@ date,name,total
 2026-12-03,melonds-linux-arm,634
 2026-12-03,melonds-mac,0
 2026-12-03,melonds-windows,174
-2026-12-03,mgba-linux,1791
+2026-12-03,mgba-linux,1792
 2026-12-03,mgba-linux-arm,205
 2026-12-03,mgba-mac,0
 2026-12-03,mgba-windows,114
@@ -8188,7 +8188,7 @@ date,name,total
 2026-12-03,model2-linux-arm,606
 2026-12-03,model2-mac,0
 2026-12-03,model2-windows,15
-2026-12-03,pcsx2-linux,4857
+2026-12-03,pcsx2-linux,4858
 2026-12-03,pcsx2-linux-arm,44
 2026-12-03,pcsx2-mac,0
 2026-12-03,pcsx2-windows,640
@@ -8219,7 +8219,7 @@ date,name,total
 2026-12-03,ryujinx-linux,4236
 2026-12-03,ryujinx-linux-arm,1053
 2026-12-03,ryujinx-mac,0
-2026-12-03,ryujinx-windows,582
+2026-12-03,ryujinx-windows,583
 2026-12-03,scummvm-linux,1137
 2026-12-03,scummvm-linux-arm,549
 2026-12-03,scummvm-mac,0
@@ -8228,7 +8228,7 @@ date,name,total
 2026-12-03,shadps4-linux-arm,274
 2026-12-03,shadps4-mac,0
 2026-12-03,shadps4-windows,457
-2026-12-03,srm-linux,4081
+2026-12-03,srm-linux,4082
 2026-12-03,srm-linux-arm,826
 2026-12-03,srm-mac,0
 2026-12-03,srm-windows,747
@@ -8239,7 +8239,7 @@ date,name,total
 2026-12-03,system-bazzite,0
 2026-12-03,system-chimeraos,0
 2026-12-03,system-linux,1796
-2026-12-03,system-linux-arm,915
+2026-12-03,system-linux-arm,917
 2026-12-03,system-mac,0
 2026-12-03,system-steamos,0
 2026-12-03,system-windows,561
