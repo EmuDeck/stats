@@ -8143,9 +8143,9 @@ date,name,total
 2026-12-03,citron-linux-arm,2
 2026-12-03,citron-mac,0
 2026-12-03,citron-windows,3
-2026-12-03,cloudsync-linux,1797
+2026-12-03,cloudsync-linux,1798
 2026-12-03,cloudsync-linux-arm,98
-2026-12-03,cloudsync-windows,953
+2026-12-03,cloudsync-windows,954
 2026-12-03,dolphin-linux,1658
 2026-12-03,dolphin-linux-arm,793
 2026-12-03,dolphin-mac,0
@@ -8154,9 +8154,9 @@ date,name,total
 2026-12-03,duckstation-linux-arm,983
 2026-12-03,duckstation-mac,0
 2026-12-03,duckstation-windows,232
-2026-12-03,early-cloudsync-linux,1751
+2026-12-03,early-cloudsync-linux,1752
 2026-12-03,early-cloudsync-linux-arm,85
-2026-12-03,early-cloudsync-windows,907
+2026-12-03,early-cloudsync-windows,908
 2026-12-03,early-linux,895
 2026-12-03,early-linux-arm,243
 2026-12-03,early-windows,409
@@ -8167,7 +8167,7 @@ date,name,total
 2026-12-03,esde-linux,4077
 2026-12-03,esde-linux-arm,898
 2026-12-03,esde-mac,0
-2026-12-03,esde-windows,1118
+2026-12-03,esde-windows,1119
 2026-12-03,flycast-linux,286
 2026-12-03,flycast-linux-arm,82
 2026-12-03,flycast-mac,0
@@ -8231,7 +8231,7 @@ date,name,total
 2026-12-03,srm-linux,4083
 2026-12-03,srm-linux-arm,826
 2026-12-03,srm-mac,0
-2026-12-03,srm-windows,748
+2026-12-03,srm-windows,749
 2026-12-03,supermodel-linux,1178
 2026-12-03,supermodel-linux-arm,579
 2026-12-03,supermodel-mac,0
