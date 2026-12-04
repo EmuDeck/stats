@@ -8328,7 +8328,7 @@ date,name,total
 2026-12-04,model2-linux-arm,624
 2026-12-04,model2-mac,0
 2026-12-04,model2-windows,15
-2026-12-04,pcsx2-linux,4916
+2026-12-04,pcsx2-linux,4917
 2026-12-04,pcsx2-linux-arm,45
 2026-12-04,pcsx2-mac,0
 2026-12-04,pcsx2-windows,645
@@ -8356,7 +8356,7 @@ date,name,total
 2026-12-04,rpcs3-linux-arm,1025
 2026-12-04,rpcs3-mac,0
 2026-12-04,rpcs3-windows,232
-2026-12-04,ryujinx-linux,4285
+2026-12-04,ryujinx-linux,4286
 2026-12-04,ryujinx-linux-arm,1082
 2026-12-04,ryujinx-mac,0
 2026-12-04,ryujinx-windows,590
@@ -8368,7 +8368,7 @@ date,name,total
 2026-12-04,shadps4-linux-arm,275
 2026-12-04,shadps4-mac,0
 2026-12-04,shadps4-windows,460
-2026-12-04,srm-linux,4134
+2026-12-04,srm-linux,4136
 2026-12-04,srm-linux-arm,849
 2026-12-04,srm-mac,0
 2026-12-04,srm-windows,752
@@ -8383,7 +8383,7 @@ date,name,total
 2026-12-04,system-mac,0
 2026-12-04,system-steamos,0
 2026-12-04,system-windows,565
-2026-12-04,vita3k-linux,3856
+2026-12-04,vita3k-linux,3857
 2026-12-04,vita3k-linux-arm,888
 2026-12-04,vita3k-mac,0
 2026-12-04,vita3k-windows,163
