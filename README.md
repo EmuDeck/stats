@@ -1,6 +1,6 @@
 # Estadísticas de EmuDeck
 
-Actualizado: 2026-12-04 18:11 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
+Actualizado: 2026-12-04 18:36 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
 
 ## Arranques de la app (comprobaciones de actualización)
 
@@ -134,7 +134,7 @@ xychart-beta
 | vita3k | 3863 | 903 | 165 | 554 | 2645 | 4931 |
 | shadps4 | 3693 | 277 | 463 | 439 | 2105 | 4433 |
 | cloudsync | 1810 | 99 | 967 | 293 | 1413 | 2876 |
-| ppsspp | 1538 | 763 | 522 | 318 | 1628 | 2823 |
+| ppsspp | 1539 | 763 | 522 | 318 | 1628 | 2824 |
 | ra | 1692 | 792 | 290 | 328 | 1595 | 2774 |
 | dolphin | 1678 | 836 | 256 | 319 | 1599 | 2770 |
 | xemu | 1407 | 658 | 186 | 242 | 1275 | 2251 |
