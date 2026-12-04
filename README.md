@@ -1,6 +1,6 @@
 # Estadísticas de EmuDeck
 
-Actualizado: 2026-12-04 12:14 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
+Actualizado: 2026-12-04 12:39 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
 
 ## Arranques de la app (comprobaciones de actualización)
 
@@ -53,7 +53,7 @@ Cada `setup` descarga `system-<sistema>.txt` y cada instalación de un emulador 
 
 | Sistema | Ayer | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|---|
-| linux | 24 | 198 | 930 | 1818 |
+| linux | 24 | 198 | 930 | 1819 |
 | linux-arm | 20 | 152 | 787 | 949 |
 | windows | 0 | 57 | 280 | 565 |
 
@@ -127,7 +127,7 @@ xychart-beta
 | ryujinx | 4285 | 1082 | 590 | 663 | 3306 | 5957 |
 | duckstation | 4676 | 1015 | 234 | 675 | 3198 | 5925 |
 | rpcs3 | 4495 | 1025 | 232 | 648 | 3144 | 5752 |
-| srm | 4133 | 849 | 752 | 656 | 3218 | 5734 |
+| srm | 4134 | 849 | 752 | 656 | 3218 | 5735 |
 | pcsx2 | 4916 | 45 | 645 | 589 | 2760 | 5606 |
 | cemu | 4234 | 962 | 219 | 609 | 2909 | 5415 |
 | xenia | 3944 | 820 | 532 | 559 | 2806 | 5296 |
@@ -146,7 +146,7 @@ xychart-beta
 | model2 | 1167 | 624 | 15 | 192 | 1058 | 1806 |
 | armsx2 | 381 | 1118 | 0 | 195 | 1062 | 1499 |
 | bigpemu | 1151 | 66 | 56 | 126 | 634 | 1273 |
-| flycast | 287 | 82 | 48 | 37 | 213 | 417 |
+| flycast | 287 | 82 | 49 | 37 | 213 | 418 |
 | rmg | 284 | 130 | 0 | 32 | 232 | 414 |
 | mame | 163 | 33 | 71 | 28 | 154 | 267 |
 | eden | 205 | 11 | 26 | 38 | 137 | 242 |

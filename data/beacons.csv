@@ -8311,7 +8311,7 @@ date,name,total
 2026-12-04,flycast-linux,287
 2026-12-04,flycast-linux-arm,82
 2026-12-04,flycast-mac,0
-2026-12-04,flycast-windows,48
+2026-12-04,flycast-windows,49
 2026-12-04,mame-linux,163
 2026-12-04,mame-linux-arm,33
 2026-12-04,mame-mac,0
@@ -8368,7 +8368,7 @@ date,name,total
 2026-12-04,shadps4-linux-arm,275
 2026-12-04,shadps4-mac,0
 2026-12-04,shadps4-windows,460
-2026-12-04,srm-linux,4133
+2026-12-04,srm-linux,4134
 2026-12-04,srm-linux-arm,849
 2026-12-04,srm-mac,0
 2026-12-04,srm-windows,752
@@ -8378,7 +8378,7 @@ date,name,total
 2026-12-04,supermodel-windows,58
 2026-12-04,system-bazzite,0
 2026-12-04,system-chimeraos,0
-2026-12-04,system-linux,1818
+2026-12-04,system-linux,1819
 2026-12-04,system-linux-arm,949
 2026-12-04,system-mac,0
 2026-12-04,system-steamos,0
