@@ -8399,7 +8399,7 @@ date,name,total
 2026-12-04,yuzu-linux-arm,0
 2026-12-04,yuzu-mac,0
 2026-12-04,yuzu-windows,9
-2026-12-05,ares-linux,26
+2026-12-05,ares-linux,27
 2026-12-05,ares-linux-arm,4
 2026-12-05,ares-mac,0
 2026-12-05,ares-windows,0
@@ -8407,7 +8407,7 @@ date,name,total
 2026-12-05,armsx2-linux-arm,1202
 2026-12-05,armsx2-mac,0
 2026-12-05,armsx2-windows,0
-2026-12-05,azahar-linux,4440
+2026-12-05,azahar-linux,4441
 2026-12-05,azahar-linux-arm,1189
 2026-12-05,azahar-mac,0
 2026-12-05,azahar-windows,630
@@ -8415,7 +8415,7 @@ date,name,total
 2026-12-05,bigpemu-linux-arm,69
 2026-12-05,bigpemu-mac,0
 2026-12-05,bigpemu-windows,59
-2026-12-05,cemu-linux,4305
+2026-12-05,cemu-linux,4306
 2026-12-05,cemu-linux-arm,1035
 2026-12-05,cemu-mac,0
 2026-12-05,cemu-windows,226
@@ -8430,7 +8430,7 @@ date,name,total
 2026-12-05,dolphin-linux-arm,889
 2026-12-05,dolphin-mac,0
 2026-12-05,dolphin-windows,260
-2026-12-05,duckstation-linux,4753
+2026-12-05,duckstation-linux,4754
 2026-12-05,duckstation-linux-arm,1092
 2026-12-05,duckstation-mac,0
 2026-12-05,duckstation-windows,239
@@ -8468,7 +8468,7 @@ date,name,total
 2026-12-05,model2-linux-arm,678
 2026-12-05,model2-mac,0
 2026-12-05,model2-windows,16
-2026-12-05,pcsx2-linux,4999
+2026-12-05,pcsx2-linux,5000
 2026-12-05,pcsx2-linux-arm,49
 2026-12-05,pcsx2-mac,0
 2026-12-05,pcsx2-windows,658
@@ -8492,11 +8492,11 @@ date,name,total
 2026-12-05,rmg-linux-arm,132
 2026-12-05,rmg-mac,0
 2026-12-05,rmg-windows,0
-2026-12-05,rpcs3-linux,4568
+2026-12-05,rpcs3-linux,4569
 2026-12-05,rpcs3-linux-arm,1101
 2026-12-05,rpcs3-mac,0
 2026-12-05,rpcs3-windows,240
-2026-12-05,ryujinx-linux,4358
+2026-12-05,ryujinx-linux,4359
 2026-12-05,ryujinx-linux-arm,1155
 2026-12-05,ryujinx-mac,0
 2026-12-05,ryujinx-windows,601
@@ -8508,7 +8508,7 @@ date,name,total
 2026-12-05,shadps4-linux-arm,281
 2026-12-05,shadps4-mac,0
 2026-12-05,shadps4-windows,468
-2026-12-05,srm-linux,4203
+2026-12-05,srm-linux,4204
 2026-12-05,srm-linux-arm,905
 2026-12-05,srm-mac,0
 2026-12-05,srm-windows,769
@@ -8519,11 +8519,11 @@ date,name,total
 2026-12-05,system-bazzite,0
 2026-12-05,system-chimeraos,0
 2026-12-05,system-linux,1841
-2026-12-05,system-linux-arm,1021
+2026-12-05,system-linux-arm,1022
 2026-12-05,system-mac,0
 2026-12-05,system-steamos,0
 2026-12-05,system-windows,577
-2026-12-05,vita3k-linux,3922
+2026-12-05,vita3k-linux,3923
 2026-12-05,vita3k-linux-arm,958
 2026-12-05,vita3k-mac,0
 2026-12-05,vita3k-windows,167

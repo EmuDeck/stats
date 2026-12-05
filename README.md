@@ -1,6 +1,6 @@
 # Estadísticas de EmuDeck
 
-Actualizado: 2026-12-05 21:07 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
+Actualizado: 2026-12-05 21:34 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
 
 ## Arranques de la app (comprobaciones de actualización)
 
@@ -54,7 +54,7 @@ Cada `setup` descarga `system-<sistema>.txt` y cada instalación de un emulador 
 | Sistema | Ayer | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|---|
 | linux | 15 | 187 | 919 | 1841 |
-| linux-arm | 54 | 191 | 830 | 1021 |
+| linux-arm | 54 | 191 | 830 | 1022 |
 | windows | 11 | 63 | 278 | 577 |
 
 ```mermaid
@@ -123,15 +123,15 @@ xychart-beta
 | Emulador | Linux (total) | Linux ARM (total) | Windows (total) | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|---|---|---|
 | esde | 4196 | 979 | 1146 | 688 | 3360 | 6321 |
-| azahar | 4440 | 1189 | 630 | 746 | 3362 | 6259 |
-| ryujinx | 4358 | 1155 | 601 | 685 | 3321 | 6114 |
-| duckstation | 4753 | 1092 | 239 | 703 | 3223 | 6084 |
-| rpcs3 | 4568 | 1101 | 240 | 670 | 3168 | 5909 |
-| srm | 4203 | 905 | 769 | 675 | 3231 | 5877 |
-| pcsx2 | 4999 | 49 | 658 | 580 | 2736 | 5706 |
-| cemu | 4305 | 1035 | 226 | 636 | 2927 | 5566 |
+| azahar | 4441 | 1189 | 630 | 746 | 3362 | 6260 |
+| ryujinx | 4359 | 1155 | 601 | 685 | 3321 | 6115 |
+| duckstation | 4754 | 1092 | 239 | 703 | 3223 | 6085 |
+| rpcs3 | 4569 | 1101 | 240 | 670 | 3168 | 5910 |
+| srm | 4204 | 905 | 769 | 675 | 3231 | 5878 |
+| pcsx2 | 5000 | 49 | 658 | 580 | 2736 | 5707 |
+| cemu | 4306 | 1035 | 226 | 636 | 2927 | 5567 |
 | xenia | 4007 | 889 | 542 | 590 | 2835 | 5438 |
-| vita3k | 3922 | 958 | 167 | 581 | 2674 | 5047 |
+| vita3k | 3923 | 958 | 167 | 581 | 2674 | 5048 |
 | shadps4 | 3745 | 281 | 468 | 420 | 2069 | 4494 |
 | cloudsync | 1827 | 100 | 981 | 300 | 1389 | 2908 |
 | ppsspp | 1558 | 813 | 530 | 359 | 1658 | 2901 |
@@ -151,6 +151,6 @@ xychart-beta
 | mame | 167 | 35 | 74 | 27 | 153 | 276 |
 | eden | 206 | 11 | 26 | 34 | 136 | 243 |
 | pegasus | 67 | 4 | 35 | 13 | 59 | 106 |
-| ares | 26 | 4 | 0 | 4 | 18 | 30 |
+| ares | 27 | 4 | 0 | 4 | 18 | 31 |
 | yuzu | 19 | 0 | 9 | 2 | 13 | 28 |
 | citron | 6 | 2 | 3 | 0 | 5 | 11 |
