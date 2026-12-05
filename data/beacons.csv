@@ -8408,7 +8408,7 @@ date,name,total
 2026-12-05,armsx2-mac,0
 2026-12-05,armsx2-windows,0
 2026-12-05,azahar-linux,4406
-2026-12-05,azahar-linux-arm,1160
+2026-12-05,azahar-linux-arm,1162
 2026-12-05,azahar-mac,0
 2026-12-05,azahar-windows,627
 2026-12-05,bigpemu-linux,1161
@@ -8457,7 +8457,7 @@ date,name,total
 2026-12-05,mame-mac,0
 2026-12-05,mame-windows,72
 2026-12-05,melonds-linux,1376
-2026-12-05,melonds-linux-arm,691
+2026-12-05,melonds-linux-arm,692
 2026-12-05,melonds-mac,0
 2026-12-05,melonds-windows,178
 2026-12-05,mgba-linux,1832
@@ -8496,7 +8496,7 @@ date,name,total
 2026-12-05,rpcs3-linux-arm,1077
 2026-12-05,rpcs3-mac,0
 2026-12-05,rpcs3-windows,238
-2026-12-05,ryujinx-linux,4326
+2026-12-05,ryujinx-linux,4327
 2026-12-05,ryujinx-linux-arm,1131
 2026-12-05,ryujinx-mac,0
 2026-12-05,ryujinx-windows,596

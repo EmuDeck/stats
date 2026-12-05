@@ -1,6 +1,6 @@
 # Estadísticas de EmuDeck
 
-Actualizado: 2026-12-05 06:14 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
+Actualizado: 2026-12-05 06:40 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
 
 ## Arranques de la app (comprobaciones de actualización)
 
@@ -123,8 +123,8 @@ xychart-beta
 | Emulador | Linux (total) | Linux ARM (total) | Windows (total) | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|---|---|---|
 | esde | 4164 | 959 | 1136 | 688 | 3360 | 6259 |
-| azahar | 4406 | 1160 | 627 | 746 | 3362 | 6193 |
-| ryujinx | 4326 | 1131 | 596 | 685 | 3321 | 6053 |
+| azahar | 4406 | 1162 | 627 | 746 | 3362 | 6195 |
+| ryujinx | 4327 | 1131 | 596 | 685 | 3321 | 6054 |
 | duckstation | 4721 | 1066 | 237 | 703 | 3223 | 6024 |
 | rpcs3 | 4538 | 1077 | 238 | 670 | 3168 | 5853 |
 | srm | 4177 | 888 | 764 | 675 | 3231 | 5829 |
@@ -138,7 +138,7 @@ xychart-beta
 | ra | 1701 | 829 | 291 | 364 | 1630 | 2821 |
 | dolphin | 1690 | 868 | 258 | 354 | 1631 | 2816 |
 | xemu | 1416 | 680 | 187 | 275 | 1300 | 2283 |
-| melonds | 1376 | 691 | 178 | 275 | 1294 | 2245 |
+| melonds | 1376 | 692 | 178 | 275 | 1294 | 2246 |
 | primehack | 1318 | 708 | 195 | 296 | 1320 | 2221 |
 | mgba | 1832 | 211 | 116 | 208 | 1114 | 2159 |
 | scummvm | 1154 | 605 | 126 | 232 | 1097 | 1885 |
