@@ -8407,7 +8407,7 @@ date,name,total
 2026-12-05,armsx2-linux-arm,1205
 2026-12-05,armsx2-mac,0
 2026-12-05,armsx2-windows,0
-2026-12-05,azahar-linux,4442
+2026-12-05,azahar-linux,4443
 2026-12-05,azahar-linux-arm,1192
 2026-12-05,azahar-mac,0
 2026-12-05,azahar-windows,630
@@ -8423,7 +8423,7 @@ date,name,total
 2026-12-05,citron-linux-arm,2
 2026-12-05,citron-mac,0
 2026-12-05,citron-windows,3
-2026-12-05,cloudsync-linux,1827
+2026-12-05,cloudsync-linux,1828
 2026-12-05,cloudsync-linux-arm,100
 2026-12-05,cloudsync-windows,981
 2026-12-05,dolphin-linux,1695
@@ -8434,13 +8434,13 @@ date,name,total
 2026-12-05,duckstation-linux-arm,1095
 2026-12-05,duckstation-mac,0
 2026-12-05,duckstation-windows,239
-2026-12-05,early-cloudsync-linux,1781
+2026-12-05,early-cloudsync-linux,1782
 2026-12-05,early-cloudsync-linux-arm,87
 2026-12-05,early-cloudsync-windows,935
 2026-12-05,early-linux,904
 2026-12-05,early-linux-arm,249
 2026-12-05,early-windows,419
-2026-12-05,eden-linux,207
+2026-12-05,eden-linux,209
 2026-12-05,eden-linux-arm,11
 2026-12-05,eden-mac,0
 2026-12-05,eden-windows,26
@@ -8493,7 +8493,7 @@ date,name,total
 2026-12-05,rmg-mac,0
 2026-12-05,rmg-windows,0
 2026-12-05,rpcs3-linux,4570
-2026-12-05,rpcs3-linux-arm,1104
+2026-12-05,rpcs3-linux-arm,1105
 2026-12-05,rpcs3-mac,0
 2026-12-05,rpcs3-windows,240
 2026-12-05,ryujinx-linux,4359
