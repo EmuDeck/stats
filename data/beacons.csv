@@ -8579,7 +8579,7 @@ date,name,total
 2026-12-06,early-cloudsync-windows,940
 2026-12-06,early-linux,904
 2026-12-06,early-linux-arm,251
-2026-12-06,early-windows,421
+2026-12-06,early-windows,422
 2026-12-06,eden-linux,209
 2026-12-06,eden-linux-arm,11
 2026-12-06,eden-mac,0
@@ -8611,7 +8611,7 @@ date,name,total
 2026-12-06,pcsx2-linux,5036
 2026-12-06,pcsx2-linux-arm,49
 2026-12-06,pcsx2-mac,0
-2026-12-06,pcsx2-windows,660
+2026-12-06,pcsx2-windows,661
 2026-12-06,pegasus-linux,67
 2026-12-06,pegasus-linux-arm,4
 2026-12-06,pegasus-mac,0
@@ -8619,7 +8619,7 @@ date,name,total
 2026-12-06,ppsspp-linux,1562
 2026-12-06,ppsspp-linux-arm,825
 2026-12-06,ppsspp-mac,0
-2026-12-06,ppsspp-windows,532
+2026-12-06,ppsspp-windows,533
 2026-12-06,primehack-linux,1329
 2026-12-06,primehack-linux-arm,742
 2026-12-06,primehack-mac,0
@@ -8647,11 +8647,11 @@ date,name,total
 2026-12-06,shadps4-linux,3772
 2026-12-06,shadps4-linux-arm,282
 2026-12-06,shadps4-mac,0
-2026-12-06,shadps4-windows,470
+2026-12-06,shadps4-windows,471
 2026-12-06,srm-linux,4234
 2026-12-06,srm-linux-arm,918
 2026-12-06,srm-mac,0
-2026-12-06,srm-windows,772
+2026-12-06,srm-windows,773
 2026-12-06,supermodel-linux,1200
 2026-12-06,supermodel-linux-arm,660
 2026-12-06,supermodel-mac,0
@@ -8662,7 +8662,7 @@ date,name,total
 2026-12-06,system-linux-arm,1041
 2026-12-06,system-mac,0
 2026-12-06,system-steamos,0
-2026-12-06,system-windows,579
+2026-12-06,system-windows,580
 2026-12-06,vita3k-linux,3950
 2026-12-06,vita3k-linux-arm,972
 2026-12-06,vita3k-mac,0
@@ -8674,7 +8674,7 @@ date,name,total
 2026-12-06,xenia-linux,4034
 2026-12-06,xenia-linux-arm,903
 2026-12-06,xenia-mac,0
-2026-12-06,xenia-windows,544
+2026-12-06,xenia-windows,545
 2026-12-06,yuzu-linux,19
 2026-12-06,yuzu-linux-arm,0
 2026-12-06,yuzu-mac,0
