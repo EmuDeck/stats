@@ -1,6 +1,6 @@
 # Estadísticas de EmuDeck
 
-Actualizado: 2026-12-07 17:08 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
+Actualizado: 2026-12-07 17:35 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
 
 ## Arranques de la app (comprobaciones de actualización)
 
@@ -139,7 +139,7 @@ xychart-beta
 | ra | 1743 | 892 | 298 | 344 | 1625 | 2933 |
 | xemu | 1455 | 736 | 191 | 254 | 1301 | 2382 |
 | melonds | 1408 | 748 | 180 | 254 | 1292 | 2336 |
-| primehack | 1352 | 769 | 199 | 281 | 1323 | 2320 |
+| primehack | 1352 | 769 | 200 | 281 | 1323 | 2321 |
 | mgba | 1895 | 214 | 118 | 196 | 1098 | 2227 |
 | supermodel | 1224 | 686 | 60 | 212 | 1086 | 1970 |
 | scummvm | 1182 | 657 | 129 | 223 | 1103 | 1968 |
