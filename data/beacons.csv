@@ -8748,7 +8748,7 @@ date,name,total
 2026-12-07,model2-linux-arm,711
 2026-12-07,model2-mac,0
 2026-12-07,model2-windows,16
-2026-12-07,pcsx2-linux,5099
+2026-12-07,pcsx2-linux,5100
 2026-12-07,pcsx2-linux-arm,49
 2026-12-07,pcsx2-mac,0
 2026-12-07,pcsx2-windows,670
@@ -8769,7 +8769,7 @@ date,name,total
 2026-12-07,ra-mac,0
 2026-12-07,ra-windows,298
 2026-12-07,rmg-linux,292
-2026-12-07,rmg-linux-arm,132
+2026-12-07,rmg-linux-arm,133
 2026-12-07,rmg-mac,0
 2026-12-07,rmg-windows,0
 2026-12-07,rpcs3-linux,4663
@@ -8788,7 +8788,7 @@ date,name,total
 2026-12-07,shadps4-linux-arm,284
 2026-12-07,shadps4-mac,0
 2026-12-07,shadps4-windows,478
-2026-12-07,srm-linux,4290
+2026-12-07,srm-linux,4291
 2026-12-07,srm-linux-arm,944
 2026-12-07,srm-mac,0
 2026-12-07,srm-windows,783
@@ -8798,7 +8798,7 @@ date,name,total
 2026-12-07,supermodel-windows,60
 2026-12-07,system-bazzite,0
 2026-12-07,system-chimeraos,0
-2026-12-07,system-linux,1873
+2026-12-07,system-linux,1874
 2026-12-07,system-linux-arm,1070
 2026-12-07,system-mac,0
 2026-12-07,system-steamos,0
