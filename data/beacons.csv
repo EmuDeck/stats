@@ -8690,7 +8690,7 @@ date,name,total
 2026-12-07,azahar-linux,4535
 2026-12-07,azahar-linux-arm,1242
 2026-12-07,azahar-mac,0
-2026-12-07,azahar-windows,638
+2026-12-07,azahar-windows,639
 2026-12-07,bigpemu-linux,1201
 2026-12-07,bigpemu-linux-arm,74
 2026-12-07,bigpemu-mac,0
@@ -8705,7 +8705,7 @@ date,name,total
 2026-12-07,citron-windows,3
 2026-12-07,cloudsync-linux,1865
 2026-12-07,cloudsync-linux-arm,100
-2026-12-07,cloudsync-windows,993
+2026-12-07,cloudsync-windows,994
 2026-12-07,dolphin-linux,1738
 2026-12-07,dolphin-linux-arm,929
 2026-12-07,dolphin-mac,0
@@ -8716,10 +8716,10 @@ date,name,total
 2026-12-07,duckstation-windows,240
 2026-12-07,early-cloudsync-linux,1817
 2026-12-07,early-cloudsync-linux-arm,87
-2026-12-07,early-cloudsync-windows,947
+2026-12-07,early-cloudsync-windows,948
 2026-12-07,early-linux,913
 2026-12-07,early-linux-arm,254
-2026-12-07,early-windows,433
+2026-12-07,early-windows,434
 2026-12-07,eden-linux,209
 2026-12-07,eden-linux-arm,11
 2026-12-07,eden-mac,0
@@ -8727,7 +8727,7 @@ date,name,total
 2026-12-07,esde-linux,4289
 2026-12-07,esde-linux-arm,1019
 2026-12-07,esde-mac,0
-2026-12-07,esde-windows,1172
+2026-12-07,esde-windows,1173
 2026-12-07,flycast-linux,295
 2026-12-07,flycast-linux-arm,85
 2026-12-07,flycast-mac,0
@@ -8751,7 +8751,7 @@ date,name,total
 2026-12-07,pcsx2-linux,5114
 2026-12-07,pcsx2-linux-arm,49
 2026-12-07,pcsx2-mac,0
-2026-12-07,pcsx2-windows,671
+2026-12-07,pcsx2-windows,672
 2026-12-07,pegasus-linux,67
 2026-12-07,pegasus-linux-arm,5
 2026-12-07,pegasus-mac,0
@@ -8802,7 +8802,7 @@ date,name,total
 2026-12-07,system-linux-arm,1075
 2026-12-07,system-mac,0
 2026-12-07,system-steamos,0
-2026-12-07,system-windows,592
+2026-12-07,system-windows,593
 2026-12-07,vita3k-linux,4012
 2026-12-07,vita3k-linux-arm,1005
 2026-12-07,vita3k-mac,0
