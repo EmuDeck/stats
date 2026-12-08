@@ -1,6 +1,6 @@
 # Estadísticas de EmuDeck
 
-Actualizado: 2026-12-08 21:08 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
+Actualizado: 2026-12-08 21:35 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
 
 ## Arranques de la app (comprobaciones de actualización)
 
@@ -104,7 +104,7 @@ Instalaciones de EmuDeck con el backend en una rama early, y cuántas de ellas i
 | | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|
 | Instalaciones early | 102 | 615 | 1614 |
-| Con CloudSync | 215 | 1286 | 2904 |
+| Con CloudSync | 215 | 1286 | 2905 |
 | % con CloudSync | | | 180% |
 
 Línea de arriba: instalaciones early. Línea de abajo: de ellas, con CloudSync.
@@ -122,19 +122,19 @@ xychart-beta
 
 | Emulador | Linux (total) | Linux ARM (total) | Windows (total) | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|---|---|---|
-| esde | 4344 | 1023 | 1181 | 641 | 3327 | 6548 |
-| azahar | 4604 | 1251 | 650 | 691 | 3333 | 6505 |
-| ryujinx | 4529 | 1221 | 630 | 663 | 3296 | 6380 |
-| duckstation | 4948 | 1145 | 244 | 660 | 3191 | 6337 |
+| esde | 4345 | 1023 | 1181 | 641 | 3327 | 6549 |
+| azahar | 4605 | 1251 | 650 | 691 | 3333 | 6506 |
+| ryujinx | 4530 | 1221 | 630 | 663 | 3296 | 6381 |
+| duckstation | 4949 | 1145 | 244 | 660 | 3191 | 6338 |
 | rpcs3 | 4746 | 1163 | 250 | 648 | 3150 | 6159 |
-| srm | 4381 | 954 | 799 | 644 | 3177 | 6134 |
-| pcsx2 | 5197 | 49 | 683 | 516 | 2693 | 5929 |
-| cemu | 4470 | 1090 | 233 | 600 | 2906 | 5793 |
+| srm | 4382 | 954 | 799 | 644 | 3177 | 6135 |
+| pcsx2 | 5198 | 49 | 683 | 516 | 2693 | 5930 |
+| cemu | 4471 | 1090 | 233 | 600 | 2906 | 5794 |
 | xenia | 4169 | 943 | 562 | 578 | 2832 | 5674 |
 | vita3k | 4079 | 1013 | 171 | 566 | 2665 | 5263 |
 | shadps4 | 3883 | 284 | 484 | 373 | 2036 | 4651 |
 | ppsspp | 1615 | 859 | 550 | 347 | 1651 | 3024 |
-| cloudsync | 1888 | 100 | 1024 | 222 | 1340 | 3012 |
+| cloudsync | 1888 | 100 | 1025 | 222 | 1340 | 3013 |
 | dolphin | 1764 | 936 | 270 | 352 | 1621 | 2970 |
 | ra | 1764 | 898 | 308 | 347 | 1613 | 2970 |
 | xemu | 1474 | 742 | 196 | 276 | 1302 | 2412 |
