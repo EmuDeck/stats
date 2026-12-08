@@ -8827,7 +8827,7 @@ date,name,total
 2026-12-08,armsx2-linux-arm,1267
 2026-12-08,armsx2-mac,0
 2026-12-08,armsx2-windows,0
-2026-12-08,azahar-linux,4599
+2026-12-08,azahar-linux,4600
 2026-12-08,azahar-linux-arm,1251
 2026-12-08,azahar-mac,0
 2026-12-08,azahar-windows,649
@@ -8835,7 +8835,7 @@ date,name,total
 2026-12-08,bigpemu-linux-arm,74
 2026-12-08,bigpemu-mac,0
 2026-12-08,bigpemu-windows,60
-2026-12-08,cemu-linux,4465
+2026-12-08,cemu-linux,4466
 2026-12-08,cemu-linux-arm,1090
 2026-12-08,cemu-mac,0
 2026-12-08,cemu-windows,233
@@ -8845,7 +8845,7 @@ date,name,total
 2026-12-08,citron-windows,3
 2026-12-08,cloudsync-linux,1878
 2026-12-08,cloudsync-linux-arm,100
-2026-12-08,cloudsync-windows,1013
+2026-12-08,cloudsync-windows,1016
 2026-12-08,dolphin-linux,1763
 2026-12-08,dolphin-linux-arm,936
 2026-12-08,dolphin-mac,0
@@ -8856,7 +8856,7 @@ date,name,total
 2026-12-08,duckstation-windows,244
 2026-12-08,early-cloudsync-linux,1830
 2026-12-08,early-cloudsync-linux-arm,87
-2026-12-08,early-cloudsync-windows,966
+2026-12-08,early-cloudsync-windows,969
 2026-12-08,early-linux,918
 2026-12-08,early-linux-arm,254
 2026-12-08,early-windows,440
@@ -8880,7 +8880,7 @@ date,name,total
 2026-12-08,melonds-linux-arm,755
 2026-12-08,melonds-mac,0
 2026-12-08,melonds-windows,184
-2026-12-08,mgba-linux,1923
+2026-12-08,mgba-linux,1924
 2026-12-08,mgba-linux-arm,215
 2026-12-08,mgba-mac,0
 2026-12-08,mgba-windows,122
@@ -8888,7 +8888,7 @@ date,name,total
 2026-12-08,model2-linux-arm,721
 2026-12-08,model2-mac,0
 2026-12-08,model2-windows,16
-2026-12-08,pcsx2-linux,5192
+2026-12-08,pcsx2-linux,5193
 2026-12-08,pcsx2-linux-arm,49
 2026-12-08,pcsx2-mac,0
 2026-12-08,pcsx2-windows,682
@@ -8928,10 +8928,10 @@ date,name,total
 2026-12-08,shadps4-linux-arm,284
 2026-12-08,shadps4-mac,0
 2026-12-08,shadps4-windows,483
-2026-12-08,srm-linux,4377
+2026-12-08,srm-linux,4378
 2026-12-08,srm-linux-arm,954
 2026-12-08,srm-mac,0
-2026-12-08,srm-windows,797
+2026-12-08,srm-windows,798
 2026-12-08,supermodel-linux,1239
 2026-12-08,supermodel-linux-arm,692
 2026-12-08,supermodel-mac,0
