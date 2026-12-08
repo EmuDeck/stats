@@ -1,6 +1,6 @@
 # Estadísticas de EmuDeck
 
-Actualizado: 2026-12-08 09:10 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
+Actualizado: 2026-12-08 09:35 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
 
 ## Arranques de la app (comprobaciones de actualización)
 
@@ -137,7 +137,7 @@ xychart-beta
 | cloudsync | 1877 | 100 | 1009 | 222 | 1340 | 2986 |
 | dolphin | 1759 | 934 | 269 | 352 | 1621 | 2962 |
 | ra | 1757 | 896 | 306 | 347 | 1613 | 2959 |
-| xemu | 1467 | 740 | 195 | 276 | 1302 | 2402 |
+| xemu | 1467 | 740 | 196 | 276 | 1302 | 2403 |
 | melonds | 1421 | 753 | 183 | 271 | 1283 | 2357 |
 | primehack | 1363 | 773 | 204 | 290 | 1312 | 2340 |
 | mgba | 1917 | 215 | 121 | 197 | 1083 | 2253 |
