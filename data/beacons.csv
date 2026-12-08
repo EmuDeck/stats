@@ -8835,7 +8835,7 @@ date,name,total
 2026-12-08,bigpemu-linux-arm,74
 2026-12-08,bigpemu-mac,0
 2026-12-08,bigpemu-windows,60
-2026-12-08,cemu-linux,4433
+2026-12-08,cemu-linux,4434
 2026-12-08,cemu-linux-arm,1086
 2026-12-08,cemu-mac,0
 2026-12-08,cemu-windows,231
@@ -8850,7 +8850,7 @@ date,name,total
 2026-12-08,dolphin-linux-arm,933
 2026-12-08,dolphin-mac,0
 2026-12-08,dolphin-windows,267
-2026-12-08,duckstation-linux,4906
+2026-12-08,duckstation-linux,4907
 2026-12-08,duckstation-linux-arm,1141
 2026-12-08,duckstation-mac,0
 2026-12-08,duckstation-windows,242
@@ -8864,7 +8864,7 @@ date,name,total
 2026-12-08,eden-linux-arm,11
 2026-12-08,eden-mac,0
 2026-12-08,eden-windows,26
-2026-12-08,esde-linux,4311
+2026-12-08,esde-linux,4312
 2026-12-08,esde-linux-arm,1022
 2026-12-08,esde-mac,0
 2026-12-08,esde-windows,1177
@@ -8888,7 +8888,7 @@ date,name,total
 2026-12-08,model2-linux-arm,718
 2026-12-08,model2-mac,0
 2026-12-08,model2-windows,16
-2026-12-08,pcsx2-linux,5152
+2026-12-08,pcsx2-linux,5153
 2026-12-08,pcsx2-linux-arm,49
 2026-12-08,pcsx2-mac,0
 2026-12-08,pcsx2-windows,678
@@ -8912,7 +8912,7 @@ date,name,total
 2026-12-08,rmg-linux-arm,133
 2026-12-08,rmg-mac,0
 2026-12-08,rmg-windows,0
-2026-12-08,rpcs3-linux,4706
+2026-12-08,rpcs3-linux,4707
 2026-12-08,rpcs3-linux-arm,1160
 2026-12-08,rpcs3-mac,0
 2026-12-08,rpcs3-windows,248
@@ -8928,7 +8928,7 @@ date,name,total
 2026-12-08,shadps4-linux-arm,284
 2026-12-08,shadps4-mac,0
 2026-12-08,shadps4-windows,481
-2026-12-08,srm-linux,4341
+2026-12-08,srm-linux,4342
 2026-12-08,srm-linux-arm,950
 2026-12-08,srm-mac,0
 2026-12-08,srm-windows,791
