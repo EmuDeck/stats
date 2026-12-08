@@ -1,6 +1,6 @@
 # Estadísticas de EmuDeck
 
-Actualizado: 2026-12-08 09:35 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
+Actualizado: 2026-12-08 10:09 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
 
 ## Arranques de la app (comprobaciones de actualización)
 
@@ -104,7 +104,7 @@ Instalaciones de EmuDeck con el backend en una rama early, y cuántas de ellas i
 | | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|
 | Instalaciones early | 102 | 615 | 1612 |
-| Con CloudSync | 215 | 1286 | 2878 |
+| Con CloudSync | 215 | 1286 | 2881 |
 | % con CloudSync | | | 179% |
 
 Línea de arriba: instalaciones early. Línea de abajo: de ellas, con CloudSync.
@@ -134,7 +134,7 @@ xychart-beta
 | vita3k | 4063 | 1011 | 171 | 566 | 2665 | 5245 |
 | shadps4 | 3870 | 284 | 483 | 373 | 2036 | 4637 |
 | ppsspp | 1608 | 857 | 549 | 347 | 1651 | 3014 |
-| cloudsync | 1877 | 100 | 1009 | 222 | 1340 | 2986 |
+| cloudsync | 1878 | 100 | 1011 | 222 | 1340 | 2989 |
 | dolphin | 1759 | 934 | 269 | 352 | 1621 | 2962 |
 | ra | 1757 | 896 | 306 | 347 | 1613 | 2959 |
 | xemu | 1467 | 740 | 196 | 276 | 1302 | 2403 |
