@@ -8830,7 +8830,7 @@ date,name,total
 2026-12-08,azahar-linux,4603
 2026-12-08,azahar-linux-arm,1251
 2026-12-08,azahar-mac,0
-2026-12-08,azahar-windows,649
+2026-12-08,azahar-windows,650
 2026-12-08,bigpemu-linux,1216
 2026-12-08,bigpemu-linux-arm,74
 2026-12-08,bigpemu-mac,0
@@ -8843,7 +8843,7 @@ date,name,total
 2026-12-08,citron-linux-arm,2
 2026-12-08,citron-mac,0
 2026-12-08,citron-windows,3
-2026-12-08,cloudsync-linux,1887
+2026-12-08,cloudsync-linux,1888
 2026-12-08,cloudsync-linux-arm,100
 2026-12-08,cloudsync-windows,1024
 2026-12-08,dolphin-linux,1764
@@ -8854,12 +8854,12 @@ date,name,total
 2026-12-08,duckstation-linux-arm,1145
 2026-12-08,duckstation-mac,0
 2026-12-08,duckstation-windows,244
-2026-12-08,early-cloudsync-linux,1839
+2026-12-08,early-cloudsync-linux,1840
 2026-12-08,early-cloudsync-linux-arm,87
 2026-12-08,early-cloudsync-windows,977
 2026-12-08,early-linux,919
 2026-12-08,early-linux-arm,254
-2026-12-08,early-windows,440
+2026-12-08,early-windows,441
 2026-12-08,eden-linux,209
 2026-12-08,eden-linux-arm,12
 2026-12-08,eden-mac,0
@@ -8891,7 +8891,7 @@ date,name,total
 2026-12-08,pcsx2-linux,5196
 2026-12-08,pcsx2-linux-arm,49
 2026-12-08,pcsx2-mac,0
-2026-12-08,pcsx2-windows,682
+2026-12-08,pcsx2-windows,683
 2026-12-08,pegasus-linux,67
 2026-12-08,pegasus-linux-arm,5
 2026-12-08,pegasus-mac,0
@@ -8899,7 +8899,7 @@ date,name,total
 2026-12-08,ppsspp-linux,1615
 2026-12-08,ppsspp-linux-arm,859
 2026-12-08,ppsspp-mac,0
-2026-12-08,ppsspp-windows,549
+2026-12-08,ppsspp-windows,550
 2026-12-08,primehack-linux,1367
 2026-12-08,primehack-linux-arm,775
 2026-12-08,primehack-mac,0
@@ -8927,11 +8927,11 @@ date,name,total
 2026-12-08,shadps4-linux,3883
 2026-12-08,shadps4-linux-arm,284
 2026-12-08,shadps4-mac,0
-2026-12-08,shadps4-windows,483
+2026-12-08,shadps4-windows,484
 2026-12-08,srm-linux,4380
 2026-12-08,srm-linux-arm,954
 2026-12-08,srm-mac,0
-2026-12-08,srm-windows,798
+2026-12-08,srm-windows,799
 2026-12-08,supermodel-linux,1240
 2026-12-08,supermodel-linux-arm,692
 2026-12-08,supermodel-mac,0
@@ -8942,7 +8942,7 @@ date,name,total
 2026-12-08,system-linux-arm,1082
 2026-12-08,system-mac,0
 2026-12-08,system-steamos,0
-2026-12-08,system-windows,601
+2026-12-08,system-windows,602
 2026-12-08,vita3k-linux,4078
 2026-12-08,vita3k-linux-arm,1013
 2026-12-08,vita3k-mac,0
@@ -8954,7 +8954,7 @@ date,name,total
 2026-12-08,xenia-linux,4168
 2026-12-08,xenia-linux-arm,943
 2026-12-08,xenia-mac,0
-2026-12-08,xenia-windows,561
+2026-12-08,xenia-windows,562
 2026-12-08,yuzu-linux,19
 2026-12-08,yuzu-linux-arm,0
 2026-12-08,yuzu-mac,0
