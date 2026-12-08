@@ -1,6 +1,6 @@
 # Estadísticas de EmuDeck
 
-Actualizado: 2026-12-08 19:07 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
+Actualizado: 2026-12-08 19:34 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
 
 ## Arranques de la app (comprobaciones de actualización)
 
@@ -104,8 +104,8 @@ Instalaciones de EmuDeck con el backend en una rama early, y cuántas de ellas i
 | | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|
 | Instalaciones early | 102 | 615 | 1612 |
-| Con CloudSync | 215 | 1286 | 2893 |
-| % con CloudSync | | | 179% |
+| Con CloudSync | 215 | 1286 | 2897 |
+| % con CloudSync | | | 180% |
 
 Línea de arriba: instalaciones early. Línea de abajo: de ellas, con CloudSync.
 
@@ -122,19 +122,19 @@ xychart-beta
 
 | Emulador | Linux (total) | Linux ARM (total) | Windows (total) | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|---|---|---|
-| esde | 4341 | 1023 | 1180 | 641 | 3327 | 6544 |
-| azahar | 4600 | 1251 | 649 | 691 | 3333 | 6500 |
-| ryujinx | 4526 | 1220 | 629 | 663 | 3296 | 6375 |
-| duckstation | 4944 | 1145 | 244 | 660 | 3191 | 6333 |
-| rpcs3 | 4742 | 1163 | 250 | 648 | 3150 | 6155 |
+| esde | 4342 | 1023 | 1181 | 641 | 3327 | 6546 |
+| azahar | 4601 | 1251 | 649 | 691 | 3333 | 6501 |
+| ryujinx | 4527 | 1220 | 629 | 663 | 3296 | 6376 |
+| duckstation | 4945 | 1145 | 244 | 660 | 3191 | 6334 |
+| rpcs3 | 4743 | 1163 | 250 | 648 | 3150 | 6156 |
 | srm | 4379 | 954 | 798 | 644 | 3177 | 6131 |
-| pcsx2 | 5193 | 49 | 682 | 516 | 2693 | 5924 |
-| cemu | 4467 | 1090 | 233 | 600 | 2906 | 5790 |
-| xenia | 4165 | 943 | 561 | 578 | 2832 | 5669 |
-| vita3k | 4075 | 1013 | 171 | 566 | 2665 | 5259 |
-| shadps4 | 3881 | 284 | 483 | 373 | 2036 | 4648 |
+| pcsx2 | 5194 | 49 | 682 | 516 | 2693 | 5925 |
+| cemu | 4468 | 1090 | 233 | 600 | 2906 | 5791 |
+| xenia | 4166 | 943 | 561 | 578 | 2832 | 5670 |
+| vita3k | 4076 | 1013 | 171 | 566 | 2665 | 5260 |
+| shadps4 | 3882 | 284 | 483 | 373 | 2036 | 4649 |
 | ppsspp | 1614 | 859 | 549 | 347 | 1651 | 3022 |
-| cloudsync | 1878 | 100 | 1023 | 222 | 1340 | 3001 |
+| cloudsync | 1882 | 100 | 1023 | 222 | 1340 | 3005 |
 | dolphin | 1763 | 936 | 270 | 352 | 1621 | 2969 |
 | ra | 1763 | 898 | 308 | 347 | 1613 | 2969 |
 | xemu | 1473 | 742 | 196 | 276 | 1302 | 2411 |
@@ -152,5 +152,5 @@ xychart-beta
 | eden | 209 | 12 | 26 | 21 | 127 | 247 |
 | pegasus | 67 | 5 | 37 | 7 | 54 | 109 |
 | ares | 28 | 5 | 0 | 5 | 19 | 33 |
-| yuzu | 19 | 0 | 9 | 0 | 11 | 28 |
+| yuzu | 19 | 0 | 10 | 0 | 11 | 29 |
 | citron | 6 | 2 | 3 | 0 | 4 | 11 |
