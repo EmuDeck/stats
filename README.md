@@ -1,6 +1,6 @@
 # Estadísticas de EmuDeck
 
-Actualizado: 2026-12-09 18:12 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
+Actualizado: 2026-12-09 18:36 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
 
 ## Arranques de la app (comprobaciones de actualización)
 
@@ -54,7 +54,7 @@ Cada `setup` descarga `system-<sistema>.txt` y cada instalación de un emulador 
 | Sistema | Ayer | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|---|
 | linux | 18 | 147 | 873 | 1926 |
-| linux-arm | 5 | 196 | 806 | 1095 |
+| linux-arm | 5 | 196 | 806 | 1096 |
 | windows | 6 | 54 | 266 | 606 |
 
 ```mermaid
@@ -123,11 +123,11 @@ xychart-beta
 | Emulador | Linux (total) | Linux ARM (total) | Windows (total) | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|---|---|---|
 | esde | 4390 | 1035 | 1185 | 592 | 3232 | 6610 |
-| azahar | 4651 | 1269 | 655 | 648 | 3270 | 6575 |
+| azahar | 4651 | 1270 | 655 | 648 | 3270 | 6576 |
 | ryujinx | 4571 | 1240 | 638 | 633 | 3241 | 6449 |
 | duckstation | 4995 | 1163 | 245 | 638 | 3123 | 6403 |
-| rpcs3 | 4795 | 1180 | 251 | 611 | 3084 | 6226 |
-| srm | 4422 | 973 | 809 | 620 | 3130 | 6204 |
+| rpcs3 | 4795 | 1181 | 251 | 611 | 3084 | 6227 |
+| srm | 4422 | 974 | 809 | 620 | 3130 | 6205 |
 | pcsx2 | 5249 | 49 | 687 | 500 | 2644 | 5985 |
 | cemu | 4516 | 1103 | 235 | 571 | 2850 | 5854 |
 | xenia | 4203 | 954 | 565 | 556 | 2779 | 5722 |
@@ -139,12 +139,12 @@ xychart-beta
 | dolphin | 1776 | 947 | 275 | 334 | 1578 | 2998 |
 | xemu | 1483 | 750 | 197 | 259 | 1260 | 2430 |
 | melonds | 1433 | 762 | 185 | 247 | 1243 | 2380 |
-| primehack | 1379 | 786 | 206 | 261 | 1271 | 2371 |
+| primehack | 1379 | 787 | 206 | 261 | 1271 | 2372 |
 | mgba | 1943 | 218 | 123 | 182 | 1061 | 2284 |
 | scummvm | 1204 | 670 | 133 | 220 | 1066 | 2007 |
 | supermodel | 1245 | 698 | 61 | 210 | 1046 | 2004 |
 | model2 | 1226 | 728 | 16 | 212 | 1039 | 1970 |
-| armsx2 | 407 | 1286 | 0 | 243 | 1077 | 1693 |
+| armsx2 | 407 | 1287 | 0 | 243 | 1077 | 1694 |
 | bigpemu | 1232 | 74 | 60 | 122 | 597 | 1366 |
 | flycast | 303 | 86 | 54 | 30 | 197 | 443 |
 | rmg | 302 | 133 | 0 | 27 | 212 | 435 |
