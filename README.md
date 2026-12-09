@@ -1,6 +1,6 @@
 # Estadísticas de EmuDeck
 
-Actualizado: 2026-12-09 00:48 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
+Actualizado: 2026-12-09 01:09 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
 
 ## Arranques de la app (comprobaciones de actualización)
 
@@ -53,7 +53,7 @@ Cada `setup` descarga `system-<sistema>.txt` y cada instalación de un emulador 
 
 | Sistema | Ayer | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|---|
-| linux | 18 | 147 | 873 | 1913 |
+| linux | 18 | 147 | 873 | 1914 |
 | linux-arm | 5 | 196 | 806 | 1084 |
 | windows | 6 | 54 | 266 | 604 |
 
@@ -103,8 +103,8 @@ Instalaciones de EmuDeck con el backend en una rama early, y cuántas de ellas i
 
 | | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|
-| Instalaciones early | 93 | 584 | 1615 |
-| Con CloudSync | 223 | 1254 | 2907 |
+| Instalaciones early | 93 | 584 | 1616 |
+| Con CloudSync | 223 | 1254 | 2908 |
 | % con CloudSync | | | 180% |
 
 Línea de arriba: instalaciones early. Línea de abajo: de ellas, con CloudSync.
@@ -122,33 +122,33 @@ xychart-beta
 
 | Emulador | Linux (total) | Linux ARM (total) | Windows (total) | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|---|---|---|
-| esde | 4355 | 1025 | 1181 | 592 | 3232 | 6561 |
-| azahar | 4613 | 1255 | 653 | 648 | 3270 | 6521 |
-| ryujinx | 4538 | 1225 | 633 | 633 | 3241 | 6396 |
-| duckstation | 4957 | 1149 | 245 | 638 | 3123 | 6351 |
-| rpcs3 | 4754 | 1167 | 251 | 611 | 3084 | 6172 |
-| srm | 4389 | 961 | 802 | 620 | 3130 | 6152 |
-| pcsx2 | 5206 | 49 | 685 | 500 | 2644 | 5940 |
-| cemu | 4479 | 1093 | 234 | 571 | 2850 | 5806 |
-| xenia | 4175 | 948 | 564 | 556 | 2779 | 5687 |
-| vita3k | 4084 | 1017 | 172 | 538 | 2611 | 5273 |
-| shadps4 | 3888 | 286 | 486 | 348 | 1991 | 4660 |
-| ppsspp | 1616 | 861 | 552 | 327 | 1606 | 3029 |
-| cloudsync | 1889 | 100 | 1026 | 231 | 1306 | 3015 |
-| dolphin | 1766 | 938 | 274 | 334 | 1578 | 2978 |
-| ra | 1767 | 901 | 309 | 321 | 1571 | 2977 |
-| xemu | 1474 | 744 | 197 | 259 | 1260 | 2415 |
-| melonds | 1426 | 756 | 185 | 247 | 1243 | 2367 |
-| primehack | 1369 | 776 | 206 | 261 | 1271 | 2351 |
-| mgba | 1929 | 215 | 123 | 182 | 1061 | 2267 |
-| scummvm | 1198 | 665 | 133 | 220 | 1066 | 1996 |
-| supermodel | 1240 | 693 | 61 | 210 | 1046 | 1994 |
-| model2 | 1221 | 722 | 16 | 212 | 1039 | 1959 |
-| armsx2 | 402 | 1271 | 0 | 243 | 1077 | 1673 |
-| bigpemu | 1220 | 74 | 60 | 122 | 597 | 1354 |
-| flycast | 300 | 85 | 54 | 30 | 197 | 439 |
-| rmg | 297 | 133 | 0 | 27 | 212 | 430 |
-| mame | 171 | 37 | 77 | 19 | 140 | 285 |
+| esde | 4356 | 1025 | 1181 | 592 | 3232 | 6562 |
+| azahar | 4615 | 1255 | 653 | 648 | 3270 | 6523 |
+| ryujinx | 4539 | 1225 | 634 | 633 | 3241 | 6398 |
+| duckstation | 4959 | 1149 | 245 | 638 | 3123 | 6353 |
+| rpcs3 | 4756 | 1167 | 251 | 611 | 3084 | 6174 |
+| srm | 4391 | 961 | 802 | 620 | 3130 | 6154 |
+| pcsx2 | 5208 | 49 | 685 | 500 | 2644 | 5942 |
+| cemu | 4481 | 1093 | 234 | 571 | 2850 | 5808 |
+| xenia | 4176 | 948 | 564 | 556 | 2779 | 5688 |
+| vita3k | 4086 | 1017 | 172 | 538 | 2611 | 5275 |
+| shadps4 | 3889 | 286 | 486 | 348 | 1991 | 4661 |
+| ppsspp | 1617 | 861 | 552 | 327 | 1606 | 3030 |
+| cloudsync | 1890 | 100 | 1026 | 231 | 1306 | 3016 |
+| dolphin | 1767 | 938 | 274 | 334 | 1578 | 2979 |
+| ra | 1768 | 901 | 309 | 321 | 1571 | 2978 |
+| xemu | 1475 | 744 | 197 | 259 | 1260 | 2416 |
+| melonds | 1427 | 756 | 185 | 247 | 1243 | 2368 |
+| primehack | 1370 | 776 | 206 | 261 | 1271 | 2352 |
+| mgba | 1931 | 215 | 123 | 182 | 1061 | 2269 |
+| scummvm | 1199 | 665 | 133 | 220 | 1066 | 1997 |
+| supermodel | 1241 | 693 | 61 | 210 | 1046 | 1995 |
+| model2 | 1222 | 722 | 16 | 212 | 1039 | 1960 |
+| armsx2 | 403 | 1271 | 0 | 243 | 1077 | 1674 |
+| bigpemu | 1222 | 74 | 60 | 122 | 597 | 1356 |
+| flycast | 301 | 85 | 54 | 30 | 197 | 440 |
+| rmg | 298 | 133 | 0 | 27 | 212 | 431 |
+| mame | 172 | 37 | 77 | 19 | 140 | 286 |
 | eden | 209 | 12 | 26 | 7 | 125 | 247 |
 | pegasus | 67 | 5 | 38 | 4 | 53 | 110 |
 | ares | 29 | 5 | 0 | 6 | 20 | 34 |
