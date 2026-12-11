@@ -9263,7 +9263,7 @@ date,name,total
 2026-12-11,citron-linux-arm,2
 2026-12-11,citron-mac,0
 2026-12-11,citron-windows,3
-2026-12-11,cloudsync-linux,1948
+2026-12-11,cloudsync-linux,1949
 2026-12-11,cloudsync-linux-arm,100
 2026-12-11,cloudsync-windows,1053
 2026-12-11,dolphin-linux,1823
@@ -9274,7 +9274,7 @@ date,name,total
 2026-12-11,duckstation-linux-arm,1189
 2026-12-11,duckstation-mac,0
 2026-12-11,duckstation-windows,248
-2026-12-11,early-cloudsync-linux,1898
+2026-12-11,early-cloudsync-linux,1899
 2026-12-11,early-cloudsync-linux-arm,87
 2026-12-11,early-cloudsync-windows,1007
 2026-12-11,early-linux,934
