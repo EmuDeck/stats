@@ -1,6 +1,6 @@
 # Estadísticas de EmuDeck
 
-Actualizado: 2026-12-12 09:10 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
+Actualizado: 2026-12-12 09:36 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
 
 ## Arranques de la app (comprobaciones de actualización)
 
@@ -53,7 +53,7 @@ Cada `setup` descarga `system-<sistema>.txt` y cada instalación de un emulador 
 
 | Sistema | Ayer | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|---|
-| linux | 40 | 166 | 849 | 2002 |
+| linux | 40 | 166 | 849 | 2003 |
 | linux-arm | 12 | 146 | 765 | 1130 |
 | windows | 3 | 48 | 256 | 621 |
 
@@ -122,24 +122,24 @@ xychart-beta
 
 | Emulador | Linux (total) | Linux ARM (total) | Windows (total) | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|---|---|---|
-| esde | 4555 | 1066 | 1206 | 576 | 3144 | 6827 |
-| azahar | 4832 | 1306 | 667 | 627 | 3219 | 6805 |
-| ryujinx | 4765 | 1279 | 653 | 648 | 3180 | 6697 |
-| duckstation | 5188 | 1203 | 251 | 626 | 3088 | 6642 |
-| rpcs3 | 4976 | 1218 | 257 | 608 | 3045 | 6451 |
+| esde | 4556 | 1066 | 1206 | 576 | 3144 | 6828 |
+| azahar | 4833 | 1306 | 667 | 627 | 3219 | 6806 |
+| ryujinx | 4766 | 1279 | 653 | 648 | 3180 | 6698 |
+| duckstation | 5189 | 1203 | 251 | 626 | 3088 | 6643 |
+| rpcs3 | 4977 | 1218 | 257 | 608 | 3045 | 6452 |
 | srm | 4589 | 1001 | 829 | 609 | 3054 | 6419 |
-| pcsx2 | 5453 | 49 | 706 | 546 | 2626 | 6208 |
+| pcsx2 | 5454 | 49 | 706 | 546 | 2626 | 6209 |
 | cemu | 4698 | 1139 | 242 | 576 | 2824 | 6079 |
 | xenia | 4367 | 986 | 582 | 560 | 2734 | 5935 |
 | vita3k | 4272 | 1059 | 176 | 519 | 2578 | 5507 |
 | shadps4 | 4072 | 289 | 497 | 394 | 1963 | 4858 |
-| ppsspp | 1697 | 899 | 570 | 306 | 1559 | 3166 |
+| ppsspp | 1698 | 899 | 570 | 306 | 1559 | 3167 |
 | cloudsync | 1972 | 100 | 1056 | 230 | 1266 | 3128 |
-| ra | 1854 | 940 | 327 | 309 | 1542 | 3121 |
-| dolphin | 1851 | 975 | 282 | 300 | 1533 | 3108 |
+| ra | 1855 | 940 | 327 | 309 | 1542 | 3122 |
+| dolphin | 1852 | 975 | 282 | 300 | 1533 | 3109 |
 | xemu | 1547 | 773 | 203 | 244 | 1223 | 2523 |
 | melonds | 1497 | 785 | 189 | 227 | 1201 | 2471 |
-| primehack | 1438 | 813 | 210 | 247 | 1240 | 2461 |
+| primehack | 1439 | 813 | 210 | 247 | 1240 | 2462 |
 | mgba | 2003 | 220 | 128 | 193 | 1034 | 2351 |
 | scummvm | 1257 | 693 | 138 | 207 | 1035 | 2088 |
 | supermodel | 1298 | 720 | 63 | 201 | 1013 | 2081 |
