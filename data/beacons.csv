@@ -9427,7 +9427,7 @@ date,name,total
 2026-12-12,esde-linux,4557
 2026-12-12,esde-linux-arm,1067
 2026-12-12,esde-mac,0
-2026-12-12,esde-windows,1206
+2026-12-12,esde-windows,1207
 2026-12-12,flycast-linux,307
 2026-12-12,flycast-linux-arm,88
 2026-12-12,flycast-mac,0
@@ -9455,7 +9455,7 @@ date,name,total
 2026-12-12,pegasus-linux,69
 2026-12-12,pegasus-linux-arm,5
 2026-12-12,pegasus-mac,0
-2026-12-12,pegasus-windows,38
+2026-12-12,pegasus-windows,39
 2026-12-12,ppsspp-linux,1698
 2026-12-12,ppsspp-linux-arm,900
 2026-12-12,ppsspp-mac,0
@@ -9511,7 +9511,7 @@ date,name,total
 2026-12-12,xemu-linux-arm,774
 2026-12-12,xemu-mac,0
 2026-12-12,xemu-windows,203
-2026-12-12,xenia-linux,4368
+2026-12-12,xenia-linux,4369
 2026-12-12,xenia-linux-arm,987
 2026-12-12,xenia-mac,0
 2026-12-12,xenia-windows,582
