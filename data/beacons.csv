@@ -9543,7 +9543,7 @@ date,name,total
 2026-12-13,citron-linux-arm,2
 2026-12-13,citron-mac,0
 2026-12-13,citron-windows,3
-2026-12-13,cloudsync-linux,2018
+2026-12-13,cloudsync-linux,2019
 2026-12-13,cloudsync-linux-arm,100
 2026-12-13,cloudsync-windows,1072
 2026-12-13,dolphin-linux,1892
@@ -9554,7 +9554,7 @@ date,name,total
 2026-12-13,duckstation-linux-arm,1242
 2026-12-13,duckstation-mac,0
 2026-12-13,duckstation-windows,254
-2026-12-13,early-cloudsync-linux,1967
+2026-12-13,early-cloudsync-linux,1968
 2026-12-13,early-cloudsync-linux-arm,87
 2026-12-13,early-cloudsync-windows,1026
 2026-12-13,early-linux,943
@@ -9568,7 +9568,7 @@ date,name,total
 2026-12-13,esde-linux-arm,1096
 2026-12-13,esde-mac,0
 2026-12-13,esde-windows,1218
-2026-12-13,flycast-linux,313
+2026-12-13,flycast-linux,314
 2026-12-13,flycast-linux-arm,90
 2026-12-13,flycast-mac,0
 2026-12-13,flycast-windows,59
@@ -9600,7 +9600,7 @@ date,name,total
 2026-12-13,ppsspp-linux-arm,930
 2026-12-13,ppsspp-mac,0
 2026-12-13,ppsspp-windows,584
-2026-12-13,primehack-linux,1467
+2026-12-13,primehack-linux,1468
 2026-12-13,primehack-linux-arm,842
 2026-12-13,primehack-mac,0
 2026-12-13,primehack-windows,215
@@ -9620,7 +9620,7 @@ date,name,total
 2026-12-13,ryujinx-linux-arm,1318
 2026-12-13,ryujinx-mac,0
 2026-12-13,ryujinx-windows,661
-2026-12-13,scummvm-linux,1277
+2026-12-13,scummvm-linux,1278
 2026-12-13,scummvm-linux-arm,716
 2026-12-13,scummvm-mac,0
 2026-12-13,scummvm-windows,140
@@ -9632,7 +9632,7 @@ date,name,total
 2026-12-13,srm-linux-arm,1035
 2026-12-13,srm-mac,0
 2026-12-13,srm-windows,845
-2026-12-13,supermodel-linux,1322
+2026-12-13,supermodel-linux,1323
 2026-12-13,supermodel-linux-arm,743
 2026-12-13,supermodel-mac,0
 2026-12-13,supermodel-windows,64
@@ -9643,15 +9643,15 @@ date,name,total
 2026-12-13,system-mac,0
 2026-12-13,system-steamos,0
 2026-12-13,system-windows,633
-2026-12-13,vita3k-linux,4398
+2026-12-13,vita3k-linux,4399
 2026-12-13,vita3k-linux-arm,1093
 2026-12-13,vita3k-mac,0
 2026-12-13,vita3k-windows,178
-2026-12-13,xemu-linux,1581
+2026-12-13,xemu-linux,1582
 2026-12-13,xemu-linux-arm,796
 2026-12-13,xemu-mac,0
 2026-12-13,xemu-windows,205
-2026-12-13,xenia-linux,4490
+2026-12-13,xenia-linux,4491
 2026-12-13,xenia-linux-arm,1016
 2026-12-13,xenia-mac,0
 2026-12-13,xenia-windows,594
