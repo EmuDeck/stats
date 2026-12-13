@@ -9527,7 +9527,7 @@ date,name,total
 2026-12-13,armsx2-linux-arm,1357
 2026-12-13,armsx2-mac,0
 2026-12-13,armsx2-windows,0
-2026-12-13,azahar-linux,4936
+2026-12-13,azahar-linux,4937
 2026-12-13,azahar-linux-arm,1332
 2026-12-13,azahar-mac,0
 2026-12-13,azahar-windows,673
@@ -9535,7 +9535,7 @@ date,name,total
 2026-12-13,bigpemu-linux-arm,78
 2026-12-13,bigpemu-mac,0
 2026-12-13,bigpemu-windows,62
-2026-12-13,cemu-linux,4795
+2026-12-13,cemu-linux,4796
 2026-12-13,cemu-linux-arm,1165
 2026-12-13,cemu-mac,0
 2026-12-13,cemu-windows,243
@@ -9564,7 +9564,7 @@ date,name,total
 2026-12-13,eden-linux-arm,12
 2026-12-13,eden-mac,0
 2026-12-13,eden-windows,26
-2026-12-13,esde-linux,4651
+2026-12-13,esde-linux,4652
 2026-12-13,esde-linux-arm,1086
 2026-12-13,esde-mac,0
 2026-12-13,esde-windows,1213
@@ -9580,7 +9580,7 @@ date,name,total
 2026-12-13,melonds-linux-arm,804
 2026-12-13,melonds-mac,0
 2026-12-13,melonds-windows,190
-2026-12-13,mgba-linux,2051
+2026-12-13,mgba-linux,2053
 2026-12-13,mgba-linux-arm,227
 2026-12-13,mgba-mac,0
 2026-12-13,mgba-windows,128
@@ -9588,7 +9588,7 @@ date,name,total
 2026-12-13,model2-linux-arm,767
 2026-12-13,model2-mac,0
 2026-12-13,model2-windows,17
-2026-12-13,pcsx2-linux,5564
+2026-12-13,pcsx2-linux,5565
 2026-12-13,pcsx2-linux-arm,53
 2026-12-13,pcsx2-mac,0
 2026-12-13,pcsx2-windows,711
@@ -9612,11 +9612,11 @@ date,name,total
 2026-12-13,rmg-linux-arm,137
 2026-12-13,rmg-mac,0
 2026-12-13,rmg-windows,0
-2026-12-13,rpcs3-linux,5082
+2026-12-13,rpcs3-linux,5083
 2026-12-13,rpcs3-linux-arm,1244
 2026-12-13,rpcs3-mac,0
 2026-12-13,rpcs3-windows,258
-2026-12-13,ryujinx-linux,4865
+2026-12-13,ryujinx-linux,4866
 2026-12-13,ryujinx-linux-arm,1305
 2026-12-13,ryujinx-mac,0
 2026-12-13,ryujinx-windows,657
@@ -9628,7 +9628,7 @@ date,name,total
 2026-12-13,shadps4-linux-arm,293
 2026-12-13,shadps4-mac,0
 2026-12-13,shadps4-windows,501
-2026-12-13,srm-linux,4697
+2026-12-13,srm-linux,4699
 2026-12-13,srm-linux-arm,1022
 2026-12-13,srm-mac,0
 2026-12-13,srm-windows,831
@@ -9643,7 +9643,7 @@ date,name,total
 2026-12-13,system-mac,0
 2026-12-13,system-steamos,0
 2026-12-13,system-windows,626
-2026-12-13,vita3k-linux,4359
+2026-12-13,vita3k-linux,4360
 2026-12-13,vita3k-linux-arm,1084
 2026-12-13,vita3k-mac,0
 2026-12-13,vita3k-windows,177
