@@ -1,6 +1,6 @@
 # Estadísticas de EmuDeck
 
-Actualizado: 2026-12-13 19:35 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
+Actualizado: 2026-12-13 20:10 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
 
 ## Arranques de la app (comprobaciones de actualización)
 
@@ -53,8 +53,8 @@ Cada `setup` descarga `system-<sistema>.txt` y cada instalación de un emulador 
 
 | Sistema | Ayer | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|---|
-| linux | 22 | 174 | 825 | 2041 |
-| linux-arm | 19 | 121 | 753 | 1165 |
+| linux | 22 | 174 | 825 | 2042 |
+| linux-arm | 19 | 121 | 753 | 1167 |
 | windows | 6 | 49 | 252 | 630 |
 
 ```mermaid
@@ -104,7 +104,7 @@ Instalaciones de EmuDeck con el backend en una rama early, y cuántas de ellas i
 | | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|
 | Instalaciones early | 88 | 527 | 1675 |
-| Con CloudSync | 236 | 1203 | 3075 |
+| Con CloudSync | 236 | 1203 | 3077 |
 | % con CloudSync | | | 184% |
 
 Línea de arriba: instalaciones early. Línea de abajo: de ellas, con CloudSync.
@@ -122,31 +122,31 @@ xychart-beta
 
 | Emulador | Linux (total) | Linux ARM (total) | Windows (total) | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|---|---|---|
-| azahar | 4973 | 1340 | 678 | 610 | 3182 | 6991 |
-| esde | 4681 | 1092 | 1216 | 565 | 3101 | 6989 |
-| ryujinx | 4897 | 1313 | 659 | 646 | 3143 | 6869 |
-| duckstation | 5326 | 1238 | 254 | 617 | 3055 | 6818 |
-| rpcs3 | 5115 | 1251 | 259 | 600 | 3010 | 6625 |
-| srm | 4730 | 1028 | 839 | 598 | 3011 | 6597 |
-| pcsx2 | 5597 | 53 | 716 | 561 | 2598 | 6366 |
-| cemu | 4830 | 1172 | 244 | 568 | 2800 | 6246 |
-| xenia | 4484 | 1012 | 591 | 554 | 2702 | 6087 |
-| vita3k | 4389 | 1089 | 178 | 513 | 2555 | 5656 |
-| shadps4 | 4190 | 294 | 505 | 413 | 1952 | 4989 |
-| ppsspp | 1728 | 926 | 581 | 292 | 1528 | 3235 |
-| ra | 1892 | 968 | 334 | 296 | 1517 | 3194 |
-| cloudsync | 2016 | 100 | 1069 | 241 | 1251 | 3185 |
-| dolphin | 1889 | 1003 | 285 | 289 | 1506 | 3177 |
-| xemu | 1578 | 795 | 205 | 236 | 1198 | 2578 |
-| melonds | 1522 | 811 | 191 | 221 | 1180 | 2524 |
-| primehack | 1464 | 839 | 213 | 235 | 1220 | 2516 |
-| mgba | 2062 | 227 | 128 | 193 | 1014 | 2417 |
-| scummvm | 1276 | 715 | 140 | 196 | 1022 | 2131 |
-| supermodel | 1320 | 742 | 64 | 194 | 999 | 2126 |
-| model2 | 1303 | 772 | 17 | 192 | 987 | 2092 |
-| armsx2 | 445 | 1367 | 0 | 185 | 1037 | 1812 |
-| bigpemu | 1307 | 78 | 62 | 122 | 583 | 1447 |
-| flycast | 311 | 89 | 59 | 24 | 180 | 459 |
+| azahar | 4977 | 1342 | 678 | 610 | 3182 | 6997 |
+| esde | 4685 | 1094 | 1216 | 565 | 3101 | 6995 |
+| ryujinx | 4899 | 1315 | 659 | 646 | 3143 | 6873 |
+| duckstation | 5331 | 1240 | 254 | 617 | 3055 | 6825 |
+| rpcs3 | 5120 | 1253 | 259 | 600 | 3010 | 6632 |
+| srm | 4736 | 1029 | 840 | 598 | 3011 | 6605 |
+| pcsx2 | 5602 | 53 | 716 | 561 | 2598 | 6371 |
+| cemu | 4834 | 1174 | 244 | 568 | 2800 | 6252 |
+| xenia | 4486 | 1014 | 591 | 554 | 2702 | 6091 |
+| vita3k | 4393 | 1091 | 178 | 513 | 2555 | 5662 |
+| shadps4 | 4193 | 294 | 505 | 413 | 1952 | 4992 |
+| ppsspp | 1729 | 928 | 581 | 292 | 1528 | 3238 |
+| ra | 1893 | 970 | 334 | 296 | 1517 | 3197 |
+| cloudsync | 2017 | 100 | 1070 | 241 | 1251 | 3187 |
+| dolphin | 1890 | 1005 | 285 | 289 | 1506 | 3180 |
+| xemu | 1579 | 796 | 205 | 236 | 1198 | 2580 |
+| melonds | 1523 | 812 | 191 | 221 | 1180 | 2526 |
+| primehack | 1465 | 841 | 213 | 235 | 1220 | 2519 |
+| mgba | 2065 | 228 | 128 | 193 | 1014 | 2421 |
+| scummvm | 1276 | 716 | 140 | 196 | 1022 | 2132 |
+| supermodel | 1321 | 743 | 64 | 194 | 999 | 2128 |
+| model2 | 1304 | 774 | 17 | 192 | 987 | 2095 |
+| armsx2 | 445 | 1369 | 0 | 185 | 1037 | 1814 |
+| bigpemu | 1309 | 78 | 62 | 122 | 583 | 1449 |
+| flycast | 312 | 90 | 59 | 24 | 180 | 461 |
 | rmg | 312 | 138 | 0 | 24 | 187 | 450 |
 | mame | 176 | 41 | 80 | 20 | 123 | 297 |
 | eden | 212 | 12 | 26 | 2 | 95 | 250 |
