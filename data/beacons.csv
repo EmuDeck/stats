@@ -9558,14 +9558,14 @@ date,name,total
 2026-12-13,early-cloudsync-linux-arm,87
 2026-12-13,early-cloudsync-windows,1020
 2026-12-13,early-linux,942
-2026-12-13,early-linux-arm,266
+2026-12-13,early-linux-arm,267
 2026-12-13,early-windows,462
 2026-12-13,eden-linux,212
 2026-12-13,eden-linux-arm,12
 2026-12-13,eden-mac,0
 2026-12-13,eden-windows,26
 2026-12-13,esde-linux,4674
-2026-12-13,esde-linux-arm,1090
+2026-12-13,esde-linux-arm,1091
 2026-12-13,esde-mac,0
 2026-12-13,esde-windows,1214
 2026-12-13,flycast-linux,311
@@ -9631,7 +9631,7 @@ date,name,total
 2026-12-13,srm-linux,4722
 2026-12-13,srm-linux-arm,1028
 2026-12-13,srm-mac,0
-2026-12-13,srm-windows,836
+2026-12-13,srm-windows,837
 2026-12-13,supermodel-linux,1319
 2026-12-13,supermodel-linux-arm,742
 2026-12-13,supermodel-mac,0
@@ -9639,7 +9639,7 @@ date,name,total
 2026-12-13,system-bazzite,0
 2026-12-13,system-chimeraos,0
 2026-12-13,system-linux,2036
-2026-12-13,system-linux-arm,1163
+2026-12-13,system-linux-arm,1164
 2026-12-13,system-mac,0
 2026-12-13,system-steamos,0
 2026-12-13,system-windows,628
