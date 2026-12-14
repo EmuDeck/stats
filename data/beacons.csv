@@ -9664,7 +9664,7 @@ date,name,total
 2026-12-14,ares-mac,0
 2026-12-14,ares-windows,0
 2026-12-14,armsx2-linux,446
-2026-12-14,armsx2-linux-arm,1381
+2026-12-14,armsx2-linux-arm,1383
 2026-12-14,armsx2-mac,0
 2026-12-14,armsx2-windows,0
 2026-12-14,azahar-linux,4995
@@ -9691,7 +9691,7 @@ date,name,total
 2026-12-14,dolphin-mac,0
 2026-12-14,dolphin-windows,285
 2026-12-14,duckstation-linux,5350
-2026-12-14,duckstation-linux-arm,1252
+2026-12-14,duckstation-linux-arm,1254
 2026-12-14,duckstation-mac,0
 2026-12-14,duckstation-windows,254
 2026-12-14,early-cloudsync-linux,1981
@@ -9705,7 +9705,7 @@ date,name,total
 2026-12-14,eden-mac,0
 2026-12-14,eden-windows,26
 2026-12-14,esde-linux,4704
-2026-12-14,esde-linux-arm,1104
+2026-12-14,esde-linux-arm,1105
 2026-12-14,esde-mac,0
 2026-12-14,esde-windows,1220
 2026-12-14,flycast-linux,314
@@ -9741,7 +9741,7 @@ date,name,total
 2026-12-14,ppsspp-mac,0
 2026-12-14,ppsspp-windows,585
 2026-12-14,primehack-linux,1473
-2026-12-14,primehack-linux-arm,847
+2026-12-14,primehack-linux-arm,848
 2026-12-14,primehack-mac,0
 2026-12-14,primehack-windows,215
 2026-12-14,ra-linux,1901
@@ -9769,7 +9769,7 @@ date,name,total
 2026-12-14,shadps4-mac,0
 2026-12-14,shadps4-windows,507
 2026-12-14,srm-linux,4753
-2026-12-14,srm-linux-arm,1041
+2026-12-14,srm-linux-arm,1042
 2026-12-14,srm-mac,0
 2026-12-14,srm-windows,846
 2026-12-14,supermodel-linux,1326
