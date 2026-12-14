@@ -9670,7 +9670,7 @@ date,name,total
 2026-12-14,azahar-linux,5003
 2026-12-14,azahar-linux-arm,1360
 2026-12-14,azahar-mac,0
-2026-12-14,azahar-windows,684
+2026-12-14,azahar-windows,685
 2026-12-14,bigpemu-linux,1315
 2026-12-14,bigpemu-linux-arm,81
 2026-12-14,bigpemu-mac,0
@@ -9689,8 +9689,8 @@ date,name,total
 2026-12-14,dolphin-linux,1899
 2026-12-14,dolphin-linux-arm,1022
 2026-12-14,dolphin-mac,0
-2026-12-14,dolphin-windows,285
-2026-12-14,duckstation-linux,5357
+2026-12-14,dolphin-windows,286
+2026-12-14,duckstation-linux,5358
 2026-12-14,duckstation-linux-arm,1261
 2026-12-14,duckstation-mac,0
 2026-12-14,duckstation-windows,254
@@ -9707,7 +9707,7 @@ date,name,total
 2026-12-14,esde-linux,4708
 2026-12-14,esde-linux-arm,1109
 2026-12-14,esde-mac,0
-2026-12-14,esde-windows,1220
+2026-12-14,esde-windows,1221
 2026-12-14,flycast-linux,315
 2026-12-14,flycast-linux-arm,93
 2026-12-14,flycast-mac,0
