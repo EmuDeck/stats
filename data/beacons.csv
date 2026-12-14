@@ -9664,7 +9664,7 @@ date,name,total
 2026-12-14,ares-mac,0
 2026-12-14,ares-windows,0
 2026-12-14,armsx2-linux,446
-2026-12-14,armsx2-linux-arm,1394
+2026-12-14,armsx2-linux-arm,1395
 2026-12-14,armsx2-mac,0
 2026-12-14,armsx2-windows,0
 2026-12-14,azahar-linux,5010
@@ -9672,7 +9672,7 @@ date,name,total
 2026-12-14,azahar-mac,0
 2026-12-14,azahar-windows,685
 2026-12-14,bigpemu-linux,1315
-2026-12-14,bigpemu-linux-arm,83
+2026-12-14,bigpemu-linux-arm,85
 2026-12-14,bigpemu-mac,0
 2026-12-14,bigpemu-windows,62
 2026-12-14,cemu-linux,4864
@@ -9691,7 +9691,7 @@ date,name,total
 2026-12-14,dolphin-mac,0
 2026-12-14,dolphin-windows,286
 2026-12-14,duckstation-linux,5365
-2026-12-14,duckstation-linux-arm,1264
+2026-12-14,duckstation-linux-arm,1265
 2026-12-14,duckstation-mac,0
 2026-12-14,duckstation-windows,254
 2026-12-14,early-cloudsync-linux,1982
@@ -9705,7 +9705,7 @@ date,name,total
 2026-12-14,eden-mac,0
 2026-12-14,eden-windows,26
 2026-12-14,esde-linux,4712
-2026-12-14,esde-linux-arm,1112
+2026-12-14,esde-linux-arm,1113
 2026-12-14,esde-mac,0
 2026-12-14,esde-windows,1221
 2026-12-14,flycast-linux,315
@@ -9725,7 +9725,7 @@ date,name,total
 2026-12-14,mgba-mac,0
 2026-12-14,mgba-windows,129
 2026-12-14,model2-linux,1314
-2026-12-14,model2-linux-arm,784
+2026-12-14,model2-linux-arm,785
 2026-12-14,model2-mac,0
 2026-12-14,model2-windows,17
 2026-12-14,pcsx2-linux,5639
@@ -9753,7 +9753,7 @@ date,name,total
 2026-12-14,rmg-mac,0
 2026-12-14,rmg-windows,0
 2026-12-14,rpcs3-linux,5152
-2026-12-14,rpcs3-linux-arm,1273
+2026-12-14,rpcs3-linux-arm,1274
 2026-12-14,rpcs3-mac,0
 2026-12-14,rpcs3-windows,260
 2026-12-14,ryujinx-linux,4931
@@ -9773,7 +9773,7 @@ date,name,total
 2026-12-14,srm-mac,0
 2026-12-14,srm-windows,851
 2026-12-14,supermodel-linux,1330
-2026-12-14,supermodel-linux-arm,753
+2026-12-14,supermodel-linux-arm,754
 2026-12-14,supermodel-mac,0
 2026-12-14,supermodel-windows,64
 2026-12-14,system-bazzite,0
@@ -9784,7 +9784,7 @@ date,name,total
 2026-12-14,system-steamos,0
 2026-12-14,system-windows,636
 2026-12-14,vita3k-linux,4419
-2026-12-14,vita3k-linux-arm,1109
+2026-12-14,vita3k-linux-arm,1111
 2026-12-14,vita3k-mac,0
 2026-12-14,vita3k-windows,178
 2026-12-14,xemu-linux,1592
@@ -9792,7 +9792,7 @@ date,name,total
 2026-12-14,xemu-mac,0
 2026-12-14,xemu-windows,205
 2026-12-14,xenia-linux,4512
-2026-12-14,xenia-linux-arm,1030
+2026-12-14,xenia-linux-arm,1032
 2026-12-14,xenia-mac,0
 2026-12-14,xenia-windows,597
 2026-12-14,yuzu-linux,27
