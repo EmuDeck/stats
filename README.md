@@ -1,6 +1,6 @@
 # Estadísticas de EmuDeck
 
-Actualizado: 2026-12-14 10:11 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
+Actualizado: 2026-12-14 10:37 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
 
 ## Arranques de la app (comprobaciones de actualización)
 
@@ -53,7 +53,7 @@ Cada `setup` descarga `system-<sistema>.txt` y cada instalación de un emulador 
 
 | Sistema | Ayer | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|---|
-| linux | 30 | 181 | 816 | 2054 |
+| linux | 30 | 181 | 816 | 2055 |
 | linux-arm | 26 | 111 | 745 | 1184 |
 | windows | 7 | 47 | 248 | 636 |
 
@@ -122,12 +122,12 @@ xychart-beta
 
 | Emulador | Linux (total) | Linux ARM (total) | Windows (total) | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|---|---|---|
-| azahar | 5002 | 1360 | 684 | 645 | 3164 | 7046 |
+| azahar | 5003 | 1360 | 684 | 645 | 3164 | 7047 |
 | esde | 4708 | 1109 | 1220 | 572 | 3060 | 7037 |
-| ryujinx | 4923 | 1334 | 661 | 655 | 3118 | 6918 |
+| ryujinx | 4924 | 1334 | 661 | 655 | 3118 | 6919 |
 | duckstation | 5357 | 1261 | 254 | 642 | 3041 | 6872 |
 | rpcs3 | 5146 | 1270 | 260 | 617 | 2981 | 6676 |
-| srm | 4759 | 1048 | 851 | 641 | 3002 | 6658 |
+| srm | 4760 | 1048 | 851 | 641 | 3002 | 6659 |
 | pcsx2 | 5631 | 54 | 723 | 588 | 2590 | 6408 |
 | cemu | 4857 | 1191 | 244 | 592 | 2782 | 6292 |
 | xenia | 4506 | 1028 | 597 | 560 | 2679 | 6131 |
@@ -136,17 +136,17 @@ xychart-beta
 | ppsspp | 1741 | 942 | 587 | 292 | 1507 | 3270 |
 | ra | 1907 | 985 | 334 | 297 | 1501 | 3226 |
 | cloudsync | 2033 | 100 | 1078 | 267 | 1245 | 3211 |
-| dolphin | 1898 | 1022 | 285 | 290 | 1486 | 3205 |
+| dolphin | 1899 | 1022 | 285 | 290 | 1486 | 3206 |
 | xemu | 1588 | 807 | 205 | 235 | 1179 | 2600 |
 | melonds | 1531 | 825 | 191 | 219 | 1165 | 2547 |
 | primehack | 1474 | 854 | 215 | 230 | 1201 | 2543 |
-| mgba | 2073 | 233 | 128 | 211 | 1011 | 2434 |
+| mgba | 2073 | 233 | 129 | 211 | 1011 | 2435 |
 | scummvm | 1281 | 726 | 140 | 189 | 1002 | 2147 |
 | supermodel | 1327 | 752 | 64 | 186 | 979 | 2143 |
 | model2 | 1311 | 783 | 17 | 186 | 974 | 2111 |
 | armsx2 | 446 | 1391 | 0 | 187 | 1017 | 1837 |
 | bigpemu | 1315 | 81 | 62 | 128 | 581 | 1458 |
-| flycast | 314 | 93 | 59 | 30 | 183 | 466 |
+| flycast | 315 | 93 | 59 | 30 | 183 | 467 |
 | rmg | 313 | 143 | 0 | 29 | 188 | 456 |
 | mame | 176 | 44 | 80 | 20 | 122 | 300 |
 | eden | 212 | 12 | 26 | 4 | 92 | 250 |
