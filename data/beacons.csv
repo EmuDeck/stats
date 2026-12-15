@@ -9830,7 +9830,7 @@ date,name,total
 2026-12-15,dolphin-linux-arm,1042
 2026-12-15,dolphin-mac,0
 2026-12-15,dolphin-windows,287
-2026-12-15,duckstation-linux,5416
+2026-12-15,duckstation-linux,5417
 2026-12-15,duckstation-linux-arm,1288
 2026-12-15,duckstation-mac,0
 2026-12-15,duckstation-windows,255
@@ -9844,11 +9844,11 @@ date,name,total
 2026-12-15,eden-linux-arm,12
 2026-12-15,eden-mac,0
 2026-12-15,eden-windows,26
-2026-12-15,esde-linux,4770
+2026-12-15,esde-linux,4771
 2026-12-15,esde-linux-arm,1139
 2026-12-15,esde-mac,0
 2026-12-15,esde-windows,1231
-2026-12-15,flycast-linux,318
+2026-12-15,flycast-linux,319
 2026-12-15,flycast-linux-arm,93
 2026-12-15,flycast-mac,0
 2026-12-15,flycast-windows,59
@@ -9868,7 +9868,7 @@ date,name,total
 2026-12-15,model2-linux-arm,800
 2026-12-15,model2-mac,0
 2026-12-15,model2-windows,17
-2026-12-15,pcsx2-linux,5694
+2026-12-15,pcsx2-linux,5695
 2026-12-15,pcsx2-linux-arm,55
 2026-12-15,pcsx2-mac,0
 2026-12-15,pcsx2-windows,730
@@ -9884,7 +9884,7 @@ date,name,total
 2026-12-15,primehack-linux-arm,868
 2026-12-15,primehack-mac,0
 2026-12-15,primehack-windows,215
-2026-12-15,ra-linux,1931
+2026-12-15,ra-linux,1932
 2026-12-15,ra-linux-arm,1003
 2026-12-15,ra-mac,0
 2026-12-15,ra-windows,335
@@ -9897,7 +9897,7 @@ date,name,total
 2026-12-15,rpcs3-mac,0
 2026-12-15,rpcs3-windows,263
 2026-12-15,ryujinx-linux,4970
-2026-12-15,ryujinx-linux-arm,1366
+2026-12-15,ryujinx-linux-arm,1367
 2026-12-15,ryujinx-mac,0
 2026-12-15,ryujinx-windows,661
 2026-12-15,scummvm-linux,1297
@@ -9908,7 +9908,7 @@ date,name,total
 2026-12-15,shadps4-linux-arm,297
 2026-12-15,shadps4-mac,0
 2026-12-15,shadps4-windows,515
-2026-12-15,srm-linux,4813
+2026-12-15,srm-linux,4814
 2026-12-15,srm-linux-arm,1071
 2026-12-15,srm-mac,0
 2026-12-15,srm-windows,861
@@ -9918,7 +9918,7 @@ date,name,total
 2026-12-15,supermodel-windows,64
 2026-12-15,system-bazzite,0
 2026-12-15,system-chimeraos,0
-2026-12-15,system-linux,2079
+2026-12-15,system-linux,2080
 2026-12-15,system-linux-arm,1206
 2026-12-15,system-mac,0
 2026-12-15,system-steamos,0
