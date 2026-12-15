@@ -9823,18 +9823,18 @@ date,name,total
 2026-12-15,citron-linux-arm,2
 2026-12-15,citron-mac,0
 2026-12-15,citron-windows,3
-2026-12-15,cloudsync-linux,2065
+2026-12-15,cloudsync-linux,2066
 2026-12-15,cloudsync-linux-arm,100
 2026-12-15,cloudsync-windows,1086
 2026-12-15,dolphin-linux,1935
 2026-12-15,dolphin-linux-arm,1050
 2026-12-15,dolphin-mac,0
 2026-12-15,dolphin-windows,287
-2026-12-15,duckstation-linux,5437
+2026-12-15,duckstation-linux,5438
 2026-12-15,duckstation-linux-arm,1297
 2026-12-15,duckstation-mac,0
 2026-12-15,duckstation-windows,255
-2026-12-15,early-cloudsync-linux,2015
+2026-12-15,early-cloudsync-linux,2016
 2026-12-15,early-cloudsync-linux-arm,87
 2026-12-15,early-cloudsync-windows,1038
 2026-12-15,early-linux,949
@@ -9844,7 +9844,7 @@ date,name,total
 2026-12-15,eden-linux-arm,12
 2026-12-15,eden-mac,0
 2026-12-15,eden-windows,26
-2026-12-15,esde-linux,4789
+2026-12-15,esde-linux,4790
 2026-12-15,esde-linux-arm,1145
 2026-12-15,esde-mac,0
 2026-12-15,esde-windows,1231
@@ -9868,7 +9868,7 @@ date,name,total
 2026-12-15,model2-linux-arm,804
 2026-12-15,model2-mac,0
 2026-12-15,model2-windows,17
-2026-12-15,pcsx2-linux,5717
+2026-12-15,pcsx2-linux,5718
 2026-12-15,pcsx2-linux-arm,55
 2026-12-15,pcsx2-mac,0
 2026-12-15,pcsx2-windows,730
@@ -9896,7 +9896,7 @@ date,name,total
 2026-12-15,rpcs3-linux-arm,1303
 2026-12-15,rpcs3-mac,0
 2026-12-15,rpcs3-windows,263
-2026-12-15,ryujinx-linux,4991
+2026-12-15,ryujinx-linux,4993
 2026-12-15,ryujinx-linux-arm,1376
 2026-12-15,ryujinx-mac,0
 2026-12-15,ryujinx-windows,662
@@ -9908,7 +9908,7 @@ date,name,total
 2026-12-15,shadps4-linux-arm,297
 2026-12-15,shadps4-mac,0
 2026-12-15,shadps4-windows,515
-2026-12-15,srm-linux,4832
+2026-12-15,srm-linux,4833
 2026-12-15,srm-linux-arm,1079
 2026-12-15,srm-mac,0
 2026-12-15,srm-windows,862
@@ -9923,7 +9923,7 @@ date,name,total
 2026-12-15,system-mac,0
 2026-12-15,system-steamos,0
 2026-12-15,system-windows,642
-2026-12-15,vita3k-linux,4474
+2026-12-15,vita3k-linux,4475
 2026-12-15,vita3k-linux-arm,1140
 2026-12-15,vita3k-mac,0
 2026-12-15,vita3k-windows,178

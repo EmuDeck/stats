@@ -1,6 +1,6 @@
 # Estadísticas de EmuDeck
 
-Actualizado: 2026-12-15 23:10 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
+Actualizado: 2026-12-15 23:36 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
 
 ## Arranques de la app (comprobaciones de actualización)
 
@@ -104,7 +104,7 @@ Instalaciones de EmuDeck con el backend en una rama early, y cuántas de ellas i
 | | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|
 | Instalaciones early | 77 | 512 | 1689 |
-| Con CloudSync | 252 | 1196 | 3140 |
+| Con CloudSync | 252 | 1196 | 3141 |
 | % con CloudSync | | | 186% |
 
 Línea de arriba: instalaciones early. Línea de abajo: de ellas, con CloudSync.
@@ -123,20 +123,20 @@ xychart-beta
 | Emulador | Linux (total) | Linux ARM (total) | Windows (total) | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|---|---|---|
 | azahar | 5082 | 1394 | 690 | 634 | 3113 | 7166 |
-| esde | 4789 | 1145 | 1231 | 575 | 2982 | 7165 |
-| ryujinx | 4991 | 1376 | 662 | 627 | 3057 | 7029 |
-| duckstation | 5437 | 1297 | 255 | 630 | 2995 | 6989 |
+| esde | 4790 | 1145 | 1231 | 575 | 2982 | 7166 |
+| ryujinx | 4993 | 1376 | 662 | 627 | 3057 | 7031 |
+| duckstation | 5438 | 1297 | 255 | 630 | 2995 | 6990 |
 | rpcs3 | 5220 | 1303 | 263 | 605 | 2927 | 6786 |
-| srm | 4832 | 1079 | 862 | 624 | 2927 | 6773 |
-| pcsx2 | 5717 | 55 | 730 | 577 | 2567 | 6502 |
+| srm | 4833 | 1079 | 862 | 624 | 2927 | 6774 |
+| pcsx2 | 5718 | 55 | 730 | 577 | 2567 | 6503 |
 | cemu | 4929 | 1220 | 244 | 581 | 2727 | 6393 |
 | xenia | 4569 | 1054 | 602 | 544 | 2640 | 6225 |
-| vita3k | 4474 | 1140 | 178 | 515 | 2496 | 5792 |
+| vita3k | 4475 | 1140 | 178 | 515 | 2496 | 5793 |
 | shadps4 | 4266 | 297 | 515 | 424 | 1913 | 5078 |
 | ppsspp | 1766 | 967 | 592 | 290 | 1481 | 3325 |
 | ra | 1939 | 1011 | 335 | 297 | 1477 | 3285 |
 | dolphin | 1935 | 1050 | 287 | 279 | 1455 | 3272 |
-| cloudsync | 2065 | 100 | 1086 | 254 | 1240 | 3251 |
+| cloudsync | 2066 | 100 | 1086 | 254 | 1240 | 3252 |
 | xemu | 1612 | 828 | 206 | 223 | 1165 | 2646 |
 | melonds | 1553 | 849 | 192 | 212 | 1150 | 2594 |
 | primehack | 1499 | 873 | 215 | 223 | 1175 | 2587 |
