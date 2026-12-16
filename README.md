@@ -1,6 +1,6 @@
 # Estadísticas de EmuDeck
 
-Actualizado: 2026-12-16 09:09 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
+Actualizado: 2026-12-16 09:34 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
 
 ## Arranques de la app (comprobaciones de actualización)
 
@@ -124,7 +124,7 @@ xychart-beta
 |---|---|---|---|---|---|---|
 | azahar | 5107 | 1405 | 691 | 649 | 3043 | 7203 |
 | esde | 4810 | 1157 | 1235 | 608 | 2925 | 7202 |
-| ryujinx | 5026 | 1390 | 664 | 639 | 2967 | 7080 |
+| ryujinx | 5026 | 1390 | 668 | 639 | 2967 | 7084 |
 | duckstation | 5468 | 1309 | 256 | 642 | 2933 | 7033 |
 | rpcs3 | 5251 | 1313 | 263 | 618 | 2854 | 6827 |
 | srm | 4862 | 1087 | 866 | 628 | 2861 | 6815 |
@@ -143,7 +143,7 @@ xychart-beta
 | mgba | 2111 | 239 | 130 | 199 | 975 | 2480 |
 | scummvm | 1307 | 752 | 141 | 194 | 958 | 2200 |
 | supermodel | 1351 | 779 | 64 | 188 | 932 | 2194 |
-| model2 | 1335 | 813 | 17 | 194 | 936 | 2165 |
+| model2 | 1335 | 816 | 17 | 194 | 936 | 2168 |
 | armsx2 | 456 | 1442 | 0 | 210 | 983 | 1898 |
 | bigpemu | 1338 | 88 | 62 | 127 | 561 | 1488 |
 | flycast | 322 | 93 | 59 | 34 | 176 | 474 |
