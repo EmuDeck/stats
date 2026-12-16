@@ -1,6 +1,6 @@
 # Estadísticas de EmuDeck
 
-Actualizado: 2026-12-16 15:07 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
+Actualizado: 2026-12-16 15:34 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
 
 ## Arranques de la app (comprobaciones de actualización)
 
@@ -104,8 +104,8 @@ Instalaciones de EmuDeck con el backend en una rama early, y cuántas de ellas i
 | | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|
 | Instalaciones early | 74 | 488 | 1689 |
-| Con CloudSync | 236 | 1163 | 3181 |
-| % con CloudSync | | | 188% |
+| Con CloudSync | 236 | 1163 | 3184 |
+| % con CloudSync | | | 189% |
 
 Línea de arriba: instalaciones early. Línea de abajo: de ellas, con CloudSync.
 
@@ -124,8 +124,8 @@ xychart-beta
 |---|---|---|---|---|---|---|
 | azahar | 5117 | 1406 | 691 | 649 | 3043 | 7214 |
 | esde | 4820 | 1157 | 1235 | 608 | 2925 | 7212 |
-| ryujinx | 5031 | 1391 | 668 | 639 | 2967 | 7090 |
-| duckstation | 5475 | 1310 | 256 | 642 | 2933 | 7041 |
+| ryujinx | 5032 | 1391 | 668 | 639 | 2967 | 7091 |
+| duckstation | 5476 | 1310 | 256 | 642 | 2933 | 7042 |
 | rpcs3 | 5261 | 1314 | 263 | 618 | 2854 | 6838 |
 | srm | 4870 | 1089 | 868 | 628 | 2861 | 6827 |
 | pcsx2 | 5759 | 56 | 730 | 566 | 2486 | 6545 |
@@ -133,10 +133,10 @@ xychart-beta
 | xenia | 4604 | 1064 | 602 | 542 | 2562 | 6270 |
 | vita3k | 4505 | 1149 | 178 | 523 | 2439 | 5832 |
 | shadps4 | 4292 | 298 | 515 | 419 | 1847 | 5105 |
-| ppsspp | 1774 | 980 | 592 | 298 | 1446 | 3346 |
-| ra | 1947 | 1024 | 337 | 310 | 1441 | 3308 |
-| dolphin | 1945 | 1062 | 288 | 297 | 1425 | 3295 |
-| cloudsync | 2090 | 100 | 1102 | 239 | 1206 | 3292 |
+| ppsspp | 1775 | 980 | 592 | 298 | 1446 | 3347 |
+| ra | 1948 | 1024 | 337 | 310 | 1441 | 3309 |
+| dolphin | 1946 | 1062 | 288 | 297 | 1425 | 3296 |
+| cloudsync | 2091 | 100 | 1104 | 239 | 1206 | 3295 |
 | xemu | 1620 | 837 | 206 | 233 | 1129 | 2663 |
 | melonds | 1560 | 857 | 192 | 229 | 1117 | 2609 |
 | primehack | 1509 | 883 | 215 | 239 | 1143 | 2607 |
@@ -147,7 +147,7 @@ xychart-beta
 | armsx2 | 457 | 1444 | 0 | 210 | 983 | 1901 |
 | bigpemu | 1340 | 88 | 62 | 127 | 561 | 1490 |
 | flycast | 322 | 93 | 59 | 34 | 176 | 474 |
-| rmg | 318 | 146 | 0 | 34 | 185 | 464 |
+| rmg | 319 | 146 | 0 | 34 | 185 | 465 |
 | mame | 177 | 44 | 80 | 16 | 116 | 301 |
 | eden | 212 | 12 | 26 | 3 | 86 | 250 |
 | pegasus | 74 | 5 | 40 | 9 | 46 | 119 |
