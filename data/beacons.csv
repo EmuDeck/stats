@@ -10087,7 +10087,7 @@ date,name,total
 2026-12-17,armsx2-linux-arm,1455
 2026-12-17,armsx2-mac,0
 2026-12-17,armsx2-windows,0
-2026-12-17,azahar-linux,5169
+2026-12-17,azahar-linux,5170
 2026-12-17,azahar-linux-arm,1417
 2026-12-17,azahar-mac,0
 2026-12-17,azahar-windows,692
@@ -10110,7 +10110,7 @@ date,name,total
 2026-12-17,dolphin-linux-arm,1070
 2026-12-17,dolphin-mac,0
 2026-12-17,dolphin-windows,290
-2026-12-17,duckstation-linux,5534
+2026-12-17,duckstation-linux,5535
 2026-12-17,duckstation-linux-arm,1320
 2026-12-17,duckstation-mac,0
 2026-12-17,duckstation-windows,256
@@ -10148,7 +10148,7 @@ date,name,total
 2026-12-17,model2-linux-arm,821
 2026-12-17,model2-mac,0
 2026-12-17,model2-windows,17
-2026-12-17,pcsx2-linux,5822
+2026-12-17,pcsx2-linux,5824
 2026-12-17,pcsx2-linux-arm,56
 2026-12-17,pcsx2-mac,0
 2026-12-17,pcsx2-windows,731
@@ -10160,7 +10160,7 @@ date,name,total
 2026-12-17,ppsspp-linux-arm,988
 2026-12-17,ppsspp-mac,0
 2026-12-17,ppsspp-windows,593
-2026-12-17,primehack-linux,1524
+2026-12-17,primehack-linux,1525
 2026-12-17,primehack-linux-arm,887
 2026-12-17,primehack-mac,0
 2026-12-17,primehack-windows,215
@@ -10168,11 +10168,11 @@ date,name,total
 2026-12-17,ra-linux-arm,1031
 2026-12-17,ra-mac,0
 2026-12-17,ra-windows,338
-2026-12-17,rmg-linux,321
+2026-12-17,rmg-linux,322
 2026-12-17,rmg-linux-arm,148
 2026-12-17,rmg-mac,0
 2026-12-17,rmg-windows,0
-2026-12-17,rpcs3-linux,5318
+2026-12-17,rpcs3-linux,5321
 2026-12-17,rpcs3-linux-arm,1325
 2026-12-17,rpcs3-mac,0
 2026-12-17,rpcs3-windows,263
@@ -10188,7 +10188,7 @@ date,name,total
 2026-12-17,shadps4-linux-arm,301
 2026-12-17,shadps4-mac,0
 2026-12-17,shadps4-windows,516
-2026-12-17,srm-linux,4912
+2026-12-17,srm-linux,4914
 2026-12-17,srm-linux-arm,1099
 2026-12-17,srm-mac,0
 2026-12-17,srm-windows,869
@@ -10198,7 +10198,7 @@ date,name,total
 2026-12-17,supermodel-windows,64
 2026-12-17,system-bazzite,0
 2026-12-17,system-chimeraos,0
-2026-12-17,system-linux,2121
+2026-12-17,system-linux,2123
 2026-12-17,system-linux-arm,1238
 2026-12-17,system-mac,0
 2026-12-17,system-steamos,0
@@ -10207,11 +10207,11 @@ date,name,total
 2026-12-17,vita3k-linux-arm,1158
 2026-12-17,vita3k-mac,0
 2026-12-17,vita3k-windows,178
-2026-12-17,xemu-linux,1636
+2026-12-17,xemu-linux,1637
 2026-12-17,xemu-linux-arm,843
 2026-12-17,xemu-mac,0
 2026-12-17,xemu-windows,206
-2026-12-17,xenia-linux,4658
+2026-12-17,xenia-linux,4659
 2026-12-17,xenia-linux-arm,1073
 2026-12-17,xenia-mac,0
 2026-12-17,xenia-windows,604
