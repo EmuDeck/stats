@@ -1,6 +1,6 @@
 # Estadísticas de EmuDeck
 
-Actualizado: 2026-12-17 05:34 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
+Actualizado: 2026-12-17 06:14 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
 
 ## Arranques de la app (comprobaciones de actualización)
 
@@ -104,7 +104,7 @@ Instalaciones de EmuDeck con el backend en una rama early, y cuántas de ellas i
 | | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|
 | Instalaciones early | 67 | 469 | 1695 |
-| Con CloudSync | 259 | 1149 | 3203 |
+| Con CloudSync | 259 | 1149 | 3204 |
 | % con CloudSync | | | 189% |
 
 Línea de arriba: instalaciones early. Línea de abajo: de ellas, con CloudSync.
@@ -125,10 +125,10 @@ xychart-beta
 | azahar | 5157 | 1417 | 692 | 642 | 2980 | 7266 |
 | esde | 4853 | 1166 | 1240 | 608 | 2859 | 7259 |
 | ryujinx | 5067 | 1402 | 673 | 648 | 2928 | 7142 |
-| duckstation | 5517 | 1320 | 256 | 640 | 2881 | 7093 |
+| duckstation | 5519 | 1320 | 256 | 640 | 2881 | 7095 |
 | rpcs3 | 5303 | 1325 | 263 | 615 | 2819 | 6891 |
-| srm | 4900 | 1097 | 869 | 620 | 2801 | 6866 |
-| pcsx2 | 5808 | 56 | 731 | 563 | 2441 | 6595 |
+| srm | 4901 | 1097 | 869 | 620 | 2801 | 6867 |
+| pcsx2 | 5809 | 56 | 731 | 563 | 2441 | 6596 |
 | cemu | 4998 | 1240 | 244 | 581 | 2606 | 6482 |
 | xenia | 4642 | 1073 | 604 | 553 | 2520 | 6319 |
 | vita3k | 4538 | 1158 | 178 | 519 | 2394 | 5874 |
@@ -136,11 +136,11 @@ xychart-beta
 | ppsspp | 1784 | 988 | 593 | 292 | 1419 | 3365 |
 | ra | 1957 | 1031 | 338 | 305 | 1417 | 3326 |
 | dolphin | 1958 | 1070 | 290 | 294 | 1396 | 3318 |
-| cloudsync | 2103 | 101 | 1111 | 263 | 1182 | 3315 |
+| cloudsync | 2103 | 101 | 1112 | 263 | 1182 | 3316 |
 | xemu | 1629 | 843 | 206 | 229 | 1104 | 2678 |
 | melonds | 1568 | 865 | 194 | 226 | 1089 | 2627 |
 | primehack | 1517 | 887 | 215 | 228 | 1128 | 2619 |
-| mgba | 2128 | 241 | 130 | 201 | 951 | 2499 |
+| mgba | 2129 | 241 | 130 | 201 | 951 | 2500 |
 | scummvm | 1316 | 757 | 141 | 189 | 938 | 2214 |
 | supermodel | 1360 | 784 | 64 | 185 | 912 | 2208 |
 | model2 | 1343 | 821 | 17 | 193 | 917 | 2181 |
