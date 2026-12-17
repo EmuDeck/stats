@@ -1,6 +1,6 @@
 # Estadísticas de EmuDeck
 
-Actualizado: 2026-12-17 20:08 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
+Actualizado: 2026-12-17 20:35 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
 
 ## Arranques de la app (comprobaciones de actualización)
 
@@ -104,7 +104,7 @@ Instalaciones de EmuDeck con el backend en una rama early, y cuántas de ellas i
 | | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|
 | Instalaciones early | 67 | 469 | 1699 |
-| Con CloudSync | 259 | 1149 | 3210 |
+| Con CloudSync | 259 | 1149 | 3213 |
 | % con CloudSync | | | 189% |
 
 Línea de arriba: instalaciones early. Línea de abajo: de ellas, con CloudSync.
@@ -136,11 +136,11 @@ xychart-beta
 | ppsspp | 1794 | 995 | 597 | 292 | 1419 | 3386 |
 | dolphin | 1978 | 1078 | 290 | 294 | 1396 | 3346 |
 | ra | 1966 | 1039 | 338 | 305 | 1417 | 3343 |
-| cloudsync | 2109 | 101 | 1113 | 263 | 1182 | 3323 |
+| cloudsync | 2109 | 101 | 1116 | 263 | 1182 | 3326 |
 | xemu | 1641 | 849 | 207 | 229 | 1104 | 2697 |
 | melonds | 1575 | 871 | 194 | 226 | 1089 | 2640 |
 | primehack | 1526 | 893 | 215 | 228 | 1128 | 2634 |
-| mgba | 2149 | 242 | 130 | 201 | 951 | 2521 |
+| mgba | 2150 | 242 | 130 | 201 | 951 | 2522 |
 | scummvm | 1323 | 761 | 141 | 189 | 938 | 2225 |
 | supermodel | 1370 | 788 | 65 | 185 | 912 | 2223 |
 | model2 | 1353 | 825 | 17 | 193 | 917 | 2195 |
