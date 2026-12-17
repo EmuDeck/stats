@@ -1,6 +1,6 @@
 # Estadísticas de EmuDeck
 
-Actualizado: 2026-12-17 21:07 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
+Actualizado: 2026-12-17 21:35 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
 
 ## Arranques de la app (comprobaciones de actualización)
 
@@ -104,7 +104,7 @@ Instalaciones de EmuDeck con el backend en una rama early, y cuántas de ellas i
 | | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|
 | Instalaciones early | 67 | 469 | 1699 |
-| Con CloudSync | 259 | 1149 | 3213 |
+| Con CloudSync | 259 | 1149 | 3214 |
 | % con CloudSync | | | 189% |
 
 Línea de arriba: instalaciones early. Línea de abajo: de ellas, con CloudSync.
@@ -131,22 +131,22 @@ xychart-beta
 | pcsx2 | 5855 | 56 | 735 | 563 | 2441 | 6646 |
 | cemu | 5040 | 1246 | 244 | 581 | 2606 | 6530 |
 | xenia | 4685 | 1078 | 608 | 553 | 2520 | 6371 |
-| vita3k | 4572 | 1164 | 178 | 519 | 2394 | 5914 |
+| vita3k | 4573 | 1164 | 178 | 519 | 2394 | 5915 |
 | shadps4 | 4358 | 301 | 518 | 416 | 1819 | 5177 |
 | ppsspp | 1795 | 995 | 597 | 292 | 1419 | 3387 |
 | dolphin | 1980 | 1078 | 290 | 294 | 1396 | 3348 |
 | ra | 1967 | 1039 | 338 | 305 | 1417 | 3344 |
-| cloudsync | 2109 | 101 | 1116 | 263 | 1182 | 3326 |
+| cloudsync | 2110 | 101 | 1116 | 263 | 1182 | 3327 |
 | xemu | 1641 | 849 | 207 | 229 | 1104 | 2697 |
-| melonds | 1575 | 871 | 194 | 226 | 1089 | 2640 |
+| melonds | 1576 | 871 | 194 | 226 | 1089 | 2641 |
 | primehack | 1526 | 893 | 215 | 228 | 1128 | 2634 |
-| mgba | 2150 | 242 | 130 | 201 | 951 | 2522 |
+| mgba | 2151 | 242 | 130 | 201 | 951 | 2523 |
 | scummvm | 1323 | 761 | 141 | 189 | 938 | 2225 |
-| supermodel | 1370 | 788 | 65 | 185 | 912 | 2223 |
-| model2 | 1353 | 825 | 17 | 193 | 917 | 2195 |
+| supermodel | 1371 | 788 | 65 | 185 | 912 | 2224 |
+| model2 | 1354 | 825 | 17 | 193 | 917 | 2196 |
 | armsx2 | 464 | 1464 | 0 | 208 | 976 | 1928 |
 | bigpemu | 1369 | 89 | 63 | 129 | 556 | 1521 |
-| flycast | 328 | 93 | 60 | 32 | 165 | 481 |
+| flycast | 329 | 93 | 60 | 32 | 165 | 482 |
 | rmg | 325 | 149 | 0 | 29 | 172 | 474 |
 | mame | 180 | 44 | 82 | 14 | 110 | 306 |
 | eden | 215 | 12 | 26 | 4 | 85 | 253 |
