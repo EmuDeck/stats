@@ -1,6 +1,6 @@
 # Estadísticas de EmuDeck
 
-Actualizado: 2026-12-17 02:12 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
+Actualizado: 2026-12-17 02:34 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
 
 ## Arranques de la app (comprobaciones de actualización)
 
@@ -104,7 +104,7 @@ Instalaciones de EmuDeck con el backend en una rama early, y cuántas de ellas i
 | | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|
 | Instalaciones early | 67 | 469 | 1694 |
-| Con CloudSync | 259 | 1149 | 3198 |
+| Con CloudSync | 259 | 1149 | 3199 |
 | % con CloudSync | | | 189% |
 
 Línea de arriba: instalaciones early. Línea de abajo: de ellas, con CloudSync.
@@ -123,20 +123,20 @@ xychart-beta
 | Emulador | Linux (total) | Linux ARM (total) | Windows (total) | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|---|---|---|
 | azahar | 5149 | 1415 | 692 | 642 | 2980 | 7256 |
-| esde | 4846 | 1163 | 1240 | 608 | 2859 | 7249 |
+| esde | 4847 | 1164 | 1240 | 608 | 2859 | 7251 |
 | ryujinx | 5062 | 1400 | 673 | 648 | 2928 | 7135 |
-| duckstation | 5508 | 1318 | 256 | 640 | 2881 | 7082 |
+| duckstation | 5509 | 1318 | 256 | 640 | 2881 | 7083 |
 | rpcs3 | 5295 | 1323 | 263 | 615 | 2819 | 6881 |
-| srm | 4894 | 1095 | 869 | 620 | 2801 | 6858 |
-| pcsx2 | 5796 | 56 | 731 | 563 | 2441 | 6583 |
+| srm | 4895 | 1095 | 869 | 620 | 2801 | 6859 |
+| pcsx2 | 5797 | 56 | 731 | 563 | 2441 | 6584 |
 | cemu | 4991 | 1238 | 244 | 581 | 2606 | 6473 |
 | xenia | 4635 | 1071 | 603 | 553 | 2520 | 6309 |
-| vita3k | 4530 | 1156 | 178 | 519 | 2394 | 5864 |
+| vita3k | 4531 | 1156 | 178 | 519 | 2394 | 5865 |
 | shadps4 | 4319 | 299 | 516 | 416 | 1819 | 5134 |
 | ppsspp | 1783 | 988 | 593 | 292 | 1419 | 3364 |
 | ra | 1956 | 1031 | 338 | 305 | 1417 | 3325 |
 | dolphin | 1957 | 1070 | 288 | 294 | 1396 | 3315 |
-| cloudsync | 2099 | 101 | 1110 | 263 | 1182 | 3310 |
+| cloudsync | 2100 | 101 | 1110 | 263 | 1182 | 3311 |
 | xemu | 1628 | 843 | 206 | 229 | 1104 | 2677 |
 | melonds | 1567 | 865 | 192 | 226 | 1089 | 2624 |
 | primehack | 1516 | 887 | 215 | 228 | 1128 | 2618 |
@@ -145,7 +145,7 @@ xychart-beta
 | supermodel | 1359 | 784 | 64 | 185 | 912 | 2207 |
 | model2 | 1342 | 821 | 17 | 193 | 917 | 2180 |
 | armsx2 | 460 | 1453 | 0 | 208 | 976 | 1913 |
-| bigpemu | 1349 | 89 | 62 | 129 | 556 | 1500 |
+| bigpemu | 1350 | 89 | 62 | 129 | 556 | 1501 |
 | flycast | 324 | 93 | 60 | 32 | 165 | 477 |
 | rmg | 321 | 148 | 0 | 29 | 172 | 469 |
 | mame | 179 | 44 | 80 | 14 | 110 | 303 |
