@@ -1,6 +1,6 @@
 # Estadísticas de EmuDeck
 
-Actualizado: 2026-12-18 09:35 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
+Actualizado: 2026-12-18 10:08 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
 
 ## Arranques de la app (comprobaciones de actualización)
 
@@ -124,10 +124,10 @@ xychart-beta
 |---|---|---|---|---|---|---|
 | azahar | 5230 | 1441 | 698 | 650 | 2985 | 7369 |
 | esde | 4918 | 1178 | 1244 | 602 | 2821 | 7340 |
-| ryujinx | 5139 | 1424 | 676 | 642 | 2932 | 7239 |
+| ryujinx | 5139 | 1424 | 677 | 642 | 2932 | 7240 |
 | duckstation | 5602 | 1345 | 258 | 650 | 2896 | 7205 |
 | rpcs3 | 5385 | 1348 | 264 | 630 | 2836 | 6997 |
-| srm | 4979 | 1126 | 885 | 636 | 2802 | 6990 |
+| srm | 4979 | 1126 | 886 | 636 | 2802 | 6991 |
 | pcsx2 | 5888 | 57 | 737 | 567 | 2460 | 6682 |
 | cemu | 5071 | 1259 | 244 | 581 | 2616 | 6574 |
 | xenia | 4714 | 1091 | 610 | 560 | 2533 | 6415 |
@@ -135,7 +135,7 @@ xychart-beta
 | shadps4 | 4387 | 306 | 519 | 418 | 1834 | 5212 |
 | ppsspp | 1811 | 1004 | 598 | 284 | 1421 | 3413 |
 | dolphin | 1996 | 1087 | 292 | 307 | 1407 | 3375 |
-| ra | 1983 | 1048 | 339 | 295 | 1413 | 3370 |
+| ra | 1983 | 1048 | 340 | 295 | 1413 | 3371 |
 | cloudsync | 2118 | 103 | 1119 | 250 | 1165 | 3340 |
 | xemu | 1655 | 857 | 208 | 231 | 1111 | 2720 |
 | melonds | 1591 | 879 | 195 | 228 | 1091 | 2665 |
