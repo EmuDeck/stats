@@ -1,6 +1,6 @@
 # Estadísticas de EmuDeck
 
-Actualizado: 2026-12-18 00:21 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
+Actualizado: 2026-12-18 00:43 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
 
 ## Arranques de la app (comprobaciones de actualización)
 
@@ -53,7 +53,7 @@ Cada `setup` descarga `system-<sistema>.txt` y cada instalación de un emulador 
 
 | Sistema | Ayer | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|---|
-| linux | 29 | 182 | 771 | 2135 |
+| linux | 29 | 182 | 771 | 2136 |
 | linux-arm | 13 | 132 | 705 | 1246 |
 | windows | 4 | 30 | 230 | 647 |
 
@@ -123,19 +123,19 @@ xychart-beta
 | Emulador | Linux (total) | Linux ARM (total) | Windows (total) | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|---|---|---|
 | azahar | 5206 | 1425 | 696 | 650 | 2985 | 7327 |
-| esde | 4897 | 1172 | 1243 | 602 | 2821 | 7312 |
+| esde | 4898 | 1172 | 1243 | 602 | 2821 | 7313 |
 | ryujinx | 5115 | 1410 | 674 | 642 | 2932 | 7199 |
-| duckstation | 5577 | 1329 | 257 | 650 | 2896 | 7163 |
-| rpcs3 | 5361 | 1332 | 264 | 630 | 2836 | 6957 |
-| srm | 4956 | 1108 | 881 | 636 | 2802 | 6945 |
-| pcsx2 | 5862 | 56 | 736 | 567 | 2460 | 6654 |
+| duckstation | 5578 | 1329 | 257 | 650 | 2896 | 7164 |
+| rpcs3 | 5362 | 1332 | 264 | 630 | 2836 | 6958 |
+| srm | 4957 | 1108 | 881 | 636 | 2802 | 6946 |
+| pcsx2 | 5865 | 56 | 736 | 567 | 2460 | 6657 |
 | cemu | 5046 | 1246 | 244 | 581 | 2616 | 6536 |
 | xenia | 4692 | 1079 | 608 | 560 | 2533 | 6379 |
 | vita3k | 4579 | 1164 | 178 | 522 | 2402 | 5921 |
-| shadps4 | 4365 | 301 | 518 | 418 | 1834 | 5184 |
-| ppsspp | 1801 | 995 | 597 | 284 | 1421 | 3393 |
+| shadps4 | 4366 | 301 | 518 | 418 | 1834 | 5185 |
+| ppsspp | 1802 | 995 | 597 | 284 | 1421 | 3394 |
 | dolphin | 1984 | 1078 | 290 | 307 | 1407 | 3352 |
-| ra | 1971 | 1039 | 338 | 295 | 1413 | 3348 |
+| ra | 1972 | 1039 | 338 | 295 | 1413 | 3349 |
 | cloudsync | 2114 | 101 | 1117 | 250 | 1165 | 3332 |
 | xemu | 1645 | 849 | 207 | 231 | 1111 | 2701 |
 | melonds | 1580 | 871 | 194 | 228 | 1091 | 2645 |
