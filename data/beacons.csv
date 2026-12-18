@@ -10227,7 +10227,7 @@ date,name,total
 2026-12-18,armsx2-linux-arm,1480
 2026-12-18,armsx2-mac,0
 2026-12-18,armsx2-windows,0
-2026-12-18,azahar-linux,5230
+2026-12-18,azahar-linux,5232
 2026-12-18,azahar-linux-arm,1441
 2026-12-18,azahar-mac,0
 2026-12-18,azahar-windows,698
@@ -10235,7 +10235,7 @@ date,name,total
 2026-12-18,bigpemu-linux-arm,90
 2026-12-18,bigpemu-mac,0
 2026-12-18,bigpemu-windows,64
-2026-12-18,cemu-linux,5071
+2026-12-18,cemu-linux,5072
 2026-12-18,cemu-linux-arm,1259
 2026-12-18,cemu-mac,0
 2026-12-18,cemu-windows,244
@@ -10250,7 +10250,7 @@ date,name,total
 2026-12-18,dolphin-linux-arm,1087
 2026-12-18,dolphin-mac,0
 2026-12-18,dolphin-windows,292
-2026-12-18,duckstation-linux,5602
+2026-12-18,duckstation-linux,5604
 2026-12-18,duckstation-linux-arm,1345
 2026-12-18,duckstation-mac,0
 2026-12-18,duckstation-windows,258
@@ -10264,7 +10264,7 @@ date,name,total
 2026-12-18,eden-linux-arm,12
 2026-12-18,eden-mac,0
 2026-12-18,eden-windows,26
-2026-12-18,esde-linux,4918
+2026-12-18,esde-linux,4919
 2026-12-18,esde-linux-arm,1178
 2026-12-18,esde-mac,0
 2026-12-18,esde-windows,1244
@@ -10288,7 +10288,7 @@ date,name,total
 2026-12-18,model2-linux-arm,834
 2026-12-18,model2-mac,0
 2026-12-18,model2-windows,17
-2026-12-18,pcsx2-linux,5888
+2026-12-18,pcsx2-linux,5891
 2026-12-18,pcsx2-linux-arm,57
 2026-12-18,pcsx2-mac,0
 2026-12-18,pcsx2-windows,737
@@ -10312,11 +10312,11 @@ date,name,total
 2026-12-18,rmg-linux-arm,151
 2026-12-18,rmg-mac,0
 2026-12-18,rmg-windows,0
-2026-12-18,rpcs3-linux,5385
+2026-12-18,rpcs3-linux,5388
 2026-12-18,rpcs3-linux-arm,1348
 2026-12-18,rpcs3-mac,0
 2026-12-18,rpcs3-windows,264
-2026-12-18,ryujinx-linux,5139
+2026-12-18,ryujinx-linux,5140
 2026-12-18,ryujinx-linux-arm,1424
 2026-12-18,ryujinx-mac,0
 2026-12-18,ryujinx-windows,677
@@ -10324,11 +10324,11 @@ date,name,total
 2026-12-18,scummvm-linux-arm,767
 2026-12-18,scummvm-mac,0
 2026-12-18,scummvm-windows,142
-2026-12-18,shadps4-linux,4387
+2026-12-18,shadps4-linux,4389
 2026-12-18,shadps4-linux-arm,306
 2026-12-18,shadps4-mac,0
 2026-12-18,shadps4-windows,519
-2026-12-18,srm-linux,4979
+2026-12-18,srm-linux,4982
 2026-12-18,srm-linux-arm,1126
 2026-12-18,srm-mac,0
 2026-12-18,srm-windows,886
@@ -10343,7 +10343,7 @@ date,name,total
 2026-12-18,system-mac,0
 2026-12-18,system-steamos,0
 2026-12-18,system-windows,649
-2026-12-18,vita3k-linux,4600
+2026-12-18,vita3k-linux,4601
 2026-12-18,vita3k-linux-arm,1175
 2026-12-18,vita3k-mac,0
 2026-12-18,vita3k-windows,179
@@ -10351,7 +10351,7 @@ date,name,total
 2026-12-18,xemu-linux-arm,857
 2026-12-18,xemu-mac,0
 2026-12-18,xemu-windows,208
-2026-12-18,xenia-linux,4714
+2026-12-18,xenia-linux,4715
 2026-12-18,xenia-linux-arm,1091
 2026-12-18,xenia-mac,0
 2026-12-18,xenia-windows,610
