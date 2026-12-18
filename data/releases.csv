@@ -2663,15 +2663,15 @@ date,channel,kind,total
 2026-12-17,emudeck-electron-early-unstable,launches-mac,1555
 2026-12-17,emudeck-electron-early-unstable,launches-windows,20476
 2026-12-17,emudeck-electron-early-unstable,updates-windows,4143
-2026-12-18,emudeck-electron,installers-linux,6690326
+2026-12-18,emudeck-electron,installers-linux,6690363
 2026-12-18,emudeck-electron,installers-linux-arm,4756
 2026-12-18,emudeck-electron,installers-mac,0
-2026-12-18,emudeck-electron,installers-windows,1124548
-2026-12-18,emudeck-electron,launches-linux,20834285
+2026-12-18,emudeck-electron,installers-windows,1124551
+2026-12-18,emudeck-electron,launches-linux,20834420
 2026-12-18,emudeck-electron,launches-linux-arm,5551
 2026-12-18,emudeck-electron,launches-mac,0
-2026-12-18,emudeck-electron,launches-windows,4456311
-2026-12-18,emudeck-electron,updates-windows,325311
+2026-12-18,emudeck-electron,launches-windows,4456331
+2026-12-18,emudeck-electron,updates-windows,325312
 2026-12-18,emudeck-electron-beta,installers-linux,8427
 2026-12-18,emudeck-electron-beta,installers-linux-arm,2186
 2026-12-18,emudeck-electron-beta,installers-mac,487
@@ -2688,7 +2688,7 @@ date,channel,kind,total
 2026-12-18,emudeck-electron-early,launches-linux,230322
 2026-12-18,emudeck-electron-early,launches-linux-arm,2644
 2026-12-18,emudeck-electron-early,launches-mac,17
-2026-12-18,emudeck-electron-early,launches-windows,584531
+2026-12-18,emudeck-electron-early,launches-windows,584533
 2026-12-18,emudeck-electron-early,updates-windows,168720
 2026-12-18,emudeck-electron-early-unstable,installers-linux,5225
 2026-12-18,emudeck-electron-early-unstable,installers-linux-arm,390
@@ -2696,6 +2696,6 @@ date,channel,kind,total
 2026-12-18,emudeck-electron-early-unstable,installers-windows,5892
 2026-12-18,emudeck-electron-early-unstable,launches-linux,18480
 2026-12-18,emudeck-electron-early-unstable,launches-linux-arm,532
-2026-12-18,emudeck-electron-early-unstable,launches-mac,1569
+2026-12-18,emudeck-electron-early-unstable,launches-mac,1570
 2026-12-18,emudeck-electron-early-unstable,launches-windows,20477
 2026-12-18,emudeck-electron-early-unstable,updates-windows,4143
