@@ -1,6 +1,6 @@
 # Estadísticas de EmuDeck
 
-Actualizado: 2026-12-19 15:34 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
+Actualizado: 2026-12-19 16:08 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
 
 ## Arranques de la app (comprobaciones de actualización)
 
@@ -53,9 +53,9 @@ Cada `setup` descarga `system-<sistema>.txt` y cada instalación de un emulador 
 
 | Sistema | Ayer | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|---|
-| linux | 24 | 166 | 777 | 2167 |
-| linux-arm | 15 | 135 | 697 | 1281 |
-| windows | 2 | 29 | 228 | 650 |
+| linux | 24 | 166 | 777 | 2170 |
+| linux-arm | 15 | 135 | 697 | 1282 |
+| windows | 2 | 29 | 228 | 651 |
 
 ```mermaid
 xychart-beta
@@ -103,8 +103,8 @@ Instalaciones de EmuDeck con el backend en una rama early, y cuántas de ellas i
 
 | | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|
-| Instalaciones early | 59 | 460 | 1713 |
-| Con CloudSync | 224 | 1116 | 3242 |
+| Instalaciones early | 59 | 460 | 1714 |
+| Con CloudSync | 224 | 1116 | 3243 |
 | % con CloudSync | | | 189% |
 
 Línea de arriba: instalaciones early. Línea de abajo: de ellas, con CloudSync.
@@ -122,33 +122,33 @@ xychart-beta
 
 | Emulador | Linux (total) | Linux ARM (total) | Windows (total) | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|---|---|---|
-| azahar | 5312 | 1469 | 704 | 646 | 2999 | 7485 |
-| esde | 4994 | 1194 | 1248 | 589 | 2811 | 7436 |
-| ryujinx | 5210 | 1448 | 681 | 622 | 2921 | 7339 |
-| duckstation | 5692 | 1370 | 259 | 648 | 2913 | 7321 |
-| rpcs3 | 5469 | 1374 | 265 | 625 | 2846 | 7108 |
-| srm | 5059 | 1152 | 894 | 650 | 2827 | 7105 |
-| pcsx2 | 5979 | 59 | 741 | 549 | 2474 | 6779 |
-| cemu | 5144 | 1282 | 246 | 568 | 2626 | 6672 |
-| xenia | 4789 | 1110 | 611 | 548 | 2547 | 6510 |
-| vita3k | 4670 | 1194 | 180 | 515 | 2413 | 6044 |
-| shadps4 | 4447 | 309 | 521 | 410 | 1851 | 5277 |
-| ppsspp | 1828 | 1023 | 599 | 272 | 1422 | 3450 |
-| dolphin | 2017 | 1108 | 295 | 297 | 1408 | 3420 |
-| ra | 1999 | 1070 | 345 | 276 | 1413 | 3414 |
-| cloudsync | 2129 | 103 | 1124 | 227 | 1150 | 3356 |
-| xemu | 1672 | 873 | 209 | 221 | 1120 | 2754 |
-| melonds | 1609 | 899 | 197 | 224 | 1104 | 2705 |
-| primehack | 1556 | 918 | 217 | 220 | 1138 | 2691 |
-| mgba | 2209 | 254 | 131 | 227 | 959 | 2594 |
-| supermodel | 1400 | 809 | 67 | 186 | 929 | 2276 |
-| scummvm | 1350 | 781 | 143 | 179 | 948 | 2274 |
-| model2 | 1381 | 849 | 17 | 193 | 932 | 2247 |
-| armsx2 | 474 | 1511 | 0 | 215 | 959 | 1985 |
-| bigpemu | 1402 | 93 | 65 | 147 | 569 | 1560 |
-| flycast | 335 | 97 | 61 | 38 | 163 | 493 |
-| rmg | 330 | 156 | 0 | 41 | 170 | 486 |
-| mame | 184 | 47 | 83 | 16 | 114 | 314 |
+| azahar | 5317 | 1470 | 705 | 646 | 2999 | 7492 |
+| esde | 4996 | 1195 | 1249 | 589 | 2811 | 7440 |
+| ryujinx | 5215 | 1449 | 681 | 622 | 2921 | 7345 |
+| duckstation | 5696 | 1371 | 259 | 648 | 2913 | 7326 |
+| rpcs3 | 5473 | 1376 | 265 | 625 | 2846 | 7114 |
+| srm | 5063 | 1155 | 894 | 650 | 2827 | 7112 |
+| pcsx2 | 5984 | 59 | 742 | 549 | 2474 | 6785 |
+| cemu | 5147 | 1283 | 246 | 568 | 2626 | 6676 |
+| xenia | 4793 | 1111 | 612 | 548 | 2547 | 6516 |
+| vita3k | 4674 | 1195 | 180 | 515 | 2413 | 6049 |
+| shadps4 | 4452 | 309 | 521 | 410 | 1851 | 5282 |
+| ppsspp | 1830 | 1023 | 600 | 272 | 1422 | 3453 |
+| dolphin | 2019 | 1108 | 295 | 297 | 1408 | 3422 |
+| ra | 2001 | 1070 | 345 | 276 | 1413 | 3416 |
+| cloudsync | 2129 | 103 | 1125 | 227 | 1150 | 3357 |
+| xemu | 1673 | 873 | 209 | 221 | 1120 | 2755 |
+| melonds | 1610 | 899 | 197 | 224 | 1104 | 2706 |
+| primehack | 1559 | 918 | 218 | 220 | 1138 | 2695 |
+| mgba | 2212 | 254 | 131 | 227 | 959 | 2597 |
+| supermodel | 1401 | 809 | 67 | 186 | 929 | 2277 |
+| scummvm | 1351 | 781 | 143 | 179 | 948 | 2275 |
+| model2 | 1382 | 849 | 17 | 193 | 932 | 2248 |
+| armsx2 | 474 | 1512 | 0 | 215 | 959 | 1986 |
+| bigpemu | 1404 | 93 | 65 | 147 | 569 | 1562 |
+| flycast | 336 | 97 | 61 | 38 | 163 | 494 |
+| rmg | 331 | 156 | 0 | 41 | 170 | 487 |
+| mame | 185 | 47 | 83 | 16 | 114 | 315 |
 | eden | 221 | 12 | 26 | 7 | 84 | 259 |
 | pegasus | 77 | 5 | 40 | 11 | 45 | 122 |
 | yuzu | 30 | 1 | 13 | 3 | 18 | 44 |
