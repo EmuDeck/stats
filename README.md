@@ -1,6 +1,6 @@
 # Estadísticas de EmuDeck
 
-Actualizado: 2026-12-20 07:09 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
+Actualizado: 2026-12-20 07:34 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
 
 ## Arranques de la app (comprobaciones de actualización)
 
@@ -55,7 +55,7 @@ Cada `setup` descarga `system-<sistema>.txt` y cada instalación de un emulador 
 |---|---|---|---|---|
 | linux | 20 | 164 | 769 | 2187 |
 | linux-arm | 31 | 147 | 706 | 1302 |
-| windows | 5 | 28 | 221 | 668 |
+| windows | 5 | 28 | 221 | 669 |
 
 ```mermaid
 xychart-beta
@@ -103,8 +103,8 @@ Instalaciones de EmuDeck con el backend en una rama early, y cuántas de ellas i
 
 | | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|
-| Instalaciones early | 59 | 447 | 1735 |
-| Con CloudSync | 214 | 1090 | 3262 |
+| Instalaciones early | 59 | 447 | 1736 |
+| Con CloudSync | 214 | 1090 | 3264 |
 | % con CloudSync | | | 188% |
 
 Línea de arriba: instalaciones early. Línea de abajo: de ellas, con CloudSync.
@@ -127,16 +127,16 @@ xychart-beta
 | ryujinx | 5274 | 1469 | 690 | 620 | 2926 | 7433 |
 | duckstation | 5754 | 1398 | 263 | 659 | 2925 | 7415 |
 | rpcs3 | 5529 | 1398 | 268 | 637 | 2858 | 7195 |
-| srm | 5109 | 1172 | 904 | 668 | 2833 | 7185 |
+| srm | 5109 | 1172 | 906 | 668 | 2833 | 7187 |
 | pcsx2 | 6043 | 59 | 751 | 548 | 2478 | 6853 |
-| cemu | 5201 | 1305 | 250 | 574 | 2631 | 6756 |
+| cemu | 5201 | 1305 | 251 | 574 | 2631 | 6757 |
 | xenia | 4839 | 1133 | 621 | 554 | 2554 | 6593 |
 | vita3k | 4719 | 1215 | 184 | 515 | 2413 | 6118 |
 | shadps4 | 4498 | 312 | 529 | 399 | 1844 | 5339 |
 | ppsspp | 1844 | 1041 | 609 | 277 | 1420 | 3494 |
 | dolphin | 2040 | 1127 | 300 | 310 | 1410 | 3467 |
 | ra | 2014 | 1090 | 349 | 283 | 1410 | 3453 |
-| cloudsync | 2140 | 103 | 1133 | 218 | 1121 | 3376 |
+| cloudsync | 2140 | 103 | 1135 | 218 | 1121 | 3378 |
 | xemu | 1691 | 888 | 212 | 228 | 1120 | 2791 |
 | melonds | 1626 | 915 | 201 | 232 | 1102 | 2742 |
 | primehack | 1572 | 931 | 222 | 225 | 1133 | 2725 |
