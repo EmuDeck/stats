@@ -10647,7 +10647,7 @@ date,name,total
 2026-12-21,armsx2-linux-arm,1581
 2026-12-21,armsx2-mac,0
 2026-12-21,armsx2-windows,0
-2026-12-21,azahar-linux,5446
+2026-12-21,azahar-linux,5448
 2026-12-21,azahar-linux-arm,1535
 2026-12-21,azahar-mac,0
 2026-12-21,azahar-windows,728
@@ -10655,7 +10655,7 @@ date,name,total
 2026-12-21,bigpemu-linux-arm,95
 2026-12-21,bigpemu-mac,0
 2026-12-21,bigpemu-windows,66
-2026-12-21,cemu-linux,5269
+2026-12-21,cemu-linux,5271
 2026-12-21,cemu-linux-arm,1333
 2026-12-21,cemu-mac,0
 2026-12-21,cemu-windows,260
@@ -10663,7 +10663,7 @@ date,name,total
 2026-12-21,citron-linux-arm,2
 2026-12-21,citron-mac,0
 2026-12-21,citron-windows,3
-2026-12-21,cloudsync-linux,2157
+2026-12-21,cloudsync-linux,2159
 2026-12-21,cloudsync-linux-arm,103
 2026-12-21,cloudsync-windows,1156
 2026-12-21,dolphin-linux,2073
@@ -10674,7 +10674,7 @@ date,name,total
 2026-12-21,duckstation-linux-arm,1430
 2026-12-21,duckstation-mac,0
 2026-12-21,duckstation-windows,268
-2026-12-21,early-cloudsync-linux,2105
+2026-12-21,early-cloudsync-linux,2107
 2026-12-21,early-cloudsync-linux-arm,90
 2026-12-21,early-cloudsync-windows,1107
 2026-12-21,early-linux,975
@@ -10684,7 +10684,7 @@ date,name,total
 2026-12-21,eden-linux-arm,12
 2026-12-21,eden-mac,0
 2026-12-21,eden-windows,26
-2026-12-21,esde-linux,5115
+2026-12-21,esde-linux,5116
 2026-12-21,esde-linux-arm,1241
 2026-12-21,esde-mac,0
 2026-12-21,esde-windows,1268
