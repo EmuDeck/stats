@@ -1,6 +1,6 @@
 # Estadísticas de EmuDeck
 
-Actualizado: 2026-12-21 06:47 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
+Actualizado: 2026-12-21 07:10 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
 
 ## Arranques de la app (comprobaciones de actualización)
 
@@ -104,7 +104,7 @@ Instalaciones de EmuDeck con el backend en una rama early, y cuántas de ellas i
 | | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|
 | Instalaciones early | 69 | 457 | 1755 |
-| Con CloudSync | 199 | 1083 | 3314 |
+| Con CloudSync | 199 | 1083 | 3316 |
 | % con CloudSync | | | 189% |
 
 Línea de arriba: instalaciones early. Línea de abajo: de ellas, con CloudSync.
@@ -129,21 +129,21 @@ xychart-beta
 | rpcs3 | 5609 | 1435 | 273 | 639 | 2886 | 7317 |
 | srm | 5179 | 1209 | 921 | 651 | 2870 | 7309 |
 | pcsx2 | 6126 | 60 | 765 | 545 | 2510 | 6951 |
-| cemu | 5271 | 1333 | 261 | 571 | 2661 | 6865 |
-| xenia | 4911 | 1155 | 632 | 570 | 2583 | 6698 |
+| cemu | 5271 | 1334 | 261 | 571 | 2661 | 6866 |
+| xenia | 4911 | 1156 | 632 | 570 | 2583 | 6699 |
 | vita3k | 4787 | 1240 | 188 | 512 | 2435 | 6215 |
-| shadps4 | 4556 | 314 | 540 | 399 | 1872 | 5410 |
+| shadps4 | 4556 | 315 | 540 | 399 | 1872 | 5411 |
 | ppsspp | 1874 | 1067 | 620 | 289 | 1432 | 3561 |
 | dolphin | 2073 | 1153 | 306 | 324 | 1422 | 3532 |
-| ra | 2044 | 1116 | 356 | 291 | 1415 | 3516 |
-| cloudsync | 2161 | 103 | 1164 | 203 | 1112 | 3428 |
-| xemu | 1715 | 910 | 215 | 238 | 1127 | 2840 |
-| melonds | 1652 | 939 | 206 | 250 | 1113 | 2797 |
+| ra | 2045 | 1116 | 356 | 291 | 1415 | 3517 |
+| cloudsync | 2161 | 103 | 1166 | 203 | 1112 | 3430 |
+| xemu | 1715 | 911 | 215 | 238 | 1127 | 2841 |
+| melonds | 1652 | 940 | 206 | 250 | 1113 | 2798 |
 | primehack | 1596 | 960 | 229 | 241 | 1145 | 2785 |
-| mgba | 2266 | 261 | 138 | 230 | 984 | 2665 |
+| mgba | 2266 | 262 | 138 | 230 | 984 | 2666 |
 | scummvm | 1386 | 815 | 150 | 200 | 950 | 2351 |
-| supermodel | 1437 | 841 | 67 | 200 | 921 | 2345 |
-| model2 | 1419 | 882 | 17 | 205 | 930 | 2318 |
+| supermodel | 1437 | 842 | 67 | 200 | 921 | 2346 |
+| model2 | 1419 | 883 | 17 | 205 | 930 | 2319 |
 | armsx2 | 483 | 1582 | 0 | 235 | 987 | 2065 |
 | bigpemu | 1436 | 95 | 66 | 142 | 585 | 1597 |
 | flycast | 342 | 98 | 64 | 40 | 160 | 504 |
