@@ -10647,7 +10647,7 @@ date,name,total
 2026-12-21,armsx2-linux-arm,1596
 2026-12-21,armsx2-mac,0
 2026-12-21,armsx2-windows,0
-2026-12-21,azahar-linux,5483
+2026-12-21,azahar-linux,5484
 2026-12-21,azahar-linux-arm,1551
 2026-12-21,azahar-mac,0
 2026-12-21,azahar-windows,731
@@ -10655,7 +10655,7 @@ date,name,total
 2026-12-21,bigpemu-linux-arm,97
 2026-12-21,bigpemu-mac,0
 2026-12-21,bigpemu-windows,67
-2026-12-21,cemu-linux,5296
+2026-12-21,cemu-linux,5297
 2026-12-21,cemu-linux-arm,1346
 2026-12-21,cemu-mac,0
 2026-12-21,cemu-windows,263
@@ -10670,7 +10670,7 @@ date,name,total
 2026-12-21,dolphin-linux-arm,1166
 2026-12-21,dolphin-mac,0
 2026-12-21,dolphin-windows,309
-2026-12-21,duckstation-linux,5866
+2026-12-21,duckstation-linux,5867
 2026-12-21,duckstation-linux-arm,1445
 2026-12-21,duckstation-mac,0
 2026-12-21,duckstation-windows,271
@@ -10684,7 +10684,7 @@ date,name,total
 2026-12-21,eden-linux-arm,12
 2026-12-21,eden-mac,0
 2026-12-21,eden-windows,26
-2026-12-21,esde-linux,5146
+2026-12-21,esde-linux,5147
 2026-12-21,esde-linux-arm,1254
 2026-12-21,esde-mac,0
 2026-12-21,esde-windows,1272
@@ -10708,7 +10708,7 @@ date,name,total
 2026-12-21,model2-linux-arm,892
 2026-12-21,model2-mac,0
 2026-12-21,model2-windows,18
-2026-12-21,pcsx2-linux,6159
+2026-12-21,pcsx2-linux,6160
 2026-12-21,pcsx2-linux-arm,60
 2026-12-21,pcsx2-mac,0
 2026-12-21,pcsx2-windows,767
@@ -10732,7 +10732,7 @@ date,name,total
 2026-12-21,rmg-linux-arm,163
 2026-12-21,rmg-mac,0
 2026-12-21,rmg-windows,0
-2026-12-21,rpcs3-linux,5639
+2026-12-21,rpcs3-linux,5640
 2026-12-21,rpcs3-linux-arm,1448
 2026-12-21,rpcs3-mac,0
 2026-12-21,rpcs3-windows,276
@@ -10749,7 +10749,7 @@ date,name,total
 2026-12-21,shadps4-mac,0
 2026-12-21,shadps4-windows,544
 2026-12-21,srm-linux,5208
-2026-12-21,srm-linux-arm,1219
+2026-12-21,srm-linux-arm,1220
 2026-12-21,srm-mac,0
 2026-12-21,srm-windows,925
 2026-12-21,supermodel-linux,1443
@@ -10771,7 +10771,7 @@ date,name,total
 2026-12-21,xemu-linux-arm,920
 2026-12-21,xemu-mac,0
 2026-12-21,xemu-windows,217
-2026-12-21,xenia-linux,4938
+2026-12-21,xenia-linux,4939
 2026-12-21,xenia-linux-arm,1168
 2026-12-21,xenia-mac,0
 2026-12-21,xenia-windows,634
