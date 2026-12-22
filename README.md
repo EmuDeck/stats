@@ -1,6 +1,6 @@
 # Estadísticas de EmuDeck
 
-Actualizado: 2026-12-22 03:10 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
+Actualizado: 2026-12-22 03:35 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
 
 ## Arranques de la app (comprobaciones de actualización)
 
@@ -55,7 +55,7 @@ Cada `setup` descarga `system-<sistema>.txt` y cada instalación de un emulador 
 |---|---|---|---|---|
 | linux | 37 | 175 | 764 | 2246 |
 | linux-arm | 24 | 156 | 713 | 1351 |
-| windows | 8 | 46 | 235 | 688 |
+| windows | 8 | 46 | 235 | 689 |
 
 ```mermaid
 xychart-beta
@@ -103,7 +103,7 @@ Instalaciones de EmuDeck con el backend en una rama early, y cuántas de ellas i
 
 | | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|
-| Instalaciones early | 86 | 456 | 1776 |
+| Instalaciones early | 86 | 456 | 1777 |
 | Con CloudSync | 225 | 1117 | 3343 |
 | % con CloudSync | | | 188% |
 
@@ -122,20 +122,20 @@ xychart-beta
 
 | Emulador | Linux (total) | Linux ARM (total) | Windows (total) | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|---|---|---|
-| azahar | 5504 | 1559 | 738 | 698 | 3037 | 7801 |
-| esde | 5171 | 1260 | 1284 | 614 | 2802 | 7715 |
-| ryujinx | 5403 | 1527 | 702 | 664 | 2930 | 7632 |
+| azahar | 5504 | 1560 | 739 | 698 | 3037 | 7803 |
+| esde | 5172 | 1260 | 1286 | 614 | 2802 | 7718 |
+| ryujinx | 5403 | 1528 | 702 | 664 | 2930 | 7633 |
 | duckstation | 5892 | 1453 | 272 | 690 | 2949 | 7617 |
 | rpcs3 | 5667 | 1455 | 276 | 667 | 2872 | 7398 |
-| srm | 5232 | 1228 | 937 | 679 | 2850 | 7397 |
-| pcsx2 | 6189 | 60 | 774 | 563 | 2496 | 7023 |
+| srm | 5232 | 1229 | 937 | 679 | 2850 | 7398 |
+| pcsx2 | 6189 | 60 | 775 | 563 | 2496 | 7024 |
 | cemu | 5317 | 1354 | 264 | 594 | 2650 | 6935 |
-| xenia | 4961 | 1174 | 641 | 588 | 2559 | 6776 |
+| xenia | 4962 | 1174 | 642 | 588 | 2559 | 6778 |
 | vita3k | 4832 | 1259 | 191 | 534 | 2429 | 6282 |
-| shadps4 | 4600 | 317 | 550 | 414 | 1856 | 5467 |
-| ppsspp | 1890 | 1083 | 632 | 303 | 1433 | 3605 |
-| dolphin | 2088 | 1172 | 311 | 337 | 1419 | 3571 |
-| ra | 2063 | 1134 | 359 | 306 | 1413 | 3556 |
+| shadps4 | 4600 | 317 | 551 | 414 | 1856 | 5468 |
+| ppsspp | 1891 | 1083 | 633 | 303 | 1433 | 3607 |
+| dolphin | 2089 | 1172 | 311 | 337 | 1419 | 3572 |
+| ra | 2063 | 1135 | 359 | 306 | 1413 | 3557 |
 | cloudsync | 2177 | 104 | 1179 | 232 | 1144 | 3460 |
 | xemu | 1730 | 926 | 218 | 247 | 1126 | 2874 |
 | melonds | 1665 | 960 | 209 | 266 | 1113 | 2834 |
