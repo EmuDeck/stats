@@ -1,6 +1,6 @@
 # Estadísticas de EmuDeck
 
-Actualizado: 2026-12-23 14:08 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
+Actualizado: 2026-12-23 14:34 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
 
 ## Arranques de la app (comprobaciones de actualización)
 
@@ -132,7 +132,7 @@ xychart-beta
 | cemu | 5419 | 1404 | 268 | 632 | 2638 | 7091 |
 | xenia | 5049 | 1217 | 654 | 637 | 2541 | 6920 |
 | vita3k | 4926 | 1308 | 192 | 574 | 2415 | 6426 |
-| shadps4 | 4689 | 319 | 561 | 454 | 1843 | 5569 |
+| shadps4 | 4690 | 319 | 561 | 454 | 1843 | 5570 |
 | ppsspp | 1923 | 1126 | 643 | 332 | 1427 | 3692 |
 | dolphin | 2123 | 1216 | 316 | 349 | 1416 | 3655 |
 | ra | 2097 | 1180 | 362 | 317 | 1406 | 3639 |
@@ -140,14 +140,14 @@ xychart-beta
 | xemu | 1757 | 966 | 220 | 268 | 1116 | 2943 |
 | melonds | 1691 | 1002 | 210 | 283 | 1110 | 2903 |
 | primehack | 1642 | 1010 | 237 | 271 | 1136 | 2889 |
-| mgba | 2342 | 274 | 148 | 276 | 987 | 2764 |
+| mgba | 2343 | 274 | 148 | 276 | 987 | 2765 |
 | scummvm | 1422 | 866 | 153 | 225 | 939 | 2441 |
 | supermodel | 1472 | 892 | 73 | 228 | 915 | 2437 |
 | model2 | 1454 | 934 | 20 | 228 | 924 | 2408 |
 | armsx2 | 499 | 1664 | 0 | 252 | 993 | 2163 |
 | bigpemu | 1479 | 99 | 69 | 157 | 582 | 1647 |
 | flycast | 350 | 103 | 68 | 41 | 154 | 521 |
-| rmg | 347 | 169 | 0 | 47 | 173 | 516 |
+| rmg | 348 | 169 | 0 | 47 | 173 | 517 |
 | mame | 198 | 50 | 89 | 34 | 110 | 337 |
 | eden | 232 | 12 | 26 | 20 | 75 | 270 |
 | pegasus | 83 | 6 | 44 | 13 | 44 | 133 |
