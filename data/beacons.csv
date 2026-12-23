@@ -10924,7 +10924,7 @@ date,name,total
 2026-12-23,ares-mac,0
 2026-12-23,ares-windows,0
 2026-12-23,armsx2-linux,496
-2026-12-23,armsx2-linux-arm,1652
+2026-12-23,armsx2-linux-arm,1653
 2026-12-23,armsx2-mac,0
 2026-12-23,armsx2-windows,0
 2026-12-23,azahar-linux,5589
@@ -10943,7 +10943,7 @@ date,name,total
 2026-12-23,citron-linux-arm,2
 2026-12-23,citron-mac,0
 2026-12-23,citron-windows,3
-2026-12-23,cloudsync-linux,2191
+2026-12-23,cloudsync-linux,2192
 2026-12-23,cloudsync-linux-arm,104
 2026-12-23,cloudsync-windows,1186
 2026-12-23,dolphin-linux,2116
@@ -10951,10 +10951,10 @@ date,name,total
 2026-12-23,dolphin-mac,0
 2026-12-23,dolphin-windows,313
 2026-12-23,duckstation-linux,5980
-2026-12-23,duckstation-linux-arm,1499
+2026-12-23,duckstation-linux-arm,1500
 2026-12-23,duckstation-mac,0
 2026-12-23,duckstation-windows,275
-2026-12-23,early-cloudsync-linux,2136
+2026-12-23,early-cloudsync-linux,2137
 2026-12-23,early-cloudsync-linux-arm,91
 2026-12-23,early-cloudsync-windows,1137
 2026-12-23,early-linux,998
@@ -10980,7 +10980,7 @@ date,name,total
 2026-12-23,melonds-linux-arm,993
 2026-12-23,melonds-mac,0
 2026-12-23,melonds-windows,210
-2026-12-23,mgba-linux,2326
+2026-12-23,mgba-linux,2327
 2026-12-23,mgba-linux-arm,273
 2026-12-23,mgba-mac,0
 2026-12-23,mgba-windows,146
@@ -11013,11 +11013,11 @@ date,name,total
 2026-12-23,rmg-mac,0
 2026-12-23,rmg-windows,0
 2026-12-23,rpcs3-linux,5757
-2026-12-23,rpcs3-linux-arm,1496
+2026-12-23,rpcs3-linux-arm,1497
 2026-12-23,rpcs3-mac,0
 2026-12-23,rpcs3-windows,276
-2026-12-23,ryujinx-linux,5483
-2026-12-23,ryujinx-linux-arm,1568
+2026-12-23,ryujinx-linux,5484
+2026-12-23,ryujinx-linux-arm,1569
 2026-12-23,ryujinx-mac,0
 2026-12-23,ryujinx-windows,708
 2026-12-23,scummvm-linux,1416
@@ -11028,8 +11028,8 @@ date,name,total
 2026-12-23,shadps4-linux-arm,319
 2026-12-23,shadps4-mac,0
 2026-12-23,shadps4-windows,560
-2026-12-23,srm-linux,5304
-2026-12-23,srm-linux-arm,1251
+2026-12-23,srm-linux,5305
+2026-12-23,srm-linux-arm,1252
 2026-12-23,srm-mac,0
 2026-12-23,srm-windows,949
 2026-12-23,supermodel-linux,1466
