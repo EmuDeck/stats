@@ -11105,7 +11105,7 @@ date,name,total
 2026-12-24,eden-mac,0
 2026-12-24,eden-windows,26
 2026-12-24,esde-linux,5333
-2026-12-24,esde-linux-arm,1323
+2026-12-24,esde-linux-arm,1324
 2026-12-24,esde-mac,0
 2026-12-24,esde-windows,1326
 2026-12-24,flycast-linux,353
@@ -11192,7 +11192,7 @@ date,name,total
 2026-12-24,xemu-mac,0
 2026-12-24,xemu-windows,227
 2026-12-24,xenia-linux,5100
-2026-12-24,xenia-linux-arm,1232
+2026-12-24,xenia-linux-arm,1233
 2026-12-24,xenia-mac,0
 2026-12-24,xenia-windows,674
 2026-12-24,yuzu-linux,30
