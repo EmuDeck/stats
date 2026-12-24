@@ -1,6 +1,6 @@
 # Estadísticas de EmuDeck
 
-Actualizado: 2026-12-24 13:08 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
+Actualizado: 2026-12-24 13:35 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
 
 ## Arranques de la app (comprobaciones de actualización)
 
@@ -104,8 +104,8 @@ Instalaciones de EmuDeck con el backend en una rama early, y cuántas de ellas i
 | | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|
 | Instalaciones early | 119 | 438 | 1824 |
-| Con CloudSync | 198 | 1049 | 3401 |
-| % con CloudSync | | | 186% |
+| Con CloudSync | 198 | 1049 | 3406 |
+| % con CloudSync | | | 187% |
 
 Línea de arriba: instalaciones early. Línea de abajo: de ellas, con CloudSync.
 
@@ -122,25 +122,25 @@ xychart-beta
 
 | Emulador | Linux (total) | Linux ARM (total) | Windows (total) | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|---|---|---|
-| azahar | 5688 | 1650 | 775 | 804 | 3048 | 8113 |
+| azahar | 5689 | 1650 | 775 | 804 | 3048 | 8114 |
 | esde | 5345 | 1333 | 1327 | 704 | 2791 | 8005 |
 | duckstation | 6087 | 1543 | 284 | 779 | 2943 | 7914 |
-| ryujinx | 5574 | 1609 | 720 | 722 | 2905 | 7903 |
+| ryujinx | 5575 | 1609 | 720 | 722 | 2905 | 7904 |
 | rpcs3 | 5856 | 1535 | 285 | 746 | 2852 | 7676 |
-| srm | 5403 | 1280 | 967 | 750 | 2848 | 7650 |
+| srm | 5404 | 1280 | 967 | 750 | 2848 | 7651 |
 | pcsx2 | 6398 | 64 | 810 | 645 | 2484 | 7272 |
 | cemu | 5487 | 1433 | 275 | 676 | 2639 | 7195 |
 | xenia | 5111 | 1239 | 676 | 673 | 2548 | 7026 |
 | vita3k | 4987 | 1335 | 199 | 606 | 2405 | 6521 |
 | shadps4 | 4749 | 323 | 581 | 480 | 1833 | 5653 |
 | ppsspp | 1945 | 1146 | 666 | 360 | 1415 | 3757 |
-| dolphin | 2149 | 1240 | 325 | 367 | 1403 | 3714 |
+| dolphin | 2150 | 1240 | 325 | 367 | 1403 | 3715 |
 | ra | 2116 | 1203 | 376 | 341 | 1397 | 3695 |
-| cloudsync | 2211 | 104 | 1204 | 203 | 1073 | 3519 |
+| cloudsync | 2216 | 104 | 1204 | 203 | 1073 | 3524 |
 | xemu | 1773 | 984 | 227 | 285 | 1108 | 2984 |
 | melonds | 1705 | 1026 | 217 | 302 | 1102 | 2948 |
 | primehack | 1655 | 1029 | 241 | 289 | 1133 | 2925 |
-| mgba | 2373 | 283 | 153 | 298 | 991 | 2809 |
+| mgba | 2374 | 283 | 153 | 298 | 991 | 2810 |
 | scummvm | 1436 | 883 | 155 | 244 | 930 | 2474 |
 | supermodel | 1484 | 909 | 75 | 246 | 908 | 2468 |
 | model2 | 1466 | 951 | 20 | 242 | 913 | 2437 |
