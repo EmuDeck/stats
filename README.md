@@ -1,6 +1,6 @@
 # Estadísticas de EmuDeck
 
-Actualizado: 2026-12-24 08:35 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
+Actualizado: 2026-12-24 09:09 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
 
 ## Arranques de la app (comprobaciones de actualización)
 
@@ -55,7 +55,7 @@ Cada `setup` descarga `system-<sistema>.txt` y cada instalación de un emulador 
 |---|---|---|---|---|
 | linux | 19 | 190 | 752 | 2308 |
 | linux-arm | 34 | 177 | 717 | 1417 |
-| windows | 15 | 69 | 239 | 721 |
+| windows | 15 | 69 | 239 | 722 |
 
 ```mermaid
 xychart-beta
@@ -103,7 +103,7 @@ Instalaciones de EmuDeck con el backend en una rama early, y cuántas de ellas i
 
 | | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|
-| Instalaciones early | 119 | 438 | 1819 |
+| Instalaciones early | 119 | 438 | 1820 |
 | Con CloudSync | 198 | 1049 | 3398 |
 | % con CloudSync | | | 187% |
 
@@ -122,18 +122,18 @@ xychart-beta
 
 | Emulador | Linux (total) | Linux ARM (total) | Windows (total) | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|---|---|---|
-| azahar | 5677 | 1641 | 773 | 804 | 3048 | 8091 |
-| esde | 5333 | 1324 | 1326 | 704 | 2791 | 7983 |
+| azahar | 5677 | 1641 | 774 | 804 | 3048 | 8092 |
+| esde | 5333 | 1324 | 1327 | 704 | 2791 | 7984 |
 | duckstation | 6074 | 1534 | 284 | 779 | 2943 | 7892 |
 | ryujinx | 5566 | 1600 | 720 | 722 | 2905 | 7886 |
 | rpcs3 | 5842 | 1526 | 285 | 746 | 2852 | 7653 |
 | srm | 5391 | 1277 | 966 | 750 | 2848 | 7634 |
-| pcsx2 | 6384 | 64 | 808 | 645 | 2484 | 7256 |
+| pcsx2 | 6384 | 64 | 809 | 645 | 2484 | 7257 |
 | cemu | 5474 | 1424 | 275 | 676 | 2639 | 7173 |
-| xenia | 5100 | 1233 | 674 | 673 | 2548 | 7007 |
+| xenia | 5100 | 1233 | 675 | 673 | 2548 | 7008 |
 | vita3k | 4974 | 1326 | 199 | 606 | 2405 | 6499 |
-| shadps4 | 4736 | 323 | 579 | 480 | 1833 | 5638 |
-| ppsspp | 1939 | 1139 | 664 | 360 | 1415 | 3742 |
+| shadps4 | 4736 | 323 | 580 | 480 | 1833 | 5639 |
+| ppsspp | 1939 | 1139 | 665 | 360 | 1415 | 3743 |
 | dolphin | 2142 | 1233 | 325 | 367 | 1403 | 3700 |
 | ra | 2110 | 1196 | 376 | 341 | 1397 | 3682 |
 | cloudsync | 2209 | 104 | 1203 | 203 | 1073 | 3516 |
