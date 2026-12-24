@@ -1,6 +1,6 @@
 # Estadísticas de EmuDeck
 
-Actualizado: 2026-12-24 06:14 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
+Actualizado: 2026-12-24 06:41 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
 
 ## Arranques de la app (comprobaciones de actualización)
 
@@ -54,7 +54,7 @@ Cada `setup` descarga `system-<sistema>.txt` y cada instalación de un emulador 
 | Sistema | Ayer | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|---|
 | linux | 19 | 190 | 752 | 2307 |
-| linux-arm | 34 | 177 | 717 | 1416 |
+| linux-arm | 34 | 177 | 717 | 1417 |
 | windows | 15 | 69 | 239 | 719 |
 
 ```mermaid
@@ -122,20 +122,20 @@ xychart-beta
 
 | Emulador | Linux (total) | Linux ARM (total) | Windows (total) | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|---|---|---|
-| azahar | 5673 | 1639 | 770 | 804 | 3048 | 8082 |
-| esde | 5330 | 1320 | 1320 | 704 | 2791 | 7970 |
-| duckstation | 6071 | 1532 | 281 | 779 | 2943 | 7884 |
-| ryujinx | 5562 | 1598 | 720 | 722 | 2905 | 7880 |
-| rpcs3 | 5838 | 1525 | 282 | 746 | 2852 | 7645 |
-| srm | 5390 | 1277 | 964 | 750 | 2848 | 7631 |
-| pcsx2 | 6380 | 63 | 805 | 645 | 2484 | 7248 |
-| cemu | 5471 | 1423 | 272 | 676 | 2639 | 7166 |
-| xenia | 5096 | 1231 | 672 | 673 | 2548 | 6999 |
-| vita3k | 4971 | 1325 | 196 | 606 | 2405 | 6492 |
-| shadps4 | 4733 | 323 | 576 | 480 | 1833 | 5632 |
+| azahar | 5675 | 1640 | 770 | 804 | 3048 | 8085 |
+| esde | 5331 | 1321 | 1321 | 704 | 2791 | 7973 |
+| duckstation | 6072 | 1533 | 281 | 779 | 2943 | 7886 |
+| ryujinx | 5564 | 1598 | 720 | 722 | 2905 | 7882 |
+| rpcs3 | 5840 | 1525 | 282 | 746 | 2852 | 7647 |
+| srm | 5391 | 1277 | 965 | 750 | 2848 | 7633 |
+| pcsx2 | 6382 | 63 | 805 | 645 | 2484 | 7250 |
+| cemu | 5472 | 1423 | 272 | 676 | 2639 | 7167 |
+| xenia | 5098 | 1231 | 672 | 673 | 2548 | 7001 |
+| vita3k | 4972 | 1325 | 196 | 606 | 2405 | 6493 |
+| shadps4 | 4734 | 323 | 576 | 480 | 1833 | 5633 |
 | ppsspp | 1938 | 1139 | 661 | 360 | 1415 | 3738 |
-| dolphin | 2141 | 1232 | 322 | 367 | 1403 | 3695 |
-| ra | 2109 | 1195 | 373 | 341 | 1397 | 3677 |
+| dolphin | 2141 | 1233 | 322 | 367 | 1403 | 3696 |
+| ra | 2109 | 1196 | 373 | 341 | 1397 | 3678 |
 | cloudsync | 2209 | 104 | 1203 | 203 | 1073 | 3516 |
 | xemu | 1767 | 977 | 224 | 285 | 1108 | 2968 |
 | melonds | 1701 | 1018 | 214 | 302 | 1102 | 2933 |
