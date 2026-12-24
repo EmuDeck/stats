@@ -1,6 +1,6 @@
 # Estadísticas de EmuDeck
 
-Actualizado: 2026-12-24 04:35 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
+Actualizado: 2026-12-24 05:09 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
 
 ## Arranques de la app (comprobaciones de actualización)
 
@@ -55,7 +55,7 @@ Cada `setup` descarga `system-<sistema>.txt` y cada instalación de un emulador 
 |---|---|---|---|---|
 | linux | 19 | 190 | 752 | 2306 |
 | linux-arm | 34 | 177 | 717 | 1415 |
-| windows | 15 | 69 | 239 | 715 |
+| windows | 15 | 69 | 239 | 716 |
 
 ```mermaid
 xychart-beta
@@ -103,7 +103,7 @@ Instalaciones de EmuDeck con el backend en una rama early, y cuántas de ellas i
 
 | | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|
-| Instalaciones early | 119 | 438 | 1813 |
+| Instalaciones early | 119 | 438 | 1814 |
 | Con CloudSync | 198 | 1049 | 3396 |
 | % con CloudSync | | | 187% |
 
@@ -122,19 +122,19 @@ xychart-beta
 
 | Emulador | Linux (total) | Linux ARM (total) | Windows (total) | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|---|---|---|
-| azahar | 5669 | 1637 | 767 | 804 | 3048 | 8073 |
+| azahar | 5669 | 1637 | 768 | 804 | 3048 | 8074 |
 | esde | 5324 | 1319 | 1317 | 704 | 2791 | 7960 |
 | duckstation | 6067 | 1530 | 280 | 779 | 2943 | 7877 |
 | ryujinx | 5559 | 1596 | 718 | 722 | 2905 | 7873 |
 | rpcs3 | 5834 | 1523 | 281 | 746 | 2852 | 7638 |
-| srm | 5387 | 1275 | 961 | 750 | 2848 | 7623 |
+| srm | 5387 | 1275 | 962 | 750 | 2848 | 7624 |
 | pcsx2 | 6375 | 63 | 802 | 645 | 2484 | 7240 |
 | cemu | 5468 | 1421 | 271 | 676 | 2639 | 7160 |
-| xenia | 5092 | 1229 | 669 | 673 | 2548 | 6990 |
+| xenia | 5092 | 1229 | 670 | 673 | 2548 | 6991 |
 | vita3k | 4968 | 1323 | 195 | 606 | 2405 | 6486 |
-| shadps4 | 4727 | 322 | 573 | 480 | 1833 | 5622 |
-| ppsspp | 1938 | 1138 | 658 | 360 | 1415 | 3734 |
-| dolphin | 2141 | 1231 | 319 | 367 | 1403 | 3691 |
+| shadps4 | 4727 | 322 | 574 | 480 | 1833 | 5623 |
+| ppsspp | 1938 | 1138 | 659 | 360 | 1415 | 3735 |
+| dolphin | 2141 | 1231 | 320 | 367 | 1403 | 3692 |
 | ra | 2108 | 1194 | 370 | 341 | 1397 | 3672 |
 | cloudsync | 2207 | 104 | 1203 | 203 | 1073 | 3514 |
 | xemu | 1766 | 976 | 223 | 285 | 1108 | 2965 |
