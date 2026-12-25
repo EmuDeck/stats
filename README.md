@@ -1,6 +1,6 @@
 # Estadísticas de EmuDeck
 
-Actualizado: 2026-12-25 08:10 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
+Actualizado: 2026-12-25 08:34 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
 
 ## Arranques de la app (comprobaciones de actualización)
 
@@ -122,12 +122,12 @@ xychart-beta
 
 | Emulador | Linux (total) | Linux ARM (total) | Windows (total) | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|---|---|---|
-| azahar | 5762 | 1685 | 779 | 848 | 3072 | 8226 |
-| esde | 5415 | 1363 | 1338 | 755 | 2807 | 8116 |
+| azahar | 5762 | 1685 | 780 | 848 | 3072 | 8227 |
+| esde | 5415 | 1363 | 1339 | 755 | 2807 | 8117 |
 | duckstation | 6160 | 1575 | 285 | 815 | 2978 | 8020 |
 | ryujinx | 5652 | 1642 | 725 | 771 | 2931 | 8019 |
 | rpcs3 | 5931 | 1568 | 287 | 780 | 2880 | 7786 |
-| srm | 5471 | 1301 | 973 | 762 | 2858 | 7745 |
+| srm | 5472 | 1301 | 973 | 762 | 2858 | 7746 |
 | pcsx2 | 6483 | 64 | 814 | 672 | 2506 | 7361 |
 | cemu | 5557 | 1463 | 276 | 719 | 2665 | 7296 |
 | xenia | 5173 | 1265 | 680 | 702 | 2563 | 7118 |
@@ -147,7 +147,7 @@ xychart-beta
 | armsx2 | 514 | 1731 | 0 | 298 | 1019 | 2245 |
 | bigpemu | 1513 | 101 | 70 | 157 | 567 | 1684 |
 | flycast | 355 | 113 | 74 | 57 | 167 | 542 |
-| rmg | 352 | 178 | 0 | 54 | 164 | 530 |
+| rmg | 353 | 178 | 0 | 54 | 164 | 531 |
 | mame | 200 | 55 | 90 | 35 | 109 | 345 |
 | eden | 243 | 12 | 26 | 25 | 80 | 281 |
 | pegasus | 88 | 7 | 45 | 19 | 51 | 140 |

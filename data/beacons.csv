@@ -11210,7 +11210,7 @@ date,name,total
 2026-12-25,azahar-linux,5762
 2026-12-25,azahar-linux-arm,1685
 2026-12-25,azahar-mac,0
-2026-12-25,azahar-windows,779
+2026-12-25,azahar-windows,780
 2026-12-25,bigpemu-linux,1513
 2026-12-25,bigpemu-linux-arm,101
 2026-12-25,bigpemu-mac,0
@@ -11247,7 +11247,7 @@ date,name,total
 2026-12-25,esde-linux,5415
 2026-12-25,esde-linux-arm,1363
 2026-12-25,esde-mac,0
-2026-12-25,esde-windows,1338
+2026-12-25,esde-windows,1339
 2026-12-25,flycast-linux,355
 2026-12-25,flycast-linux-arm,113
 2026-12-25,flycast-mac,0
@@ -11288,7 +11288,7 @@ date,name,total
 2026-12-25,ra-linux-arm,1227
 2026-12-25,ra-mac,0
 2026-12-25,ra-windows,381
-2026-12-25,rmg-linux,352
+2026-12-25,rmg-linux,353
 2026-12-25,rmg-linux-arm,178
 2026-12-25,rmg-mac,0
 2026-12-25,rmg-windows,0
@@ -11308,7 +11308,7 @@ date,name,total
 2026-12-25,shadps4-linux-arm,327
 2026-12-25,shadps4-mac,0
 2026-12-25,shadps4-windows,585
-2026-12-25,srm-linux,5471
+2026-12-25,srm-linux,5472
 2026-12-25,srm-linux-arm,1301
 2026-12-25,srm-mac,0
 2026-12-25,srm-windows,973
