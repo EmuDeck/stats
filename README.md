@@ -1,6 +1,6 @@
 # Estadísticas de EmuDeck
 
-Actualizado: 2026-12-25 09:35 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
+Actualizado: 2026-12-25 10:08 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
 
 ## Arranques de la app (comprobaciones de actualización)
 
@@ -104,7 +104,7 @@ Instalaciones de EmuDeck con el backend en una rama early, y cuántas de ellas i
 | | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|
 | Instalaciones early | 132 | 441 | 1840 |
-| Con CloudSync | 206 | 1032 | 3455 |
+| Con CloudSync | 206 | 1032 | 3457 |
 | % con CloudSync | | | 188% |
 
 Línea de arriba: instalaciones early. Línea de abajo: de ellas, con CloudSync.
@@ -122,21 +122,21 @@ xychart-beta
 
 | Emulador | Linux (total) | Linux ARM (total) | Windows (total) | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|---|---|---|
-| azahar | 5763 | 1687 | 780 | 848 | 3072 | 8230 |
-| esde | 5416 | 1365 | 1339 | 755 | 2807 | 8120 |
-| duckstation | 6161 | 1577 | 285 | 815 | 2978 | 8023 |
-| ryujinx | 5656 | 1642 | 725 | 771 | 2931 | 8023 |
+| azahar | 5764 | 1687 | 780 | 848 | 3072 | 8231 |
+| esde | 5417 | 1365 | 1339 | 755 | 2807 | 8121 |
+| duckstation | 6162 | 1577 | 285 | 815 | 2978 | 8024 |
+| ryujinx | 5656 | 1642 | 726 | 771 | 2931 | 8024 |
 | rpcs3 | 5932 | 1570 | 287 | 780 | 2880 | 7789 |
 | srm | 5477 | 1303 | 973 | 762 | 2858 | 7753 |
 | pcsx2 | 6486 | 64 | 814 | 672 | 2506 | 7364 |
 | cemu | 5558 | 1465 | 276 | 719 | 2665 | 7299 |
 | xenia | 5174 | 1265 | 680 | 702 | 2563 | 7119 |
-| vita3k | 5050 | 1367 | 200 | 655 | 2438 | 6617 |
+| vita3k | 5052 | 1367 | 200 | 655 | 2438 | 6619 |
 | shadps4 | 4815 | 327 | 585 | 510 | 1851 | 5727 |
 | ppsspp | 1965 | 1173 | 670 | 392 | 1436 | 3808 |
 | dolphin | 2169 | 1267 | 326 | 386 | 1431 | 3762 |
 | ra | 2137 | 1228 | 381 | 372 | 1412 | 3746 |
-| cloudsync | 2253 | 105 | 1216 | 212 | 1056 | 3574 |
+| cloudsync | 2255 | 105 | 1216 | 212 | 1056 | 3576 |
 | xemu | 1790 | 1008 | 228 | 302 | 1119 | 3026 |
 | melonds | 1722 | 1052 | 218 | 324 | 1123 | 2992 |
 | primehack | 1674 | 1057 | 244 | 310 | 1146 | 2975 |
