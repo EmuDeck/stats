@@ -1,6 +1,6 @@
 # Estadísticas de EmuDeck
 
-Actualizado: 2026-12-25 13:08 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
+Actualizado: 2026-12-25 13:34 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
 
 ## Arranques de la app (comprobaciones de actualización)
 
@@ -129,7 +129,7 @@ xychart-beta
 | rpcs3 | 5938 | 1573 | 287 | 780 | 2880 | 7798 |
 | srm | 5484 | 1305 | 976 | 762 | 2858 | 7765 |
 | pcsx2 | 6493 | 64 | 815 | 672 | 2506 | 7372 |
-| cemu | 5565 | 1467 | 277 | 719 | 2665 | 7309 |
+| cemu | 5566 | 1467 | 277 | 719 | 2665 | 7310 |
 | xenia | 5180 | 1267 | 681 | 702 | 2563 | 7128 |
 | vita3k | 5057 | 1369 | 200 | 655 | 2438 | 6626 |
 | shadps4 | 4820 | 327 | 585 | 510 | 1851 | 5732 |
@@ -145,7 +145,7 @@ xychart-beta
 | supermodel | 1498 | 934 | 75 | 259 | 921 | 2507 |
 | model2 | 1480 | 977 | 20 | 256 | 926 | 2477 |
 | armsx2 | 515 | 1736 | 0 | 298 | 1019 | 2251 |
-| bigpemu | 1515 | 101 | 70 | 157 | 567 | 1686 |
+| bigpemu | 1516 | 101 | 70 | 157 | 567 | 1687 |
 | flycast | 355 | 113 | 74 | 57 | 167 | 542 |
 | rmg | 353 | 178 | 0 | 54 | 164 | 531 |
 | mame | 200 | 55 | 90 | 35 | 109 | 345 |
