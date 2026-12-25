@@ -1,6 +1,6 @@
 # Estadísticas de EmuDeck
 
-Actualizado: 2026-12-25 21:07 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
+Actualizado: 2026-12-25 21:35 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
 
 ## Arranques de la app (comprobaciones de actualización)
 
@@ -53,8 +53,8 @@ Cada `setup` descarga `system-<sistema>.txt` y cada instalación de un emulador 
 
 | Sistema | Ayer | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|---|
-| linux | 33 | 194 | 763 | 2362 |
-| linux-arm | 29 | 193 | 724 | 1473 |
+| linux | 33 | 194 | 763 | 2364 |
+| linux-arm | 29 | 193 | 724 | 1474 |
 | windows | 13 | 78 | 238 | 730 |
 
 ```mermaid
@@ -104,7 +104,7 @@ Instalaciones de EmuDeck con el backend en una rama early, y cuántas de ellas i
 | | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|
 | Instalaciones early | 132 | 441 | 1845 |
-| Con CloudSync | 206 | 1032 | 3475 |
+| Con CloudSync | 206 | 1032 | 3477 |
 | % con CloudSync | | | 188% |
 
 Línea de arriba: instalaciones early. Línea de abajo: de ellas, con CloudSync.
@@ -122,33 +122,33 @@ xychart-beta
 
 | Emulador | Linux (total) | Linux ARM (total) | Windows (total) | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|---|---|---|
-| azahar | 5808 | 1711 | 781 | 848 | 3072 | 8300 |
-| esde | 5463 | 1380 | 1346 | 755 | 2807 | 8189 |
-| ryujinx | 5701 | 1662 | 728 | 771 | 2931 | 8091 |
-| duckstation | 6205 | 1596 | 286 | 815 | 2978 | 8087 |
-| rpcs3 | 5977 | 1593 | 288 | 780 | 2880 | 7858 |
-| srm | 5530 | 1320 | 980 | 762 | 2858 | 7830 |
-| pcsx2 | 6533 | 65 | 817 | 672 | 2506 | 7415 |
-| cemu | 5603 | 1484 | 278 | 719 | 2665 | 7365 |
-| xenia | 5209 | 1281 | 681 | 702 | 2563 | 7171 |
-| vita3k | 5092 | 1384 | 201 | 655 | 2438 | 6677 |
-| shadps4 | 4853 | 329 | 586 | 510 | 1851 | 5768 |
-| ppsspp | 1978 | 1186 | 671 | 392 | 1436 | 3835 |
-| dolphin | 2186 | 1280 | 329 | 386 | 1431 | 3795 |
-| ra | 2147 | 1242 | 385 | 372 | 1412 | 3774 |
-| cloudsync | 2270 | 105 | 1219 | 212 | 1056 | 3594 |
-| xemu | 1802 | 1022 | 228 | 302 | 1119 | 3052 |
-| melonds | 1732 | 1064 | 218 | 324 | 1123 | 3014 |
-| primehack | 1682 | 1071 | 244 | 310 | 1146 | 2997 |
-| mgba | 2430 | 293 | 153 | 315 | 997 | 2876 |
-| scummvm | 1459 | 917 | 156 | 264 | 943 | 2532 |
-| supermodel | 1501 | 943 | 76 | 259 | 921 | 2520 |
-| model2 | 1488 | 986 | 20 | 256 | 926 | 2494 |
-| armsx2 | 521 | 1756 | 0 | 298 | 1019 | 2277 |
-| bigpemu | 1525 | 102 | 70 | 157 | 567 | 1697 |
-| flycast | 358 | 114 | 74 | 57 | 167 | 546 |
-| rmg | 356 | 179 | 0 | 54 | 164 | 535 |
-| mame | 203 | 55 | 90 | 35 | 109 | 348 |
+| azahar | 5812 | 1712 | 781 | 848 | 3072 | 8305 |
+| esde | 5469 | 1380 | 1346 | 755 | 2807 | 8195 |
+| ryujinx | 5706 | 1663 | 728 | 771 | 2931 | 8097 |
+| duckstation | 6210 | 1598 | 286 | 815 | 2978 | 8094 |
+| rpcs3 | 5982 | 1594 | 288 | 780 | 2880 | 7864 |
+| srm | 5533 | 1321 | 980 | 762 | 2858 | 7834 |
+| pcsx2 | 6538 | 65 | 817 | 672 | 2506 | 7420 |
+| cemu | 5608 | 1486 | 278 | 719 | 2665 | 7372 |
+| xenia | 5213 | 1282 | 681 | 702 | 2563 | 7176 |
+| vita3k | 5094 | 1385 | 201 | 655 | 2438 | 6680 |
+| shadps4 | 4857 | 329 | 586 | 510 | 1851 | 5772 |
+| ppsspp | 1980 | 1187 | 671 | 392 | 1436 | 3838 |
+| dolphin | 2188 | 1282 | 329 | 386 | 1431 | 3799 |
+| ra | 2152 | 1244 | 385 | 372 | 1412 | 3781 |
+| cloudsync | 2272 | 105 | 1219 | 212 | 1056 | 3596 |
+| xemu | 1804 | 1023 | 228 | 302 | 1119 | 3055 |
+| melonds | 1734 | 1066 | 218 | 324 | 1123 | 3018 |
+| primehack | 1683 | 1072 | 244 | 310 | 1146 | 2999 |
+| mgba | 2432 | 293 | 153 | 315 | 997 | 2878 |
+| scummvm | 1460 | 918 | 156 | 264 | 943 | 2534 |
+| supermodel | 1502 | 944 | 76 | 259 | 921 | 2522 |
+| model2 | 1490 | 987 | 20 | 256 | 926 | 2497 |
+| armsx2 | 521 | 1757 | 0 | 298 | 1019 | 2278 |
+| bigpemu | 1527 | 102 | 70 | 157 | 567 | 1699 |
+| flycast | 359 | 114 | 74 | 57 | 167 | 547 |
+| rmg | 357 | 179 | 0 | 54 | 164 | 536 |
+| mame | 204 | 55 | 90 | 35 | 109 | 349 |
 | eden | 243 | 12 | 31 | 25 | 80 | 286 |
 | pegasus | 90 | 9 | 45 | 19 | 51 | 144 |
 | yuzu | 31 | 1 | 13 | 3 | 19 | 45 |
