@@ -1,6 +1,6 @@
 # Estadísticas de EmuDeck
 
-Actualizado: 2026-12-25 00:44 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
+Actualizado: 2026-12-25 01:09 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
 
 ## Arranques de la app (comprobaciones de actualización)
 
@@ -54,7 +54,7 @@ Cada `setup` descarga `system-<sistema>.txt` y cada instalación de un emulador 
 | Sistema | Ayer | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|---|
 | linux | 33 | 194 | 763 | 2329 |
-| linux-arm | 29 | 193 | 724 | 1440 |
+| linux-arm | 29 | 193 | 724 | 1441 |
 | windows | 13 | 78 | 238 | 726 |
 
 ```mermaid
@@ -122,11 +122,11 @@ xychart-beta
 
 | Emulador | Linux (total) | Linux ARM (total) | Windows (total) | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|---|---|---|
-| azahar | 5731 | 1668 | 778 | 848 | 3072 | 8177 |
-| esde | 5388 | 1351 | 1330 | 755 | 2807 | 8069 |
+| azahar | 5731 | 1669 | 778 | 848 | 3072 | 8178 |
+| esde | 5388 | 1352 | 1330 | 755 | 2807 | 8070 |
 | duckstation | 6134 | 1561 | 284 | 815 | 2978 | 7979 |
 | ryujinx | 5623 | 1625 | 723 | 771 | 2931 | 7971 |
-| rpcs3 | 5900 | 1552 | 285 | 780 | 2880 | 7737 |
+| rpcs3 | 5900 | 1553 | 285 | 780 | 2880 | 7738 |
 | srm | 5446 | 1289 | 972 | 762 | 2858 | 7707 |
 | pcsx2 | 6450 | 64 | 813 | 672 | 2506 | 7327 |
 | cemu | 5531 | 1450 | 275 | 719 | 2665 | 7256 |
@@ -139,14 +139,14 @@ xychart-beta
 | cloudsync | 2225 | 105 | 1211 | 212 | 1056 | 3541 |
 | xemu | 1778 | 999 | 227 | 302 | 1119 | 3004 |
 | melonds | 1712 | 1041 | 217 | 324 | 1123 | 2970 |
-| primehack | 1663 | 1044 | 243 | 310 | 1146 | 2950 |
+| primehack | 1663 | 1045 | 243 | 310 | 1146 | 2951 |
 | mgba | 2399 | 288 | 153 | 315 | 997 | 2840 |
 | scummvm | 1441 | 898 | 155 | 264 | 943 | 2494 |
 | supermodel | 1489 | 924 | 75 | 259 | 921 | 2488 |
 | model2 | 1471 | 966 | 20 | 256 | 926 | 2457 |
-| armsx2 | 513 | 1714 | 0 | 298 | 1019 | 2227 |
+| armsx2 | 513 | 1715 | 0 | 298 | 1019 | 2228 |
 | bigpemu | 1509 | 100 | 70 | 157 | 567 | 1679 |
-| flycast | 354 | 112 | 73 | 57 | 167 | 539 |
+| flycast | 354 | 112 | 74 | 57 | 167 | 540 |
 | rmg | 351 | 177 | 0 | 54 | 164 | 528 |
 | mame | 199 | 54 | 90 | 35 | 109 | 343 |
 | eden | 243 | 12 | 26 | 25 | 80 | 281 |
