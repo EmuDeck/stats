@@ -11226,7 +11226,7 @@ date,name,total
 2026-12-25,cloudsync-linux,2253
 2026-12-25,cloudsync-linux-arm,105
 2026-12-25,cloudsync-windows,1216
-2026-12-25,dolphin-linux,2168
+2026-12-25,dolphin-linux,2169
 2026-12-25,dolphin-linux-arm,1267
 2026-12-25,dolphin-mac,0
 2026-12-25,dolphin-windows,326
@@ -11256,7 +11256,7 @@ date,name,total
 2026-12-25,mame-linux-arm,55
 2026-12-25,mame-mac,0
 2026-12-25,mame-windows,90
-2026-12-25,melonds-linux,1721
+2026-12-25,melonds-linux,1722
 2026-12-25,melonds-linux-arm,1052
 2026-12-25,melonds-mac,0
 2026-12-25,melonds-windows,218
@@ -11268,7 +11268,7 @@ date,name,total
 2026-12-25,model2-linux-arm,976
 2026-12-25,model2-mac,0
 2026-12-25,model2-windows,20
-2026-12-25,pcsx2-linux,6484
+2026-12-25,pcsx2-linux,6486
 2026-12-25,pcsx2-linux-arm,64
 2026-12-25,pcsx2-mac,0
 2026-12-25,pcsx2-windows,814
@@ -11296,7 +11296,7 @@ date,name,total
 2026-12-25,rpcs3-linux-arm,1570
 2026-12-25,rpcs3-mac,0
 2026-12-25,rpcs3-windows,287
-2026-12-25,ryujinx-linux,5654
+2026-12-25,ryujinx-linux,5656
 2026-12-25,ryujinx-linux-arm,1642
 2026-12-25,ryujinx-mac,0
 2026-12-25,ryujinx-windows,725
@@ -11308,7 +11308,7 @@ date,name,total
 2026-12-25,shadps4-linux-arm,327
 2026-12-25,shadps4-mac,0
 2026-12-25,shadps4-windows,585
-2026-12-25,srm-linux,5474
+2026-12-25,srm-linux,5477
 2026-12-25,srm-linux-arm,1303
 2026-12-25,srm-mac,0
 2026-12-25,srm-windows,973
@@ -11318,7 +11318,7 @@ date,name,total
 2026-12-25,supermodel-windows,75
 2026-12-25,system-bazzite,0
 2026-12-25,system-chimeraos,0
-2026-12-25,system-linux,2345
+2026-12-25,system-linux,2346
 2026-12-25,system-linux-arm,1454
 2026-12-25,system-mac,0
 2026-12-25,system-steamos,0
