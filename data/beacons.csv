@@ -11223,7 +11223,7 @@ date,name,total
 2026-12-25,citron-linux-arm,2
 2026-12-25,citron-mac,0
 2026-12-25,citron-windows,3
-2026-12-25,cloudsync-linux,2228
+2026-12-25,cloudsync-linux,2230
 2026-12-25,cloudsync-linux-arm,105
 2026-12-25,cloudsync-windows,1211
 2026-12-25,dolphin-linux,2159
@@ -11234,7 +11234,7 @@ date,name,total
 2026-12-25,duckstation-linux-arm,1562
 2026-12-25,duckstation-mac,0
 2026-12-25,duckstation-windows,284
-2026-12-25,early-cloudsync-linux,2173
+2026-12-25,early-cloudsync-linux,2175
 2026-12-25,early-cloudsync-linux-arm,91
 2026-12-25,early-cloudsync-windows,1161
 2026-12-25,early-linux,1012
@@ -11331,7 +11331,7 @@ date,name,total
 2026-12-25,xemu-linux-arm,1000
 2026-12-25,xemu-mac,0
 2026-12-25,xemu-windows,227
-2026-12-25,xenia-linux,5150
+2026-12-25,xenia-linux,5151
 2026-12-25,xenia-linux-arm,1255
 2026-12-25,xenia-mac,0
 2026-12-25,xenia-windows,679
