@@ -11347,7 +11347,7 @@ date,name,total
 2026-12-26,armsx2-linux-arm,1775
 2026-12-26,armsx2-mac,0
 2026-12-26,armsx2-windows,0
-2026-12-26,azahar-linux,5882
+2026-12-26,azahar-linux,5883
 2026-12-26,azahar-linux-arm,1731
 2026-12-26,azahar-mac,0
 2026-12-26,azahar-windows,784
@@ -11363,7 +11363,7 @@ date,name,total
 2026-12-26,citron-linux-arm,2
 2026-12-26,citron-mac,0
 2026-12-26,citron-windows,3
-2026-12-26,cloudsync-linux,2285
+2026-12-26,cloudsync-linux,2286
 2026-12-26,cloudsync-linux-arm,110
 2026-12-26,cloudsync-windows,1221
 2026-12-26,dolphin-linux,2216
@@ -11374,7 +11374,7 @@ date,name,total
 2026-12-26,duckstation-linux-arm,1616
 2026-12-26,duckstation-mac,0
 2026-12-26,duckstation-windows,288
-2026-12-26,early-cloudsync-linux,2230
+2026-12-26,early-cloudsync-linux,2231
 2026-12-26,early-cloudsync-linux-arm,96
 2026-12-26,early-cloudsync-windows,1171
 2026-12-26,early-linux,1026
@@ -11408,7 +11408,7 @@ date,name,total
 2026-12-26,model2-linux-arm,1000
 2026-12-26,model2-mac,0
 2026-12-26,model2-windows,20
-2026-12-26,pcsx2-linux,6614
+2026-12-26,pcsx2-linux,6615
 2026-12-26,pcsx2-linux-arm,65
 2026-12-26,pcsx2-mac,0
 2026-12-26,pcsx2-windows,821
@@ -11420,7 +11420,7 @@ date,name,total
 2026-12-26,ppsspp-linux-arm,1201
 2026-12-26,ppsspp-mac,0
 2026-12-26,ppsspp-windows,675
-2026-12-26,primehack-linux,1706
+2026-12-26,primehack-linux,1707
 2026-12-26,primehack-linux-arm,1085
 2026-12-26,primehack-mac,0
 2026-12-26,primehack-windows,245
@@ -11432,7 +11432,7 @@ date,name,total
 2026-12-26,rmg-linux-arm,183
 2026-12-26,rmg-mac,0
 2026-12-26,rmg-windows,0
-2026-12-26,rpcs3-linux,6053
+2026-12-26,rpcs3-linux,6054
 2026-12-26,rpcs3-linux-arm,1610
 2026-12-26,rpcs3-mac,0
 2026-12-26,rpcs3-windows,289
@@ -11444,11 +11444,11 @@ date,name,total
 2026-12-26,scummvm-linux-arm,931
 2026-12-26,scummvm-mac,0
 2026-12-26,scummvm-windows,156
-2026-12-26,shadps4-linux,4921
+2026-12-26,shadps4-linux,4922
 2026-12-26,shadps4-linux-arm,331
 2026-12-26,shadps4-mac,0
 2026-12-26,shadps4-windows,590
-2026-12-26,srm-linux,5598
+2026-12-26,srm-linux,5599
 2026-12-26,srm-linux-arm,1334
 2026-12-26,srm-mac,0
 2026-12-26,srm-windows,987
@@ -11458,7 +11458,7 @@ date,name,total
 2026-12-26,supermodel-windows,76
 2026-12-26,system-bazzite,0
 2026-12-26,system-chimeraos,0
-2026-12-26,system-linux,2391
+2026-12-26,system-linux,2392
 2026-12-26,system-linux-arm,1491
 2026-12-26,system-mac,0
 2026-12-26,system-steamos,0
