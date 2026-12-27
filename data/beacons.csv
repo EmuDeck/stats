@@ -11479,7 +11479,7 @@ date,name,total
 2026-12-26,yuzu-linux-arm,1
 2026-12-26,yuzu-mac,0
 2026-12-26,yuzu-windows,13
-2026-12-27,ares-linux,34
+2026-12-27,ares-linux,35
 2026-12-27,ares-linux-arm,8
 2026-12-27,ares-mac,0
 2026-12-27,ares-windows,0
@@ -11487,7 +11487,7 @@ date,name,total
 2026-12-27,armsx2-linux-arm,1797
 2026-12-27,armsx2-mac,0
 2026-12-27,armsx2-windows,0
-2026-12-27,azahar-linux,5977
+2026-12-27,azahar-linux,5978
 2026-12-27,azahar-linux-arm,1753
 2026-12-27,azahar-mac,0
 2026-12-27,azahar-windows,793
@@ -11509,7 +11509,7 @@ date,name,total
 2026-12-27,dolphin-linux,2252
 2026-12-27,dolphin-linux-arm,1314
 2026-12-27,dolphin-mac,0
-2026-12-27,dolphin-windows,337
+2026-12-27,dolphin-windows,338
 2026-12-27,duckstation-linux,6384
 2026-12-27,duckstation-linux-arm,1638
 2026-12-27,duckstation-mac,0
@@ -11524,7 +11524,7 @@ date,name,total
 2026-12-27,eden-linux-arm,12
 2026-12-27,eden-mac,0
 2026-12-27,eden-windows,31
-2026-12-27,esde-linux,5615
+2026-12-27,esde-linux,5616
 2026-12-27,esde-linux-arm,1419
 2026-12-27,esde-mac,0
 2026-12-27,esde-windows,1363
@@ -11548,10 +11548,10 @@ date,name,total
 2026-12-27,model2-linux-arm,1016
 2026-12-27,model2-mac,0
 2026-12-27,model2-windows,20
-2026-12-27,pcsx2-linux,6720
+2026-12-27,pcsx2-linux,6721
 2026-12-27,pcsx2-linux-arm,65
 2026-12-27,pcsx2-mac,0
-2026-12-27,pcsx2-windows,832
+2026-12-27,pcsx2-windows,833
 2026-12-27,pegasus-linux,91
 2026-12-27,pegasus-linux-arm,10
 2026-12-27,pegasus-mac,0
@@ -11560,7 +11560,7 @@ date,name,total
 2026-12-27,ppsspp-linux-arm,1219
 2026-12-27,ppsspp-mac,0
 2026-12-27,ppsspp-windows,685
-2026-12-27,primehack-linux,1741
+2026-12-27,primehack-linux,1742
 2026-12-27,primehack-linux-arm,1097
 2026-12-27,primehack-mac,0
 2026-12-27,primehack-windows,249
@@ -11568,11 +11568,11 @@ date,name,total
 2026-12-27,ra-linux-arm,1278
 2026-12-27,ra-mac,0
 2026-12-27,ra-windows,391
-2026-12-27,rmg-linux,369
+2026-12-27,rmg-linux,370
 2026-12-27,rmg-linux-arm,183
 2026-12-27,rmg-mac,0
 2026-12-27,rmg-windows,0
-2026-12-27,rpcs3-linux,6150
+2026-12-27,rpcs3-linux,6151
 2026-12-27,rpcs3-linux-arm,1630
 2026-12-27,rpcs3-mac,0
 2026-12-27,rpcs3-windows,296
@@ -11598,7 +11598,7 @@ date,name,total
 2026-12-27,supermodel-windows,77
 2026-12-27,system-bazzite,0
 2026-12-27,system-chimeraos,0
-2026-12-27,system-linux,2429
+2026-12-27,system-linux,2430
 2026-12-27,system-linux-arm,1511
 2026-12-27,system-mac,0
 2026-12-27,system-steamos,0
