@@ -11528,7 +11528,7 @@ date,name,total
 2026-12-27,esde-linux-arm,1415
 2026-12-27,esde-mac,0
 2026-12-27,esde-windows,1358
-2026-12-27,flycast-linux,365
+2026-12-27,flycast-linux,366
 2026-12-27,flycast-linux-arm,117
 2026-12-27,flycast-mac,0
 2026-12-27,flycast-windows,76
@@ -11536,11 +11536,11 @@ date,name,total
 2026-12-27,mame-linux-arm,55
 2026-12-27,mame-mac,0
 2026-12-27,mame-windows,91
-2026-12-27,melonds-linux,1780
+2026-12-27,melonds-linux,1781
 2026-12-27,melonds-linux-arm,1094
 2026-12-27,melonds-mac,0
 2026-12-27,melonds-windows,223
-2026-12-27,mgba-linux,2488
+2026-12-27,mgba-linux,2489
 2026-12-27,mgba-linux-arm,297
 2026-12-27,mgba-mac,0
 2026-12-27,mgba-windows,155
@@ -11592,7 +11592,7 @@ date,name,total
 2026-12-27,srm-linux-arm,1343
 2026-12-27,srm-mac,0
 2026-12-27,srm-windows,997
-2026-12-27,supermodel-linux,1540
+2026-12-27,supermodel-linux,1541
 2026-12-27,supermodel-linux-arm,966
 2026-12-27,supermodel-mac,0
 2026-12-27,supermodel-windows,76
@@ -11603,7 +11603,7 @@ date,name,total
 2026-12-27,system-mac,0
 2026-12-27,system-steamos,0
 2026-12-27,system-windows,741
-2026-12-27,vita3k-linux,5219
+2026-12-27,vita3k-linux,5220
 2026-12-27,vita3k-linux-arm,1411
 2026-12-27,vita3k-mac,0
 2026-12-27,vita3k-windows,206
