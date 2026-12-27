@@ -1,6 +1,6 @@
 # Estadísticas de EmuDeck
 
-Actualizado: 2026-12-27 07:08 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
+Actualizado: 2026-12-27 07:34 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
 
 ## Arranques de la app (comprobaciones de actualización)
 
@@ -149,7 +149,7 @@ xychart-beta
 | flycast | 363 | 117 | 76 | 59 | 177 | 556 |
 | rmg | 363 | 183 | 0 | 57 | 168 | 546 |
 | mame | 208 | 55 | 91 | 36 | 114 | 354 |
-| eden | 243 | 12 | 31 | 23 | 82 | 286 |
+| eden | 244 | 12 | 31 | 23 | 82 | 287 |
 | pegasus | 91 | 10 | 47 | 23 | 57 | 148 |
 | yuzu | 32 | 1 | 13 | 1 | 19 | 46 |
 | ares | 33 | 8 | 0 | 3 | 15 | 41 |
