@@ -11490,7 +11490,7 @@ date,name,total
 2026-12-27,azahar-linux,5938
 2026-12-27,azahar-linux-arm,1743
 2026-12-27,azahar-mac,0
-2026-12-27,azahar-windows,787
+2026-12-27,azahar-windows,788
 2026-12-27,bigpemu-linux,1555
 2026-12-27,bigpemu-linux-arm,104
 2026-12-27,bigpemu-mac,0
@@ -11509,7 +11509,7 @@ date,name,total
 2026-12-27,dolphin-linux,2237
 2026-12-27,dolphin-linux-arm,1307
 2026-12-27,dolphin-mac,0
-2026-12-27,dolphin-windows,333
+2026-12-27,dolphin-windows,334
 2026-12-27,duckstation-linux,6343
 2026-12-27,duckstation-linux-arm,1628
 2026-12-27,duckstation-mac,0
@@ -11551,7 +11551,7 @@ date,name,total
 2026-12-27,pcsx2-linux,6677
 2026-12-27,pcsx2-linux-arm,65
 2026-12-27,pcsx2-mac,0
-2026-12-27,pcsx2-windows,825
+2026-12-27,pcsx2-windows,826
 2026-12-27,pegasus-linux,91
 2026-12-27,pegasus-linux-arm,10
 2026-12-27,pegasus-mac,0
@@ -11559,7 +11559,7 @@ date,name,total
 2026-12-27,ppsspp-linux,2024
 2026-12-27,ppsspp-linux-arm,1212
 2026-12-27,ppsspp-mac,0
-2026-12-27,ppsspp-windows,679
+2026-12-27,ppsspp-windows,680
 2026-12-27,primehack-linux,1726
 2026-12-27,primehack-linux-arm,1092
 2026-12-27,primehack-mac,0
@@ -11575,7 +11575,7 @@ date,name,total
 2026-12-27,rpcs3-linux,6112
 2026-12-27,rpcs3-linux-arm,1621
 2026-12-27,rpcs3-mac,0
-2026-12-27,rpcs3-windows,293
+2026-12-27,rpcs3-windows,294
 2026-12-27,ryujinx-linux,5827
 2026-12-27,ryujinx-linux-arm,1690
 2026-12-27,ryujinx-mac,0
@@ -11591,7 +11591,7 @@ date,name,total
 2026-12-27,srm-linux,5649
 2026-12-27,srm-linux-arm,1342
 2026-12-27,srm-mac,0
-2026-12-27,srm-windows,990
+2026-12-27,srm-windows,991
 2026-12-27,supermodel-linux,1534
 2026-12-27,supermodel-linux-arm,965
 2026-12-27,supermodel-mac,0
@@ -11602,7 +11602,7 @@ date,name,total
 2026-12-27,system-linux-arm,1504
 2026-12-27,system-mac,0
 2026-12-27,system-steamos,0
-2026-12-27,system-windows,736
+2026-12-27,system-windows,737
 2026-12-27,vita3k-linux,5206
 2026-12-27,vita3k-linux-arm,1408
 2026-12-27,vita3k-mac,0
@@ -11614,7 +11614,7 @@ date,name,total
 2026-12-27,xenia-linux,5325
 2026-12-27,xenia-linux-arm,1306
 2026-12-27,xenia-mac,0
-2026-12-27,xenia-windows,687
+2026-12-27,xenia-windows,688
 2026-12-27,yuzu-linux,32
 2026-12-27,yuzu-linux-arm,1
 2026-12-27,yuzu-mac,0
