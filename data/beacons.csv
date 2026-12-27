@@ -11520,7 +11520,7 @@ date,name,total
 2026-12-27,early-linux,1031
 2026-12-27,early-linux-arm,294
 2026-12-27,early-windows,546
-2026-12-27,eden-linux,244
+2026-12-27,eden-linux,245
 2026-12-27,eden-linux-arm,12
 2026-12-27,eden-mac,0
 2026-12-27,eden-windows,31
@@ -11579,7 +11579,7 @@ date,name,total
 2026-12-27,ryujinx-linux,5837
 2026-12-27,ryujinx-linux-arm,1696
 2026-12-27,ryujinx-mac,0
-2026-12-27,ryujinx-windows,743
+2026-12-27,ryujinx-windows,744
 2026-12-27,scummvm-linux,1496
 2026-12-27,scummvm-linux-arm,944
 2026-12-27,scummvm-mac,0

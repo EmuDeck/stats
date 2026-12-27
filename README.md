@@ -1,6 +1,6 @@
 # Estadísticas de EmuDeck
 
-Actualizado: 2026-12-27 07:34 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
+Actualizado: 2026-12-27 08:10 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
 
 ## Arranques de la app (comprobaciones de actualización)
 
@@ -125,7 +125,7 @@ xychart-beta
 | azahar | 5946 | 1749 | 790 | 915 | 3139 | 8485 |
 | esde | 5587 | 1415 | 1358 | 843 | 2872 | 8360 |
 | duckstation | 6352 | 1634 | 291 | 871 | 3043 | 8277 |
-| ryujinx | 5837 | 1696 | 743 | 850 | 2994 | 8276 |
+| ryujinx | 5837 | 1696 | 744 | 850 | 2994 | 8277 |
 | rpcs3 | 6121 | 1626 | 294 | 852 | 2950 | 8041 |
 | srm | 5655 | 1343 | 993 | 815 | 2934 | 7991 |
 | pcsx2 | 6687 | 65 | 828 | 732 | 2572 | 7580 |
@@ -149,7 +149,7 @@ xychart-beta
 | flycast | 363 | 117 | 76 | 59 | 177 | 556 |
 | rmg | 363 | 183 | 0 | 57 | 168 | 546 |
 | mame | 208 | 55 | 91 | 36 | 114 | 354 |
-| eden | 244 | 12 | 31 | 23 | 82 | 287 |
+| eden | 245 | 12 | 31 | 23 | 82 | 288 |
 | pegasus | 91 | 10 | 47 | 23 | 57 | 148 |
 | yuzu | 32 | 1 | 13 | 1 | 19 | 46 |
 | ares | 33 | 8 | 0 | 3 | 15 | 41 |
