@@ -1,6 +1,6 @@
 # Estadísticas de EmuDeck
 
-Actualizado: 2026-12-27 11:34 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
+Actualizado: 2026-12-27 12:11 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
 
 ## Arranques de la app (comprobaciones de actualización)
 
@@ -53,8 +53,8 @@ Cada `setup` descarga `system-<sistema>.txt` y cada instalación de un emulador 
 
 | Sistema | Ayer | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|---|
-| linux | 44 | 232 | 797 | 2422 |
-| linux-arm | 22 | 207 | 725 | 1508 |
+| linux | 44 | 232 | 797 | 2424 |
+| linux-arm | 22 | 207 | 725 | 1509 |
 | windows | 4 | 81 | 231 | 742 |
 
 ```mermaid
@@ -103,8 +103,8 @@ Instalaciones de EmuDeck con el backend en una rama early, y cuántas de ellas i
 
 | | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|
-| Instalaciones early | 149 | 439 | 1876 |
-| Con CloudSync | 255 | 1039 | 3527 |
+| Instalaciones early | 149 | 439 | 1877 |
+| Con CloudSync | 255 | 1039 | 3528 |
 | % con CloudSync | | | 188% |
 
 Línea de arriba: instalaciones early. Línea de abajo: de ellas, con CloudSync.
@@ -122,32 +122,32 @@ xychart-beta
 
 | Emulador | Linux (total) | Linux ARM (total) | Windows (total) | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|---|---|---|
-| azahar | 5956 | 1749 | 793 | 915 | 3139 | 8498 |
-| esde | 5600 | 1415 | 1360 | 843 | 2872 | 8375 |
-| duckstation | 6363 | 1634 | 293 | 871 | 3043 | 8290 |
-| ryujinx | 5848 | 1696 | 745 | 850 | 2994 | 8289 |
-| rpcs3 | 6131 | 1626 | 296 | 852 | 2950 | 8053 |
-| srm | 5660 | 1343 | 998 | 815 | 2934 | 8001 |
-| pcsx2 | 6698 | 65 | 831 | 732 | 2572 | 7594 |
-| cemu | 5752 | 1520 | 285 | 794 | 2748 | 7557 |
-| xenia | 5345 | 1311 | 691 | 748 | 2611 | 7347 |
-| vita3k | 5225 | 1411 | 206 | 724 | 2502 | 6842 |
-| shadps4 | 4980 | 332 | 592 | 566 | 1917 | 5904 |
-| ppsspp | 2033 | 1216 | 685 | 434 | 1451 | 3934 |
-| dolphin | 2247 | 1311 | 337 | 425 | 1466 | 3895 |
-| ra | 2213 | 1275 | 390 | 421 | 1457 | 3878 |
-| cloudsync | 2306 | 112 | 1228 | 260 | 1063 | 3646 |
-| xemu | 1855 | 1049 | 233 | 342 | 1148 | 3137 |
-| melonds | 1783 | 1094 | 223 | 354 | 1150 | 3100 |
-| primehack | 1735 | 1094 | 248 | 350 | 1180 | 3077 |
-| mgba | 2491 | 297 | 155 | 322 | 1019 | 2943 |
-| scummvm | 1502 | 944 | 161 | 296 | 970 | 2607 |
-| supermodel | 1543 | 966 | 77 | 281 | 942 | 2586 |
-| model2 | 1532 | 1013 | 20 | 286 | 954 | 2565 |
-| armsx2 | 531 | 1793 | 0 | 311 | 1033 | 2324 |
-| bigpemu | 1559 | 104 | 72 | 157 | 592 | 1735 |
-| flycast | 367 | 117 | 76 | 59 | 177 | 560 |
-| rmg | 365 | 183 | 0 | 57 | 168 | 548 |
+| azahar | 5961 | 1750 | 793 | 915 | 3139 | 8504 |
+| esde | 5606 | 1416 | 1360 | 843 | 2872 | 8382 |
+| duckstation | 6366 | 1635 | 293 | 871 | 3043 | 8294 |
+| ryujinx | 5851 | 1697 | 745 | 850 | 2994 | 8293 |
+| rpcs3 | 6136 | 1627 | 296 | 852 | 2950 | 8059 |
+| srm | 5664 | 1343 | 998 | 815 | 2934 | 8005 |
+| pcsx2 | 6703 | 65 | 831 | 732 | 2572 | 7599 |
+| cemu | 5756 | 1521 | 285 | 794 | 2748 | 7562 |
+| xenia | 5346 | 1312 | 691 | 748 | 2611 | 7349 |
+| vita3k | 5228 | 1412 | 206 | 724 | 2502 | 6846 |
+| shadps4 | 4983 | 333 | 592 | 566 | 1917 | 5908 |
+| ppsspp | 2033 | 1217 | 685 | 434 | 1451 | 3935 |
+| dolphin | 2247 | 1312 | 337 | 425 | 1466 | 3896 |
+| ra | 2214 | 1276 | 390 | 421 | 1457 | 3880 |
+| cloudsync | 2307 | 112 | 1228 | 260 | 1063 | 3647 |
+| xemu | 1855 | 1050 | 233 | 342 | 1148 | 3138 |
+| melonds | 1783 | 1095 | 223 | 354 | 1150 | 3101 |
+| primehack | 1737 | 1095 | 248 | 350 | 1180 | 3080 |
+| mgba | 2492 | 297 | 155 | 322 | 1019 | 2944 |
+| scummvm | 1502 | 945 | 161 | 296 | 970 | 2608 |
+| supermodel | 1543 | 967 | 77 | 281 | 942 | 2587 |
+| model2 | 1532 | 1014 | 20 | 286 | 954 | 2566 |
+| armsx2 | 531 | 1794 | 0 | 311 | 1033 | 2325 |
+| bigpemu | 1560 | 104 | 72 | 157 | 592 | 1736 |
+| flycast | 369 | 117 | 76 | 59 | 177 | 562 |
+| rmg | 366 | 183 | 0 | 57 | 168 | 549 |
 | mame | 212 | 55 | 91 | 36 | 114 | 358 |
 | eden | 253 | 12 | 31 | 23 | 82 | 296 |
 | pegasus | 91 | 10 | 47 | 23 | 57 | 148 |
