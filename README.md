@@ -1,6 +1,6 @@
 # Estadísticas de EmuDeck
 
-Actualizado: 2026-12-28 01:09 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
+Actualizado: 2026-12-28 01:37 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
 
 ## Arranques de la app (comprobaciones de actualización)
 
@@ -104,7 +104,7 @@ Instalaciones de EmuDeck con el backend en una rama early, y cuántas de ellas i
 | | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|
 | Instalaciones early | 139 | 448 | 1888 |
-| Con CloudSync | 294 | 1090 | 3584 |
+| Con CloudSync | 294 | 1090 | 3588 |
 | % con CloudSync | | | 190% |
 
 Línea de arriba: instalaciones early. Línea de abajo: de ellas, con CloudSync.
@@ -123,20 +123,20 @@ xychart-beta
 | Emulador | Linux (total) | Linux ARM (total) | Windows (total) | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|---|---|---|
 | azahar | 6020 | 1768 | 795 | 901 | 3173 | 8583 |
-| esde | 5648 | 1434 | 1369 | 841 | 2913 | 8451 |
+| esde | 5649 | 1436 | 1369 | 841 | 2913 | 8454 |
 | duckstation | 6431 | 1652 | 294 | 873 | 3086 | 8377 |
 | ryujinx | 5907 | 1714 | 749 | 850 | 3033 | 8370 |
 | rpcs3 | 6192 | 1645 | 297 | 848 | 2984 | 8134 |
 | srm | 5720 | 1345 | 1005 | 791 | 2952 | 8070 |
-| pcsx2 | 6768 | 65 | 842 | 746 | 2615 | 7675 |
-| cemu | 5811 | 1537 | 285 | 796 | 2788 | 7633 |
+| pcsx2 | 6769 | 65 | 842 | 746 | 2615 | 7676 |
+| cemu | 5812 | 1537 | 285 | 796 | 2788 | 7634 |
 | xenia | 5401 | 1329 | 694 | 746 | 2657 | 7424 |
 | vita3k | 5285 | 1429 | 206 | 730 | 2533 | 6920 |
 | shadps4 | 5034 | 341 | 594 | 574 | 1943 | 5969 |
 | ppsspp | 2050 | 1227 | 688 | 425 | 1472 | 3965 |
-| dolphin | 2266 | 1322 | 339 | 415 | 1483 | 3927 |
-| ra | 2232 | 1286 | 392 | 415 | 1471 | 3910 |
-| cloudsync | 2343 | 116 | 1245 | 300 | 1115 | 3704 |
+| dolphin | 2267 | 1322 | 339 | 415 | 1483 | 3928 |
+| ra | 2232 | 1287 | 392 | 415 | 1471 | 3911 |
+| cloudsync | 2343 | 116 | 1249 | 300 | 1115 | 3708 |
 | xemu | 1870 | 1060 | 233 | 339 | 1167 | 3163 |
 | melonds | 1797 | 1105 | 224 | 345 | 1167 | 3126 |
 | primehack | 1749 | 1106 | 250 | 336 | 1196 | 3105 |
