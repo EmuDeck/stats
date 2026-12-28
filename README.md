@@ -1,6 +1,6 @@
 # Estadísticas de EmuDeck
 
-Actualizado: 2026-12-28 08:12 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
+Actualizado: 2026-12-28 08:37 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
 
 ## Arranques de la app (comprobaciones de actualización)
 
@@ -54,7 +54,7 @@ Cada `setup` descarga `system-<sistema>.txt` y cada instalación de un emulador 
 | Sistema | Ayer | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|---|
 | linux | 29 | 234 | 800 | 2452 |
-| linux-arm | 21 | 196 | 731 | 1526 |
+| linux-arm | 21 | 196 | 731 | 1527 |
 | windows | 12 | 68 | 238 | 747 |
 
 ```mermaid
@@ -127,7 +127,7 @@ xychart-beta
 | duckstation | 6461 | 1657 | 294 | 873 | 3086 | 8412 |
 | ryujinx | 5933 | 1719 | 749 | 850 | 3033 | 8401 |
 | rpcs3 | 6213 | 1650 | 297 | 848 | 2984 | 8160 |
-| srm | 5747 | 1350 | 1006 | 791 | 2952 | 8103 |
+| srm | 5747 | 1350 | 1007 | 791 | 2952 | 8104 |
 | pcsx2 | 6801 | 66 | 842 | 746 | 2615 | 7709 |
 | cemu | 5840 | 1542 | 285 | 796 | 2788 | 7667 |
 | xenia | 5418 | 1334 | 694 | 746 | 2657 | 7446 |
