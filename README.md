@@ -1,6 +1,6 @@
 # Estadísticas de EmuDeck
 
-Actualizado: 2026-12-28 04:38 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
+Actualizado: 2026-12-28 05:10 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
 
 ## Arranques de la app (comprobaciones de actualización)
 
@@ -53,7 +53,7 @@ Cada `setup` descarga `system-<sistema>.txt` y cada instalación de un emulador 
 
 | Sistema | Ayer | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|---|
-| linux | 29 | 234 | 800 | 2444 |
+| linux | 29 | 234 | 800 | 2446 |
 | linux-arm | 21 | 196 | 731 | 1526 |
 | windows | 12 | 68 | 238 | 747 |
 
@@ -123,19 +123,19 @@ xychart-beta
 | Emulador | Linux (total) | Linux ARM (total) | Windows (total) | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|---|---|---|
 | azahar | 6026 | 1773 | 795 | 901 | 3173 | 8594 |
-| esde | 5656 | 1441 | 1369 | 841 | 2913 | 8466 |
-| duckstation | 6441 | 1657 | 294 | 873 | 3086 | 8392 |
-| ryujinx | 5917 | 1719 | 749 | 850 | 3033 | 8385 |
+| esde | 5656 | 1441 | 1370 | 841 | 2913 | 8467 |
+| duckstation | 6444 | 1657 | 294 | 873 | 3086 | 8395 |
+| ryujinx | 5918 | 1719 | 749 | 850 | 3033 | 8386 |
 | rpcs3 | 6199 | 1650 | 297 | 848 | 2984 | 8146 |
-| srm | 5728 | 1348 | 1006 | 791 | 2952 | 8082 |
-| pcsx2 | 6780 | 66 | 842 | 746 | 2615 | 7688 |
-| cemu | 5822 | 1542 | 285 | 796 | 2788 | 7649 |
+| srm | 5731 | 1348 | 1006 | 791 | 2952 | 8085 |
+| pcsx2 | 6783 | 66 | 842 | 746 | 2615 | 7691 |
+| cemu | 5825 | 1542 | 285 | 796 | 2788 | 7652 |
 | xenia | 5407 | 1334 | 694 | 746 | 2657 | 7435 |
 | vita3k | 5290 | 1434 | 206 | 730 | 2533 | 6930 |
 | shadps4 | 5041 | 342 | 594 | 574 | 1943 | 5977 |
 | ppsspp | 2052 | 1232 | 688 | 425 | 1472 | 3972 |
 | dolphin | 2271 | 1328 | 339 | 415 | 1483 | 3938 |
-| ra | 2236 | 1292 | 392 | 415 | 1471 | 3920 |
+| ra | 2237 | 1292 | 392 | 415 | 1471 | 3921 |
 | cloudsync | 2345 | 116 | 1258 | 300 | 1115 | 3719 |
 | xemu | 1870 | 1065 | 233 | 339 | 1167 | 3168 |
 | melonds | 1798 | 1110 | 224 | 345 | 1167 | 3132 |
