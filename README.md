@@ -1,6 +1,6 @@
 # Estadísticas de EmuDeck
 
-Actualizado: 2026-12-28 20:07 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
+Actualizado: 2026-12-28 20:35 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
 
 ## Arranques de la app (comprobaciones de actualización)
 
@@ -104,7 +104,7 @@ Instalaciones de EmuDeck con el backend en una rama early, y cuántas de ellas i
 | | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|
 | Instalaciones early | 139 | 448 | 1896 |
-| Con CloudSync | 294 | 1090 | 3620 |
+| Con CloudSync | 294 | 1090 | 3622 |
 | % con CloudSync | | | 191% |
 
 Línea de arriba: instalaciones early. Línea de abajo: de ellas, con CloudSync.
@@ -123,20 +123,20 @@ xychart-beta
 | Emulador | Linux (total) | Linux ARM (total) | Windows (total) | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|---|---|---|
 | azahar | 6081 | 1777 | 798 | 901 | 3173 | 8656 |
-| esde | 5706 | 1446 | 1373 | 841 | 2913 | 8525 |
+| esde | 5707 | 1446 | 1373 | 841 | 2913 | 8526 |
 | duckstation | 6510 | 1662 | 295 | 873 | 3086 | 8467 |
 | ryujinx | 5975 | 1724 | 753 | 850 | 3033 | 8452 |
 | rpcs3 | 6258 | 1654 | 299 | 848 | 2984 | 8211 |
-| srm | 5794 | 1356 | 1015 | 791 | 2952 | 8165 |
+| srm | 5795 | 1356 | 1015 | 791 | 2952 | 8166 |
 | pcsx2 | 6853 | 67 | 845 | 746 | 2615 | 7765 |
-| cemu | 5884 | 1546 | 287 | 796 | 2788 | 7717 |
+| cemu | 5885 | 1546 | 287 | 796 | 2788 | 7718 |
 | xenia | 5454 | 1338 | 698 | 746 | 2657 | 7490 |
 | vita3k | 5340 | 1436 | 208 | 730 | 2533 | 6984 |
 | shadps4 | 5090 | 344 | 597 | 574 | 1943 | 6031 |
 | ppsspp | 2071 | 1233 | 691 | 425 | 1472 | 3995 |
 | dolphin | 2292 | 1329 | 342 | 415 | 1483 | 3963 |
 | ra | 2258 | 1293 | 394 | 415 | 1471 | 3945 |
-| cloudsync | 2359 | 117 | 1265 | 300 | 1115 | 3741 |
+| cloudsync | 2360 | 117 | 1266 | 300 | 1115 | 3743 |
 | xemu | 1886 | 1066 | 234 | 339 | 1167 | 3186 |
 | melonds | 1816 | 1110 | 226 | 345 | 1167 | 3152 |
 | primehack | 1767 | 1110 | 251 | 336 | 1196 | 3128 |
@@ -150,7 +150,7 @@ xychart-beta
 | rmg | 376 | 189 | 0 | 63 | 179 | 565 |
 | mame | 227 | 56 | 93 | 44 | 125 | 376 |
 | eden | 258 | 12 | 31 | 38 | 92 | 301 |
-| pegasus | 94 | 10 | 50 | 24 | 57 | 154 |
+| pegasus | 95 | 10 | 50 | 24 | 57 | 155 |
 | yuzu | 33 | 2 | 13 | 3 | 21 | 48 |
 | ares | 35 | 9 | 0 | 6 | 17 | 44 |
 | citron | 7 | 2 | 3 | 0 | 1 | 12 |
