@@ -11624,7 +11624,7 @@ date,name,total
 2026-12-28,ares-mac,0
 2026-12-28,ares-windows,0
 2026-12-28,armsx2-linux,541
-2026-12-28,armsx2-linux-arm,1825
+2026-12-28,armsx2-linux-arm,1826
 2026-12-28,armsx2-mac,0
 2026-12-28,armsx2-windows,0
 2026-12-28,azahar-linux,6086
@@ -11658,16 +11658,16 @@ date,name,total
 2026-12-28,early-cloudsync-linux-arm,102
 2026-12-28,early-cloudsync-windows,1216
 2026-12-28,early-linux,1042
-2026-12-28,early-linux-arm,300
+2026-12-28,early-linux-arm,301
 2026-12-28,early-windows,556
 2026-12-28,eden-linux,258
 2026-12-28,eden-linux-arm,12
 2026-12-28,eden-mac,0
 2026-12-28,eden-windows,31
-2026-12-28,esde-linux,5711
+2026-12-28,esde-linux,5712
 2026-12-28,esde-linux-arm,1448
 2026-12-28,esde-mac,0
-2026-12-28,esde-windows,1375
+2026-12-28,esde-windows,1376
 2026-12-28,flycast-linux,379
 2026-12-28,flycast-linux-arm,118
 2026-12-28,flycast-mac,0
@@ -11677,7 +11677,7 @@ date,name,total
 2026-12-28,mame-mac,0
 2026-12-28,mame-windows,94
 2026-12-28,melonds-linux,1819
-2026-12-28,melonds-linux-arm,1112
+2026-12-28,melonds-linux-arm,1113
 2026-12-28,melonds-mac,0
 2026-12-28,melonds-windows,227
 2026-12-28,mgba-linux,2560
@@ -11739,7 +11739,7 @@ date,name,total
 2026-12-28,system-bazzite,0
 2026-12-28,system-chimeraos,0
 2026-12-28,system-linux,2473
-2026-12-28,system-linux-arm,1531
+2026-12-28,system-linux-arm,1532
 2026-12-28,system-mac,0
 2026-12-28,system-steamos,0
 2026-12-28,system-windows,752
