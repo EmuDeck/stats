@@ -1,6 +1,6 @@
 # Estadísticas de EmuDeck
 
-Actualizado: 2026-12-29 12:37 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
+Actualizado: 2026-12-29 13:08 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
 
 ## Arranques de la app (comprobaciones de actualización)
 
@@ -128,7 +128,7 @@ xychart-beta
 | ryujinx | 6012 | 1738 | 761 | 852 | 3025 | 8511 |
 | rpcs3 | 6302 | 1668 | 302 | 850 | 2980 | 8272 |
 | srm | 5836 | 1366 | 1032 | 811 | 2964 | 8234 |
-| pcsx2 | 6904 | 67 | 853 | 777 | 2629 | 7824 |
+| pcsx2 | 6905 | 67 | 853 | 777 | 2629 | 7825 |
 | cemu | 5930 | 1561 | 289 | 820 | 2800 | 7780 |
 | xenia | 5493 | 1350 | 704 | 751 | 2656 | 7547 |
 | vita3k | 5378 | 1450 | 210 | 735 | 2531 | 7038 |
