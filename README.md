@@ -1,6 +1,6 @@
 # Estadísticas de EmuDeck
 
-Actualizado: 2026-12-29 22:07 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
+Actualizado: 2026-12-29 22:34 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
 
 ## Arranques de la app (comprobaciones de actualización)
 
@@ -104,7 +104,7 @@ Instalaciones de EmuDeck con el backend en una rama early, y cuántas de ellas i
 | | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|
 | Instalaciones early | 130 | 441 | 1918 |
-| Con CloudSync | 285 | 1072 | 3646 |
+| Con CloudSync | 285 | 1072 | 3648 |
 | % con CloudSync | | | 190% |
 
 Línea de arriba: instalaciones early. Línea de abajo: de ellas, con CloudSync.
@@ -122,21 +122,21 @@ xychart-beta
 
 | Emulador | Linux (total) | Linux ARM (total) | Windows (total) | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|---|---|---|
-| azahar | 6157 | 1806 | 813 | 891 | 3157 | 8776 |
-| esde | 5775 | 1468 | 1391 | 850 | 2900 | 8634 |
-| duckstation | 6588 | 1690 | 298 | 888 | 3095 | 8576 |
-| ryujinx | 6038 | 1755 | 768 | 852 | 3025 | 8561 |
-| rpcs3 | 6330 | 1681 | 304 | 850 | 2980 | 8315 |
+| azahar | 6158 | 1806 | 813 | 891 | 3157 | 8777 |
+| esde | 5776 | 1468 | 1391 | 850 | 2900 | 8635 |
+| duckstation | 6589 | 1690 | 298 | 888 | 3095 | 8577 |
+| ryujinx | 6039 | 1755 | 768 | 852 | 3025 | 8562 |
+| rpcs3 | 6331 | 1681 | 304 | 850 | 2980 | 8316 |
 | srm | 5863 | 1377 | 1036 | 811 | 2964 | 8276 |
-| pcsx2 | 6936 | 68 | 861 | 777 | 2629 | 7865 |
-| cemu | 5956 | 1573 | 289 | 820 | 2800 | 7818 |
+| pcsx2 | 6937 | 68 | 861 | 777 | 2629 | 7866 |
+| cemu | 5957 | 1573 | 289 | 820 | 2800 | 7819 |
 | xenia | 5520 | 1363 | 711 | 751 | 2656 | 7594 |
-| vita3k | 5402 | 1464 | 210 | 735 | 2531 | 7076 |
-| shadps4 | 5145 | 346 | 605 | 588 | 1941 | 6096 |
+| vita3k | 5403 | 1464 | 210 | 735 | 2531 | 7077 |
+| shadps4 | 5146 | 346 | 605 | 588 | 1941 | 6097 |
 | ppsspp | 2098 | 1252 | 705 | 414 | 1462 | 4055 |
 | dolphin | 2320 | 1351 | 346 | 413 | 1488 | 4017 |
-| ra | 2292 | 1314 | 406 | 410 | 1469 | 4012 |
-| cloudsync | 2379 | 117 | 1274 | 290 | 1094 | 3770 |
+| ra | 2292 | 1314 | 407 | 410 | 1469 | 4013 |
+| cloudsync | 2380 | 117 | 1275 | 290 | 1094 | 3772 |
 | xemu | 1918 | 1085 | 237 | 333 | 1167 | 3240 |
 | melonds | 1840 | 1131 | 228 | 338 | 1165 | 3199 |
 | primehack | 1791 | 1125 | 256 | 331 | 1193 | 3172 |
