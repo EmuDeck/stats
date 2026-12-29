@@ -1,6 +1,6 @@
 # Estadísticas de EmuDeck
 
-Actualizado: 2026-12-29 15:35 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
+Actualizado: 2026-12-29 16:09 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
 
 ## Arranques de la app (comprobaciones de actualización)
 
@@ -104,8 +104,8 @@ Instalaciones de EmuDeck con el backend en una rama early, y cuántas de ellas i
 | | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|
 | Instalaciones early | 130 | 441 | 1909 |
-| Con CloudSync | 285 | 1072 | 3636 |
-| % con CloudSync | | | 190% |
+| Con CloudSync | 285 | 1072 | 3637 |
+| % con CloudSync | | | 191% |
 
 Línea de arriba: instalaciones early. Línea de abajo: de ellas, con CloudSync.
 
@@ -125,7 +125,7 @@ xychart-beta
 | azahar | 6134 | 1793 | 805 | 891 | 3157 | 8732 |
 | esde | 5751 | 1460 | 1384 | 850 | 2900 | 8595 |
 | duckstation | 6564 | 1678 | 297 | 888 | 3095 | 8539 |
-| ryujinx | 6018 | 1740 | 762 | 852 | 3025 | 8520 |
+| ryujinx | 6018 | 1740 | 764 | 852 | 3025 | 8522 |
 | rpcs3 | 6308 | 1669 | 302 | 850 | 2980 | 8279 |
 | srm | 5844 | 1366 | 1033 | 811 | 2964 | 8243 |
 | pcsx2 | 6912 | 67 | 854 | 777 | 2629 | 7833 |
@@ -134,9 +134,9 @@ xychart-beta
 | vita3k | 5382 | 1451 | 210 | 735 | 2531 | 7043 |
 | shadps4 | 5127 | 344 | 601 | 588 | 1941 | 6072 |
 | ppsspp | 2088 | 1245 | 698 | 414 | 1462 | 4031 |
-| dolphin | 2309 | 1343 | 346 | 413 | 1488 | 3998 |
+| dolphin | 2309 | 1344 | 346 | 413 | 1488 | 3999 |
 | ra | 2280 | 1306 | 405 | 410 | 1469 | 3991 |
-| cloudsync | 2373 | 117 | 1270 | 290 | 1094 | 3760 |
+| cloudsync | 2374 | 117 | 1270 | 290 | 1094 | 3761 |
 | xemu | 1907 | 1078 | 237 | 333 | 1167 | 3222 |
 | melonds | 1834 | 1123 | 228 | 338 | 1165 | 3185 |
 | primehack | 1784 | 1122 | 255 | 331 | 1193 | 3161 |
@@ -149,7 +149,7 @@ xychart-beta
 | flycast | 381 | 122 | 78 | 69 | 186 | 581 |
 | rmg | 380 | 191 | 0 | 67 | 182 | 571 |
 | mame | 231 | 58 | 94 | 50 | 133 | 383 |
-| eden | 258 | 12 | 31 | 36 | 86 | 301 |
+| eden | 259 | 12 | 31 | 36 | 86 | 302 |
 | pegasus | 95 | 10 | 52 | 27 | 60 | 157 |
 | yuzu | 33 | 2 | 13 | 4 | 22 | 48 |
 | ares | 35 | 9 | 0 | 6 | 17 | 44 |
