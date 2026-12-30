@@ -11907,7 +11907,7 @@ date,name,total
 2026-12-30,armsx2-linux-arm,1854
 2026-12-30,armsx2-mac,0
 2026-12-30,armsx2-windows,0
-2026-12-30,azahar-linux,6166
+2026-12-30,azahar-linux,6167
 2026-12-30,azahar-linux-arm,1809
 2026-12-30,azahar-mac,0
 2026-12-30,azahar-windows,817
@@ -11923,10 +11923,10 @@ date,name,total
 2026-12-30,citron-linux-arm,2
 2026-12-30,citron-mac,0
 2026-12-30,citron-windows,3
-2026-12-30,cloudsync-linux,2390
+2026-12-30,cloudsync-linux,2392
 2026-12-30,cloudsync-linux-arm,117
 2026-12-30,cloudsync-windows,1277
-2026-12-30,dolphin-linux,2328
+2026-12-30,dolphin-linux,2330
 2026-12-30,dolphin-linux-arm,1352
 2026-12-30,dolphin-mac,0
 2026-12-30,dolphin-windows,348
@@ -11934,7 +11934,7 @@ date,name,total
 2026-12-30,duckstation-linux-arm,1693
 2026-12-30,duckstation-mac,0
 2026-12-30,duckstation-windows,299
-2026-12-30,early-cloudsync-linux,2332
+2026-12-30,early-cloudsync-linux,2334
 2026-12-30,early-cloudsync-linux-arm,102
 2026-12-30,early-cloudsync-windows,1226
 2026-12-30,early-linux,1055
@@ -11944,7 +11944,7 @@ date,name,total
 2026-12-30,eden-linux-arm,12
 2026-12-30,eden-mac,0
 2026-12-30,eden-windows,31
-2026-12-30,esde-linux,5788
+2026-12-30,esde-linux,5789
 2026-12-30,esde-linux-arm,1470
 2026-12-30,esde-mac,0
 2026-12-30,esde-windows,1393
@@ -11968,7 +11968,7 @@ date,name,total
 2026-12-30,model2-linux-arm,1045
 2026-12-30,model2-mac,0
 2026-12-30,model2-windows,22
-2026-12-30,pcsx2-linux,6952
+2026-12-30,pcsx2-linux,6953
 2026-12-30,pcsx2-linux-arm,68
 2026-12-30,pcsx2-mac,0
 2026-12-30,pcsx2-windows,864
@@ -11980,7 +11980,7 @@ date,name,total
 2026-12-30,ppsspp-linux-arm,1253
 2026-12-30,ppsspp-mac,0
 2026-12-30,ppsspp-windows,708
-2026-12-30,primehack-linux,1794
+2026-12-30,primehack-linux,1795
 2026-12-30,primehack-linux-arm,1126
 2026-12-30,primehack-mac,0
 2026-12-30,primehack-windows,257
@@ -11992,7 +11992,7 @@ date,name,total
 2026-12-30,rmg-linux-arm,193
 2026-12-30,rmg-mac,0
 2026-12-30,rmg-windows,0
-2026-12-30,rpcs3-linux,6343
+2026-12-30,rpcs3-linux,6344
 2026-12-30,rpcs3-linux-arm,1683
 2026-12-30,rpcs3-mac,0
 2026-12-30,rpcs3-windows,306
@@ -12018,7 +12018,7 @@ date,name,total
 2026-12-30,supermodel-windows,83
 2026-12-30,system-bazzite,0
 2026-12-30,system-chimeraos,0
-2026-12-30,system-linux,2509
+2026-12-30,system-linux,2510
 2026-12-30,system-linux-arm,1552
 2026-12-30,system-mac,0
 2026-12-30,system-steamos,0
