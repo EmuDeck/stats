@@ -11996,7 +11996,7 @@ date,name,total
 2026-12-30,rpcs3-linux-arm,1684
 2026-12-30,rpcs3-mac,0
 2026-12-30,rpcs3-windows,308
-2026-12-30,ryujinx-linux,6071
+2026-12-30,ryujinx-linux,6072
 2026-12-30,ryujinx-linux-arm,1759
 2026-12-30,ryujinx-mac,0
 2026-12-30,ryujinx-windows,775
@@ -12004,11 +12004,11 @@ date,name,total
 2026-12-30,scummvm-linux-arm,977
 2026-12-30,scummvm-mac,0
 2026-12-30,scummvm-windows,169
-2026-12-30,shadps4-linux,5168
+2026-12-30,shadps4-linux,5169
 2026-12-30,shadps4-linux-arm,346
 2026-12-30,shadps4-mac,0
 2026-12-30,shadps4-windows,610
-2026-12-30,srm-linux,5895
+2026-12-30,srm-linux,5896
 2026-12-30,srm-linux-arm,1384
 2026-12-30,srm-mac,0
 2026-12-30,srm-windows,1042
@@ -12023,7 +12023,7 @@ date,name,total
 2026-12-30,system-mac,0
 2026-12-30,system-steamos,0
 2026-12-30,system-windows,767
-2026-12-30,vita3k-linux,5430
+2026-12-30,vita3k-linux,5431
 2026-12-30,vita3k-linux-arm,1467
 2026-12-30,vita3k-mac,0
 2026-12-30,vita3k-windows,213
@@ -12031,7 +12031,7 @@ date,name,total
 2026-12-30,xemu-linux-arm,1087
 2026-12-30,xemu-mac,0
 2026-12-30,xemu-windows,240
-2026-12-30,xenia-linux,5548
+2026-12-30,xenia-linux,5549
 2026-12-30,xenia-linux-arm,1366
 2026-12-30,xenia-mac,0
 2026-12-30,xenia-windows,715
