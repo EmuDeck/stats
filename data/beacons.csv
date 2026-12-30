@@ -11925,7 +11925,7 @@ date,name,total
 2026-12-30,citron-windows,3
 2026-12-30,cloudsync-linux,2394
 2026-12-30,cloudsync-linux-arm,117
-2026-12-30,cloudsync-windows,1281
+2026-12-30,cloudsync-windows,1282
 2026-12-30,dolphin-linux,2339
 2026-12-30,dolphin-linux-arm,1356
 2026-12-30,dolphin-mac,0
@@ -11936,7 +11936,7 @@ date,name,total
 2026-12-30,duckstation-windows,303
 2026-12-30,early-cloudsync-linux,2336
 2026-12-30,early-cloudsync-linux-arm,102
-2026-12-30,early-cloudsync-windows,1230
+2026-12-30,early-cloudsync-windows,1231
 2026-12-30,early-linux,1058
 2026-12-30,early-linux-arm,301
 2026-12-30,early-windows,568
@@ -11952,7 +11952,7 @@ date,name,total
 2026-12-30,flycast-linux-arm,124
 2026-12-30,flycast-mac,0
 2026-12-30,flycast-windows,81
-2026-12-30,mame-linux,232
+2026-12-30,mame-linux,235
 2026-12-30,mame-linux-arm,58
 2026-12-30,mame-mac,0
 2026-12-30,mame-windows,96
@@ -11999,7 +11999,7 @@ date,name,total
 2026-12-30,ryujinx-linux,6096
 2026-12-30,ryujinx-linux-arm,1766
 2026-12-30,ryujinx-mac,0
-2026-12-30,ryujinx-windows,777
+2026-12-30,ryujinx-windows,778
 2026-12-30,scummvm-linux,1566
 2026-12-30,scummvm-linux-arm,980
 2026-12-30,scummvm-mac,0
