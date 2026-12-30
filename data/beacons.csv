@@ -11945,7 +11945,7 @@ date,name,total
 2026-12-30,eden-mac,0
 2026-12-30,eden-windows,31
 2026-12-30,esde-linux,5824
-2026-12-30,esde-linux-arm,1480
+2026-12-30,esde-linux-arm,1481
 2026-12-30,esde-mac,0
 2026-12-30,esde-windows,1404
 2026-12-30,flycast-linux,385
@@ -12008,14 +12008,14 @@ date,name,total
 2026-12-30,shadps4-linux-arm,348
 2026-12-30,shadps4-mac,0
 2026-12-30,shadps4-windows,611
-2026-12-30,srm-linux,5925
+2026-12-30,srm-linux,5927
 2026-12-30,srm-linux-arm,1388
 2026-12-30,srm-mac,0
-2026-12-30,srm-windows,1048
+2026-12-30,srm-windows,1049
 2026-12-30,supermodel-linux,1611
 2026-12-30,supermodel-linux-arm,1005
 2026-12-30,supermodel-mac,0
-2026-12-30,supermodel-windows,84
+2026-12-30,supermodel-windows,85
 2026-12-30,system-bazzite,0
 2026-12-30,system-chimeraos,0
 2026-12-30,system-linux,2523

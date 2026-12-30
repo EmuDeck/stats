@@ -1,6 +1,6 @@
 # Estadísticas de EmuDeck
 
-Actualizado: 2026-12-30 19:34 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
+Actualizado: 2026-12-30 20:09 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
 
 ## Arranques de la app (comprobaciones de actualización)
 
@@ -123,11 +123,11 @@ xychart-beta
 | Emulador | Linux (total) | Linux ARM (total) | Windows (total) | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|---|---|---|
 | azahar | 6214 | 1819 | 822 | 869 | 3106 | 8855 |
-| esde | 5824 | 1480 | 1404 | 825 | 2847 | 8708 |
+| esde | 5824 | 1481 | 1404 | 825 | 2847 | 8709 |
 | duckstation | 6651 | 1703 | 303 | 860 | 3045 | 8657 |
 | ryujinx | 6100 | 1767 | 778 | 842 | 2994 | 8645 |
 | rpcs3 | 6391 | 1693 | 309 | 822 | 2934 | 8393 |
-| srm | 5925 | 1388 | 1048 | 798 | 2928 | 8361 |
+| srm | 5927 | 1388 | 1049 | 798 | 2928 | 8364 |
 | pcsx2 | 7005 | 70 | 870 | 761 | 2589 | 7945 |
 | cemu | 6015 | 1585 | 294 | 798 | 2750 | 7894 |
 | xenia | 5572 | 1373 | 717 | 737 | 2616 | 7662 |
@@ -142,7 +142,7 @@ xychart-beta
 | primehack | 1806 | 1132 | 260 | 315 | 1158 | 3198 |
 | mgba | 2616 | 313 | 161 | 319 | 1044 | 3090 |
 | scummvm | 1568 | 981 | 169 | 284 | 975 | 2718 |
-| supermodel | 1611 | 1005 | 84 | 270 | 946 | 2700 |
+| supermodel | 1611 | 1005 | 85 | 270 | 946 | 2701 |
 | model2 | 1600 | 1050 | 23 | 273 | 954 | 2673 |
 | armsx2 | 547 | 1865 | 0 | 260 | 1007 | 2412 |
 | bigpemu | 1629 | 113 | 78 | 161 | 605 | 1820 |
