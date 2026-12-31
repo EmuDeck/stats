@@ -12047,7 +12047,7 @@ date,name,total
 2026-12-31,armsx2-linux-arm,1888
 2026-12-31,armsx2-mac,0
 2026-12-31,armsx2-windows,0
-2026-12-31,azahar-linux,6278
+2026-12-31,azahar-linux,6279
 2026-12-31,azahar-linux-arm,1839
 2026-12-31,azahar-mac,0
 2026-12-31,azahar-windows,827
@@ -12084,7 +12084,7 @@ date,name,total
 2026-12-31,eden-linux-arm,12
 2026-12-31,eden-mac,0
 2026-12-31,eden-windows,31
-2026-12-31,esde-linux,5886
+2026-12-31,esde-linux,5887
 2026-12-31,esde-linux-arm,1501
 2026-12-31,esde-mac,0
 2026-12-31,esde-windows,1414
@@ -12108,7 +12108,7 @@ date,name,total
 2026-12-31,model2-linux-arm,1063
 2026-12-31,model2-mac,0
 2026-12-31,model2-windows,24
-2026-12-31,pcsx2-linux,7080
+2026-12-31,pcsx2-linux,7081
 2026-12-31,pcsx2-linux-arm,71
 2026-12-31,pcsx2-mac,0
 2026-12-31,pcsx2-windows,875
@@ -12148,7 +12148,7 @@ date,name,total
 2026-12-31,shadps4-linux-arm,348
 2026-12-31,shadps4-mac,0
 2026-12-31,shadps4-windows,614
-2026-12-31,srm-linux,5981
+2026-12-31,srm-linux,5982
 2026-12-31,srm-linux-arm,1407
 2026-12-31,srm-mac,0
 2026-12-31,srm-windows,1058
