@@ -12063,9 +12063,9 @@ date,name,total
 2026-12-31,citron-linux-arm,2
 2026-12-31,citron-mac,0
 2026-12-31,citron-windows,3
-2026-12-31,cloudsync-linux,2410
+2026-12-31,cloudsync-linux,2411
 2026-12-31,cloudsync-linux-arm,118
-2026-12-31,cloudsync-windows,1291
+2026-12-31,cloudsync-windows,1293
 2026-12-31,dolphin-linux,2369
 2026-12-31,dolphin-linux-arm,1375
 2026-12-31,dolphin-mac,0
@@ -12074,9 +12074,9 @@ date,name,total
 2026-12-31,duckstation-linux-arm,1728
 2026-12-31,duckstation-mac,0
 2026-12-31,duckstation-windows,306
-2026-12-31,early-cloudsync-linux,2352
+2026-12-31,early-cloudsync-linux,2353
 2026-12-31,early-cloudsync-linux-arm,102
-2026-12-31,early-cloudsync-windows,1240
+2026-12-31,early-cloudsync-windows,1242
 2026-12-31,early-linux,1066
 2026-12-31,early-linux-arm,301
 2026-12-31,early-windows,572
@@ -12096,7 +12096,7 @@ date,name,total
 2026-12-31,mame-linux-arm,58
 2026-12-31,mame-mac,0
 2026-12-31,mame-windows,97
-2026-12-31,melonds-linux,1878
+2026-12-31,melonds-linux,1879
 2026-12-31,melonds-linux-arm,1151
 2026-12-31,melonds-mac,0
 2026-12-31,melonds-windows,234
@@ -12119,7 +12119,7 @@ date,name,total
 2026-12-31,ppsspp-linux,2141
 2026-12-31,ppsspp-linux-arm,1275
 2026-12-31,ppsspp-mac,0
-2026-12-31,ppsspp-windows,719
+2026-12-31,ppsspp-windows,720
 2026-12-31,primehack-linux,1828
 2026-12-31,primehack-linux-arm,1146
 2026-12-31,primehack-mac,0
@@ -12139,7 +12139,7 @@ date,name,total
 2026-12-31,ryujinx-linux,6168
 2026-12-31,ryujinx-linux-arm,1789
 2026-12-31,ryujinx-mac,0
-2026-12-31,ryujinx-windows,786
+2026-12-31,ryujinx-windows,787
 2026-12-31,scummvm-linux,1587
 2026-12-31,scummvm-linux-arm,997
 2026-12-31,scummvm-mac,0

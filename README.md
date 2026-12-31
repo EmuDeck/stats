@@ -1,6 +1,6 @@
 # Estadísticas de EmuDeck
 
-Actualizado: 2026-12-31 17:07 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
+Actualizado: 2026-12-31 17:34 UTC. Las gráficas no incluyen el día de hoy porque aún está incompleto.
 
 ## Arranques de la app (comprobaciones de actualización)
 
@@ -104,7 +104,7 @@ Instalaciones de EmuDeck con el backend en una rama early, y cuántas de ellas i
 | | Últimos 7 días | Últimos 30 días | Total |
 |---|---|---|---|
 | Instalaciones early | 120 | 422 | 1939 |
-| Con CloudSync | 283 | 1026 | 3694 |
+| Con CloudSync | 283 | 1026 | 3697 |
 | % con CloudSync | | | 191% |
 
 Línea de arriba: instalaciones early. Línea de abajo: de ellas, con CloudSync.
@@ -125,7 +125,7 @@ xychart-beta
 | azahar | 6291 | 1841 | 827 | 829 | 3112 | 8959 |
 | esde | 5898 | 1503 | 1414 | 787 | 2860 | 8815 |
 | duckstation | 6731 | 1728 | 306 | 826 | 3054 | 8765 |
-| ryujinx | 6168 | 1789 | 786 | 820 | 3001 | 8743 |
+| ryujinx | 6168 | 1789 | 787 | 820 | 3001 | 8744 |
 | rpcs3 | 6468 | 1715 | 310 | 799 | 2948 | 8493 |
 | srm | 5993 | 1408 | 1058 | 783 | 2954 | 8459 |
 | pcsx2 | 7093 | 71 | 876 | 748 | 2609 | 8040 |
@@ -133,12 +133,12 @@ xychart-beta
 | xenia | 5633 | 1393 | 720 | 705 | 2625 | 7746 |
 | vita3k | 5521 | 1498 | 214 | 700 | 2509 | 7233 |
 | shadps4 | 5255 | 348 | 614 | 560 | 1920 | 6217 |
-| ppsspp | 2141 | 1275 | 719 | 374 | 1436 | 4135 |
+| ppsspp | 2141 | 1275 | 720 | 374 | 1436 | 4136 |
 | dolphin | 2369 | 1375 | 356 | 381 | 1459 | 4100 |
 | ra | 2336 | 1336 | 414 | 387 | 1446 | 4086 |
-| cloudsync | 2410 | 118 | 1291 | 290 | 1049 | 3819 |
+| cloudsync | 2411 | 118 | 1293 | 290 | 1049 | 3822 |
 | xemu | 1958 | 1107 | 242 | 316 | 1151 | 3307 |
-| melonds | 1878 | 1151 | 234 | 310 | 1150 | 3263 |
+| melonds | 1879 | 1151 | 234 | 310 | 1150 | 3264 |
 | primehack | 1828 | 1146 | 261 | 300 | 1158 | 3235 |
 | mgba | 2651 | 316 | 164 | 311 | 1060 | 3131 |
 | scummvm | 1587 | 997 | 170 | 270 | 979 | 2754 |
