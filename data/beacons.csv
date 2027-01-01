@@ -12187,15 +12187,15 @@ date,name,total
 2027-01-01,armsx2-linux-arm,1907
 2027-01-01,armsx2-mac,0
 2027-01-01,armsx2-windows,0
-2027-01-01,azahar-linux,6366
+2027-01-01,azahar-linux,6367
 2027-01-01,azahar-linux-arm,1860
 2027-01-01,azahar-mac,0
 2027-01-01,azahar-windows,841
-2027-01-01,bigpemu-linux,1667
+2027-01-01,bigpemu-linux,1668
 2027-01-01,bigpemu-linux-arm,118
 2027-01-01,bigpemu-mac,0
 2027-01-01,bigpemu-windows,80
-2027-01-01,cemu-linux,6153
+2027-01-01,cemu-linux,6155
 2027-01-01,cemu-linux-arm,1621
 2027-01-01,cemu-mac,0
 2027-01-01,cemu-windows,297
@@ -12224,7 +12224,7 @@ date,name,total
 2027-01-01,eden-linux-arm,12
 2027-01-01,eden-mac,0
 2027-01-01,eden-windows,32
-2027-01-01,esde-linux,5972
+2027-01-01,esde-linux,5974
 2027-01-01,esde-linux-arm,1518
 2027-01-01,esde-mac,0
 2027-01-01,esde-windows,1426
@@ -12252,7 +12252,7 @@ date,name,total
 2027-01-01,pcsx2-linux-arm,72
 2027-01-01,pcsx2-mac,0
 2027-01-01,pcsx2-windows,887
-2027-01-01,pegasus-linux,100
+2027-01-01,pegasus-linux,101
 2027-01-01,pegasus-linux-arm,10
 2027-01-01,pegasus-mac,0
 2027-01-01,pegasus-windows,61
