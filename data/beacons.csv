@@ -12345,7 +12345,7 @@ date,name,total
 2027-01-02,citron-windows,3
 2027-01-02,cloudsync-linux,2453
 2027-01-02,cloudsync-linux-arm,126
-2027-01-02,cloudsync-windows,1307
+2027-01-02,cloudsync-windows,1308
 2027-01-02,dolphin-linux,2437
 2027-01-02,dolphin-linux-arm,1407
 2027-01-02,dolphin-mac,0
@@ -12356,7 +12356,7 @@ date,name,total
 2027-01-02,duckstation-windows,310
 2027-01-02,early-cloudsync-linux,2395
 2027-01-02,early-cloudsync-linux-arm,102
-2027-01-02,early-cloudsync-windows,1256
+2027-01-02,early-cloudsync-windows,1257
 2027-01-02,early-linux,1091
 2027-01-02,early-linux-arm,305
 2027-01-02,early-windows,591
@@ -12412,7 +12412,7 @@ date,name,total
 2027-01-02,rmg-linux-arm,197
 2027-01-02,rmg-mac,0
 2027-01-02,rmg-windows,0
-2027-01-02,rpcs3-linux,6629
+2027-01-02,rpcs3-linux,6630
 2027-01-02,rpcs3-linux-arm,1756
 2027-01-02,rpcs3-mac,0
 2027-01-02,rpcs3-windows,317
